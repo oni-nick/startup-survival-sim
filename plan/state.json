@@ -1893,11 +1893,11 @@
       "web_search": false,
       "checkpoint": null,
       "instructions": "For ranks 6..10 of stage3/top10_v1.csv: play a skeptical investor, the #1 domestic competitor and a big platform; produce 3 kill attacks per idea (Korean). Convert each to shock params (probability, month, magnitude) in runs/redteam/attacks_b2.csv (id, attacker, attack_ko, prob, month, effect params). Re-run fast mode (30 reps, base scenario) with each attack; write runs/redteam/summary_b2.csv with survival before/after and resilience score (smaller drop = higher).",
-      "status": "todo",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "last_error": null,
-      "started_at": null,
-      "finished_at": null
+      "started_at": "2026-12-09 03:23:56 KST",
+      "finished_at": "2026-12-09 03:25:34 KST"
     },
     {
       "id": "W54",
