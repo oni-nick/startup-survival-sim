@@ -3060,11 +3060,11 @@
       "web_search": false,
       "checkpoint": null,
       "instructions": "Create validation/<id>.html for the top 3 (single self-contained static file each, Korean, pre-registration form that posts nowhere - use a placeholder action and a visible note '배포 전 팀 승인 필요'), validation/ad_copy.md (Naver/Meta/Kakao ad copy variants, budget suggestion for 1-2 weeks, metrics to measure), validation/README.md (how to measure CTR / pre-registration rate and feed back into cards). NEVER deploy, publish, upload, buy ads, or start any server for public access.",
-      "status": "todo",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "last_error": null,
-      "started_at": null,
-      "finished_at": null
+      "started_at": "2026-12-09 05:55:19 KST",
+      "finished_at": "2026-12-09 05:57:39 KST"
     },
     {
       "id": "W68",

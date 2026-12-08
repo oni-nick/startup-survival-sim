@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>Vouch · 목표 저축 계획표 사전등록</title>
+<style>
+:root{--accent:#27664b;color:#202722;background:#faf9f5;font:100%/1.65 "Malgun Gothic",system-ui,sans-serif}
+*{box-sizing:border-box}body{max-width:68rem;margin:auto;padding:2rem clamp(1.2rem,5vw,4rem);word-break:keep-all}
+header{border-bottom:2px solid var(--accent);padding-bottom:1rem;display:flex;align-items:baseline;gap:1rem;flex-wrap:wrap}
+strong{color:var(--accent);font: bold 2rem Georgia,serif}main{display:grid;grid-template-columns:3fr 2fr;gap:clamp(2rem,5vw,5rem);align-items:start;margin:4rem 0}
+h1{font-size:clamp(2.2rem,5vw,3.7rem);line-height:1.17;letter-spacing:-.05em;margin:0}h2{font-size:1.2rem;margin:0}article>p{font-size:1.12rem}
+aside{margin-top:2rem;border-left:4px solid var(--accent);padding-left:1rem}dl{margin:.5rem 0}dl div{display:flex;gap:1rem;padding:.45rem 0;border-bottom:1px solid #d9dbd6}dt{min-width:5rem;font-weight:bold}dd{margin:0}
+form{background:white;border:1px solid #c7cdc6;border-top:5px solid var(--accent);padding:1.5rem}label,input,button{display:block;width:100%}input,button{padding:.8rem;font:inherit;border-radius:.3rem}input{border:1px solid #737c74;margin:.4rem 0 .8rem}button{border:0;background:var(--accent);color:white;cursor:pointer;font-weight:bold}
+small{display:block;margin-top:.8rem}mark{background:#fff0bd;padding:.1rem .4rem}a{color:var(--accent)}@media(max-width:48rem){main{grid-template-columns:1fr;margin:2.3rem 0}}
+</style></head><body>
+<header><strong>Vouch</strong><span>목표 저축 계획표</span></header>
+<main><article><h1>이번 달, 얼마를 더 모아야 할까요?</h1><p>목표 금액을 정하고 모을 때마다 납입 내역을 적어 보세요. 계획표에서 이번 달 목표까지 남은 금액을 확인할 수 있습니다.</p>
+<aside><h2>이사 자금 계획표 예시</h2><dl><div><dt>저축 목표</dt><dd>전세 보증금</dd></div><div><dt>납입 기록</dt><dd>급여일에 직접 입력</dd></div><div><dt>월별 부족액</dt><dd>이번 달 목표에서 납입액 차감</dd></div></dl></aside></article>
+<form action="#" method="post" autocomplete="off"><h2>출시 소식 사전등록</h2>
+<p>개인용 계획표 · 단건 4,900원<br><small>예상 가격(추정) · <a href="../sim/ideas/233.yaml">가격 가정 출처</a></small></p>
+<p><mark>배포 전 팀 승인 필요</mark></p>
+<label for="email">이메일 주소</label><input id="email" required type="email" placeholder="name@example.com" aria-describedby="notice">
+<button type="submit">사전등록 미리보기</button>
+<small id="notice">테스트용 주소로 체험하세요. 입력한 주소는 저장하거나 전송하지 않습니다.</small>
+<p role="status" aria-live="polite"></p></form></main>
+<script>
+document.querySelector('form').addEventListener('submit', function (event) {
+  event.preventDefault();
+  this.reset();
+  this.querySelector('[role=status]').textContent = '미리보기가 끝났습니다. 실제 사전등록은 팀 승인 후 열립니다.';
+});
+</script></body></html>
