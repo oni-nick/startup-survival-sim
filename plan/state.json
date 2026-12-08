@@ -2904,11 +2904,11 @@
       "web_search": false,
       "checkpoint": null,
       "instructions": "Idea = rank 10 of stage3/top10_v1.csv. Pick 10 personas from sim/personas/<id>.jsonl (stratified). You play each persona at month 3 and month 9 of a median run (product state from the engine), answering freely in Korean, then score the answers by fixed rules into trial/conversion/churn probabilities. Write stage3/panel/<id>.json: {\"id\", \"responses\": [20 entries: persona_id, month, answer_ko, trial_p, convert_p, churn_reason], \"panel_conversion\", \"model_conversion\", \"ratio\", \"adjustment\": if ratio >= 2 or <= 0.5, move parameters by half the gap (state which)}. Do not edit the idea card; W39 applies adjustments.",
-      "status": "todo",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "last_error": null,
-      "started_at": null,
-      "finished_at": null
+      "started_at": "2026-12-09 05:22:27 KST",
+      "finished_at": "2026-12-09 05:25:03 KST"
     },
     {
       "id": "W39",
