@@ -1,0 +1,141 @@
+id: '214'
+name: Theo
+korea_version: 한국어 지역·서비스 검색어에 맞춰 자체 사이트 안내문을 갱신하고 점주가 게시를 승인한다.
+segments:
+- name: 자체 사이트로 견적을 받는 지역 서비스 점포
+  kind: b2b
+  population: 42000
+  reachable_share: 0.12
+  wtp_krw_month:
+  - 24500
+  - 49000
+  - 78400
+  support_hours_per_customer: 0.65
+market_basis: 자체 도메인과 지역 검색 문의가 모두 있는 점포 수를 추정했다. 디지털 기술 활용률을 구매율로 환산하지 않았다.
+pricing:
+  model: subscription
+  price_krw_month: 49000
+  setup_fee_krw: 0
+  payment_method: card
+  unit: 업체당 월 구독
+channels:
+- name: 지역 홈페이지 관리 검색
+  cac_krw:
+  - 45000
+  - 105000
+  - 240000
+  budget_share: 0.6
+  lag_months: 0
+- name: 업종별 홈페이지 개선 시연
+  cac_krw:
+  - 56250
+  - 131250
+  - 300000
+  budget_share: 0.4
+  lag_months: 1
+sales_cycle_months:
+- 0
+- 0.3
+- 1
+mvp_months:
+- 1
+- 1.5
+- 3
+gross_margin:
+- 0.65
+- 0.8
+- 0.9
+monthly_churn:
+- 0.04
+- 0.065
+- 0.11
+competitors:
+- name: 네이버 스마트플레이스
+  price_krw: 0
+  price_basis: 업체 등록·관리 무료
+  source_url: https://help.naver.com/service/30026/contents/20366?lang=ko
+  strength: 0.76
+  share_trigger: 0.05
+  response_probability: 0.28
+  response_type: feature_copy
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4
+  - 6
+  platform: true
+  annual_free_probability: 0.18
+- name: 아임웹
+  price_krw: 16000
+  price_basis: Starter 월 기준가
+  source_url: https://imweb.me/price?payment=&starter=
+  strength: 0.58
+  share_trigger: 0.05
+  response_probability: 0.2
+  response_type: either
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4
+  - 6
+  platform: false
+  annual_free_probability: 0
+- name: 식스샵
+  price_krw: 14960
+  price_basis: 홈페이지 요금제 월액, 부가세 포함
+  source_url: https://tip.sixshop.com/start/pricing-plans
+  strength: 0.68
+  share_trigger: 0.05
+  response_probability: 0.16
+  response_type: either
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4
+  - 6
+  platform: false
+  annual_free_probability: 0
+annual_platform_free_probability: 0
+regulation:
+  gate: conditional
+  scope: 실적·효과 표현을 점주가 확인한 뒤 자체 사이트에 게시한다.
+  events:
+  - name: 게시 문구 재검토
+    probability: 0.025
+    duration_months: 1
+    conversion_multiplier: 0.8
+    cost_krw: 150000
+conversion_calibration: 0.4
+calibration_sensitivity:
+- 0.3
+- 0.5
+- 0.7
+sources:
+  서비스와 국내 경쟁 상품 및 시장·규제 근거:
+  - https://www.ycombinator.com/companies/theo
+  - https://help.naver.com/service/30026/contents/20366?lang=ko
+  - https://imweb.me/price?payment=&starter=
+  - https://tip.sixshop.com/start/pricing-plans
+  - https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1066231&cbIdx=86&parentSeq=1066231
+  - https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0003&lsiSeq=286999&urlMode=lsScJoRltInfoR
+  시장 규모와 가격: 검증 메모의 국내 모집단 및 비교 상품을 참고했다. 실제 구매층의 수·도달률·지불의사·자사 구독료는 추정이다. 경쟁 가격 조건은 각 price_basis에 표시했다.
+  영업 비용:
+  - https://inside.ampm.co.kr/insight/60037
+  - 추정. 업종별 유료 고객 획득비에는 광고·시연 비용을 포함했다.
+  월 이탈률:
+  - https://chartmogul.com/blog/good-customer-churn-rate/
+  - 글로벌 SaaS 자료를 국내 세부 업종에 적용한 추정.
+  전환 보정:
+  - https://chartmogul.com/ko/reports/saas-conversion-report/
+  - 동일 국내 고객군의 실측 전환율이 없어 공통 환경의 보정계수 0.4를 채택했다(추정). 구매 원확률에 엔진이 한 번 곱한다.
+  운영 가정: 추정. 지원 시간·영업 및 개발 기간·마진·채널 비중·지연·경쟁 반응·무료화·규제 사건의 모든 수치와 페르소나 및 월간 정책 수치는 가상 실험값이다. 신규 진입은 공통 환경의 시장 규모
+    연동 규칙을 따른다.

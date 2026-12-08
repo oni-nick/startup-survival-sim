@@ -1367,11 +1367,11 @@
       "web_search": false,
       "checkpoint": null,
       "instructions": "Run `python -m sim.run --ideas shortlist --reps 50 --scenarios all` (rule policy) plus the playbook policy (10 reps per plan 3-2). Convergence: if survival differs >3%p between 30 and 50 reps, go to 100 reps for that idea. Write stage3/summary_v1.csv (idea x scenario x policy metrics from 3-3 + Sim from 3-4), stage3/top10_v1.csv (rank,id,name,sim_mean: Sim averaged over the 9 scenarios, rule policy), stage3/convergence.md. Per-run parquet goes to stage3/runs/ (gitignored). Save stage3/config_snapshot/ (yaml copies + git commit hash). If runtime threatens the timeout, vectorize; do not drop scenarios.",
-      "status": "todo",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "last_error": null,
-      "started_at": null,
-      "finished_at": null
+      "started_at": "2026-12-09 02:20:47 KST",
+      "finished_at": "2026-12-09 02:32:21 KST"
     },
     {
       "id": "W42",

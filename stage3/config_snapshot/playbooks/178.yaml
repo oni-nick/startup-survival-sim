@@ -1,0 +1,100 @@
+id: 178
+team_assumption: 계획 2-5 기본 4인. CEO·영업 1명, 개발 2명, 운영·마케팅 1명, 인당 월 160시간.
+source: 추정. 매월 첫 일치 규칙을 적용한다. 검증한 제품 범위를 유지하고 피벗은 보류한다.
+rules:
+- purpose: 사용 권한을 확인한 파일과 웹 자료만 읽고 출처를 붙인다. 개인정보 처리 위탁 시 목적과 보호조치를 문서화한다.
+  condition:
+    month: 1
+  action:
+    allocation:
+      development: 0.75
+      sales: 0.15
+      marketing: 0.05
+      support: 0.05
+    channel_budgets_krw:
+      문서 초안 예제 검색: 0
+      사무 자동화 온라인 시연: 0
+    apply_grant: true
+- purpose: 사용 권한이 있는 파일과 웹 자료를 모아 업무 문서 초안을 작성한다.
+  condition:
+    launched: false
+  action:
+    allocation:
+      development: 0.8
+      sales: 0.1
+      marketing: 0.05
+      support: 0.05
+    channel_budgets_krw:
+      문서 초안 예제 검색: 0
+      사무 자동화 온라인 시연: 0
+- purpose: 현금이 부족하면 유료 유입을 줄이고 진행 중인 구매를 마무리한다.
+  condition:
+    runway:
+      lt: 3
+  action:
+    allocation:
+      development: 0.15
+      sales: 0.55
+      marketing: 0.05
+      support: 0.25
+    channel_budgets_krw:
+      문서 초안 예제 검색: 0
+      사무 자동화 온라인 시연: 0
+- purpose: 상담이 밀리고 지출 여력이 있으면 고객 대응 인원을 한 명 늘린다.
+  condition:
+    capacity_pressure: true
+    runway:
+      gte: 12
+    cash:
+      gte: 80000000
+    team_size: 4
+  action:
+    allocation:
+      development: 0.2
+      sales: 0.5
+      marketing: 0.1
+      support: 0.2
+    channel_budgets_krw:
+      문서 초안 예제 검색: 35000
+      사무 자동화 온라인 시연: 11666
+    hire: 1
+- purpose: 출처 연결 누락 이탈이 발생하면 해당 사례를 재현하고 지원에 시간을 배정한다.
+  condition:
+    churn_reason: 출처 연결 누락
+  action:
+    allocation:
+      development: 0.35
+      sales: 0.16
+      marketing: 0.04
+      support: 0.45
+    channel_budgets_krw:
+      문서 초안 예제 검색: 17500
+      사무 자동화 온라인 시연: 0
+- purpose: 출시 후 잠재 주문이 적으면 사용자 한 좌석 월 구독의 체험 가격을 시험한다.
+  condition:
+    pipeline:
+      lt: 3
+    month:
+      gte: 4
+  action:
+    allocation:
+      development: 0.23
+      sales: 0.37
+      marketing: 0.3
+      support: 0.1
+    channel_budgets_krw:
+      문서 초안 예제 검색: 35000
+      사무 자동화 온라인 시연: 70000
+    price_krw_month: 11000
+- purpose: 상담 수요가 회복되면 문서 초안 예제 검색에 집중하고 기본 가격을 적용한다.
+  condition: always
+  action:
+    allocation:
+      development: 0.2
+      sales: 0.4
+      marketing: 0.25
+      support: 0.15
+    channel_budgets_krw:
+      문서 초안 예제 검색: 70000
+      사무 자동화 온라인 시연: 35000
+    price_krw_month: 12900

@@ -1,0 +1,116 @@
+id: 24
+name: Audora
+korea_version: 권리자가 낭독·배포를 허락한 한국어 원고를 인물별 합성음으로 제작한다.
+segments:
+- name: 오디오 배포권을 가진 소규모 출판 주체
+  population: 3500
+  reachable_share: 0.22
+  wtp_krw_month:
+  - 26950
+  - 49000
+  - 73500
+  support_hours_per_customer: 0.8
+  kind: b2b
+pricing:
+  model: one_time
+  price_krw_month: 49000
+  setup_fee_krw: 0
+  is_recurring: false
+  unit: 완성 음원 30분 제작 한 건(추정)
+  payment_method: card
+channels:
+- name: 작가·출판인 샘플 청취회
+  cac_krw:
+  - 25000
+  - 56000
+  - 125000
+  lag_months: 1
+  budget_share: 0.6
+- name: 한국어 오디오북 제작 검색
+  cac_krw:
+  - 31250
+  - 70000
+  - 156250
+  lag_months: 0
+  budget_share: 0.4
+sales_cycle_months:
+- 0
+- 0.25
+- 1.5
+mvp_months:
+- 1
+- 2
+- 3.5
+gross_margin:
+- 0.4
+- 0.62
+- 0.8
+monthly_churn:
+- 0
+- 0
+- 0
+competitors:
+- name: 타입캐스트
+  price_krw: 9900
+  price_basis: 베이직 월 기본료. 다운로드 가능 시간은 플랜별 상이
+  source_url: https://typecast.ai/kr/pricing/
+  strength: 0.75
+  share_trigger: 0.05
+  response_probability: 0.2
+  response_type: either
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+- name: 네이버클라우드 CLOVA Dubbing
+  price_krw: 19900
+  price_basis: Standard 월 요금. 저장소 별도
+  source_url: https://www.ncloud.com/charge/price/ko
+  strength: 0.7
+  share_trigger: 0.05
+  response_probability: 0.16
+  response_type: feature_copy
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: true
+  annual_free_probability: 0.15
+annual_platform_free_probability: 0
+entrant_assumption: 추정. 공통 엔진의 연 1.5곳 기준으로 도달 시장 크기에 따라 신규 진입 빈도를 조정한다.
+regulation:
+  gate: conditional
+  scope: 제작·배포 허락 범위를 확인하고 합성음 사용을 고지·표시한다.
+  events:
+  - name: 음성 배포 허락 서류 재확인
+    probability: 0.02
+    duration_months: 1
+    conversion_multiplier: 0.8
+    cost_krw: 150000
+conversion_calibration: 0.4
+sources:
+  원안: https://www.ycombinator.com/companies/audora
+  시장과 업무 범위:
+  - https://www.ycombinator.com/companies/audora
+  - https://typecast.ai/kr/pricing/
+  - https://www.ncloud.com/charge/price/ko
+  - https://vrew.ai/ko/payment/pricepolicy
+  - https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033063209
+  - https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031809497
+  - https://member.kpa21.or.kr/wp-content/uploads/sites/2/2025/05/2024년-출판생산통계최종.pdf#page=2
+  - https://www.kpipa.or.kr/p/g3_1/148
+  경쟁사 가격·범위:
+  - https://typecast.ai/kr/pricing/
+  - https://www.ncloud.com/charge/price/ko
+  모집단: 납본 출판사 중 권리 보유층과 직접 발행 작가를 합친 추정이다.
+  모형 입력: 추정. 위 출처의 명시 요금을 제외한 모집단·도달률·제안가·영업비·기간·마진·이탈·지원시간·규제 사건·경쟁 반응은 모두 시나리오 값이다. 기간·비용 범위는 하한·최빈·상한 순이다.
+  전환 보정: 추정. 동일 국내 구매층의 조건부 전환율 미확인. 체험 후 구매 원확률에 엔진이 0.4를 한 번 적용한다. 민감도 계수는 0.3, 0.5, 0.7이다.

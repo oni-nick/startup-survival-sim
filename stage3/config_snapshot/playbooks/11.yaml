@@ -1,0 +1,127 @@
+id: 11
+team_assumption: 계획 2-5 기본 4인. CEO·영업 1명, 개발 2명, 운영·마케팅 1명. 1인당 월 160시간.
+source: 추정. 기본 팀 구성은 계획 2-5를 따른다. 월별 조건·시간 배분·가격·채널 예산·채용 기준은 가상 운영 결정이다. 위에서 처음 맞는 규칙을 적용한다.
+rules:
+- purpose: 첫 달에는 지원사업 신청과 시제품 제작을 병행한다.
+  condition:
+    month: 1
+  action:
+    allocation:
+      development: 0.75
+      sales: 0.15
+      marketing: 0.1
+      support: 0
+    channel_budgets_krw:
+      개발자 커뮤니티 배포 예제: 0
+      배포 오류 검색광고: 0
+    apply_grant: true
+- purpose: 출시 전에는 지원 범위를 좁혀 시제품을 완성한다.
+  condition:
+    launched: false
+  action:
+    allocation:
+      development: 0.8
+      sales: 0.15
+      marketing: 0.05
+      support: 0
+    channel_budgets_krw:
+      개발자 커뮤니티 배포 예제: 0
+      배포 오류 검색광고: 0
+- purpose: 현금 소진이 임박하면 유료 유입을 중단하고 기존 상담을 마무리한다.
+  condition:
+    runway:
+      lt: 3
+  action:
+    allocation:
+      development: 0.15
+      sales: 0.5
+      marketing: 0.05
+      support: 0.3
+    channel_budgets_krw:
+      개발자 커뮤니티 배포 예제: 0
+      배포 오류 검색광고: 0
+- purpose: 매출이 지원 인력 비용을 감당할 때 한 명을 채용한다.
+  condition:
+    capacity_pressure: true
+    mrr:
+      gte: 7000000
+    runway:
+      gte: 8
+    team_size: 4
+  action:
+    allocation:
+      development: 0.2
+      sales: 0.25
+      marketing: 0.05
+      support: 0.5
+    channel_budgets_krw:
+      개발자 커뮤니티 배포 예제: 15000
+      배포 오류 검색광고: 0
+    hire: 1
+- purpose: 지원 런타임 검사와 실패 로그 안내를 개선
+  condition:
+    capacity_pressure: true
+  action:
+    allocation:
+      development: 0.32
+      sales: 0.15
+      marketing: 0.03
+      support: 0.5
+    channel_budgets_krw:
+      개발자 커뮤니티 배포 예제: 15000
+      배포 오류 검색광고: 0
+- purpose: 가격 부담 이탈이 관측되면 고정된 시험 요금으로 조정한다.
+  condition:
+    churn_reason: 가격 부담
+    churn:
+      gte: 1
+  action:
+    allocation:
+      development: 0.2
+      sales: 0.35
+      marketing: 0.15
+      support: 0.3
+    channel_budgets_krw:
+      개발자 커뮤니티 배포 예제: 30000
+      배포 오류 검색광고: 15000
+    price_krw_month: 12800
+- purpose: 매출·상담이 모두 없으면 고객 과제를 좁혀 재출시한다. 지원 저장소 예제로 첫 배포와 이전 버전 복구를 시연
+  condition:
+    month:
+      gte: 6
+    customers: 0
+    pipeline: 0
+  action:
+    allocation:
+      development: 0.65
+      sales: 0.25
+      marketing: 0.05
+      support: 0.05
+    channel_budgets_krw:
+      개발자 커뮤니티 배포 예제: 15000
+      배포 오류 검색광고: 0
+    pivot: true
+- purpose: 지원 저장소 예제로 첫 배포와 이전 버전 복구를 시연
+  condition:
+    pipeline:
+      lt: 4
+  action:
+    allocation:
+      development: 0.37
+      sales: 0.18
+      marketing: 0.3
+      support: 0.15
+    channel_budgets_krw:
+      개발자 커뮤니티 배포 예제: 90000
+      배포 오류 검색광고: 30000
+- purpose: 월간 상담을 결제로 연결하고 반복 문의를 줄인다. 지원 런타임 검사와 실패 로그 안내를 개선
+  condition: always
+  action:
+    allocation:
+      development: 0.2
+      sales: 0.42
+      marketing: 0.16
+      support: 0.22
+    channel_budgets_krw:
+      개발자 커뮤니티 배포 예제: 60000
+      배포 오류 검색광고: 45000

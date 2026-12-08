@@ -1,0 +1,88 @@
+id: 207
+team_assumption: 계획 2-5 기본 4인. CEO·영업 1명, 개발 2명, 운영·마케팅 1명, 인당 월 160시간.
+source: 추정. 매월 첫 일치 규칙을 적용한다. 검증한 제품 범위를 유지하고 피벗은 보류한다.
+rules:
+- purpose: 광고 매체와 납품 후 사용 범위를 확인한 음원·모델로 작업하고 인공지능 사용을 고지하고 결과물에 표시한다.
+  condition:
+    month: 1
+  action:
+    allocation:
+      development: 0.75
+      sales: 0.15
+      marketing: 0.05
+      support: 0.05
+    channel_budgets_krw:
+      편집자 커뮤니티 시연: 0
+      광고음악 검색: 0
+    apply_grant: true
+- purpose: 짧은 광고 영상의 장면 전환에 음악을 맞춰 납품용 음원을 만든다.
+  condition:
+    launched: false
+  action:
+    allocation:
+      development: 0.8
+      sales: 0.1
+      marketing: 0.05
+      support: 0.05
+    channel_budgets_krw:
+      편집자 커뮤니티 시연: 0
+      광고음악 검색: 0
+- purpose: 현금이 부족하면 유료 유입을 줄이고 진행 중인 구매를 마무리한다.
+  condition:
+    runway:
+      lt: 3
+  action:
+    allocation:
+      development: 0.15
+      sales: 0.55
+      marketing: 0.05
+      support: 0.25
+    channel_budgets_krw:
+      편집자 커뮤니티 시연: 0
+      광고음악 검색: 0
+- purpose: 상담이 밀리고 지출 여력이 있으면 고객 대응 인원을 한 명 늘린다.
+  condition:
+    capacity_pressure: true
+    runway:
+      gte: 12
+    cash:
+      gte: 80000000
+    team_size: 4
+  action:
+    allocation:
+      development: 0.2
+      sales: 0.5
+      marketing: 0.1
+      support: 0.2
+    channel_budgets_krw:
+      편집자 커뮤니티 시연: 28000
+      광고음악 검색: 9333
+    hire: 1
+- purpose: 출시 후 잠재 주문이 적으면 광고 영상 한 편의 납품용 음원의 체험 가격을 시험한다.
+  condition:
+    pipeline:
+      lt: 3
+    month:
+      gte: 4
+  action:
+    allocation:
+      development: 0.23
+      sales: 0.37
+      marketing: 0.3
+      support: 0.1
+    channel_budgets_krw:
+      편집자 커뮤니티 시연: 28000
+      광고음악 검색: 56000
+    price_krw_month: 16200
+- purpose: 상담 수요가 회복되면 편집자 커뮤니티 시연에 집중하고 기본 가격을 적용한다.
+  condition: always
+  action:
+    allocation:
+      development: 0.2
+      sales: 0.4
+      marketing: 0.25
+      support: 0.15
+    channel_budgets_krw:
+      편집자 커뮤니티 시연: 56000
+      광고음악 검색: 28000
+    price_krw_month: 19000

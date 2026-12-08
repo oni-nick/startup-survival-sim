@@ -1,0 +1,116 @@
+id: 10-k1
+name: Altair Health 변형 · 의원 청구 마감판
+korea_version: 환자 정보 없이 청구 묶음별 제출일·회신일·미확인 상태를 관리한다.
+segments:
+- name: 청구 마감을 직접 처리하는 의원
+  kind: b2b
+  population: 10000
+  reachable_share: 0.23
+  wtp_krw_month:
+  - 15000
+  - 43000
+  - 85000
+  support_hours_per_customer: 0.55
+market_basis: 스크리닝의 자체 청구 의원 추정을 사용한다. 모집단 단위는 원무 담당자가 아닌 의원이다.
+pricing:
+  model: subscription
+  price_krw_month: 39000
+  setup_fee_krw: 0
+  payment_method: card
+  is_recurring: true
+  unit: 사업체당 월 구독
+channels:
+- name: 원무실 온라인 시연
+  cac_krw:
+  - 38000
+  - 82000
+  - 170000
+  lag_months: 1
+  budget_share: 0.6
+- name: 의원 마감표 검색
+  cac_krw:
+  - 55000
+  - 120000
+  - 260000
+  lag_months: 0
+  budget_share: 0.4
+sales_cycle_months:
+- 0.25
+- 0.75
+- 2
+mvp_months:
+- 0.75
+- 1.5
+- 2.5
+gross_margin:
+- 0.72
+- 0.84
+- 0.92
+monthly_churn:
+- 0.025
+- 0.05
+- 0.095
+competitors:
+- name: 유비케어 의사랑
+  price_krw: 0
+  price_basis: 추정. 기도입 의원의 기존 차트 재사용 추가 지출
+  source_url: https://emrcert.mohw.go.kr/certifiState/useCertifiStateList.es?mid=a10502000000&currentPage=169
+  strength: 0.68
+  share_trigger: 0.05
+  response_probability: 0.18
+  response_type: feature_copy
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+- name: 비트컴퓨터 비트U차트
+  price_krw: 0
+  price_basis: 추정. 기도입 의원의 기존 차트 재사용 추가 지출
+  source_url: https://emrcert.mohw.go.kr/certifiState/useCertifiStateList.es?mid=a10502000000&currentPage=169
+  strength: 0.54
+  share_trigger: 0.05
+  response_probability: 0.23
+  response_type: feature_copy
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+annual_platform_free_probability: 0.15
+entrant_assumption: 추정. 연 신규 진입 기준 1.5곳, 시장 규모에 따른 증감은 공통 엔진을 따른다.
+regulation:
+  gate: conditional
+  scope: 묶음 식별자와 제출일·회신일·미확인 상태만 기록한다. 환자별 명세 입력, 심사 판단, 청구 전송은 범위 밖이다.
+  events:
+  - name: 입력 양식의 환자 식별정보 차단 점검
+    probability: 0.02
+    duration_months: 1
+    conversion_multiplier: 0.8
+    cost_krw: 120000
+    block_sales: false
+conversion_calibration: 0.4
+sources:
+  서비스와 업무 범위:
+  - https://www.ycombinator.com/companies/altair-health
+  - https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1031169451
+  - https://biz.hira.or.kr/contents/pdf/User_Manual.pdf#page=38
+  - https://www.hira.or.kr/ebooksc/2025/12/BZ202512182687663.pdf#page=24
+  - https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=282791
+  - https://www.data.go.kr/data/15051059/fileData.do
+  구매층: 스크리닝의 자체 청구 의원 추정을 사용한다. 모집단 단위는 원무 담당자가 아닌 의원이다.
+  경쟁사 요금 기준:
+  - https://emrcert.mohw.go.kr/certifiState/useCertifiStateList.es?mid=a10502000000&currentPage=169
+  - https://emrcert.mohw.go.kr/certifiState/useCertifiStateList.es?mid=a10502000000&currentPage=169
+  추정 범위: 공개 근거를 명시한 모집단과 대체재 요금 이외의 모든 수치 및 확률은 추정이다. 가격은 판매 실험의 제안가이고 경쟁 강도와 반응은 시나리오 값이다.
+  구매 확률: 추정. sim/params/korea_env.yaml의 conversion_calibration을 체험 후 구매 원확률에 한 번 곱한다. 민감도 계수는 0.3, 0.5, 0.7이다.
+  시장 배경: https://www.data.go.kr/data/15051059/fileData.do
+  월 이탈 범위 참고: https://chartmogul.com/blog/good-customer-churn-rate/

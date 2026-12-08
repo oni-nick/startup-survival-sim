@@ -1,0 +1,135 @@
+id: 166
+name: Quippy
+korea_version: 한국어 면접과 직장 대화를 텍스트 역할극으로 연습하고 피드백을 받는다.
+segments:
+- name: 한국어 면접·직장 대화 연습권 구매자
+  kind: b2c
+  population: 180000
+  reachable_share: 0.12
+  wtp_krw_month:
+  - 3000
+  - 8000
+  - 16000
+  support_hours_per_customer: 0.12
+market_basis: 청년 취업시험 준비 통계는 수요 지표다. 면접과 직장 대화를 준비하는 개인 모집단은 별도 추정했다.
+pricing:
+  model: one_time
+  price_krw_month: 7900
+  setup_fee_krw: 0
+  payment_method: card
+  is_recurring: false
+  unit: 개인 텍스트 역할극 회차 묶음
+channels:
+- name: 직무별 연습 예시 검색
+  cac_krw:
+  - 4500
+  - 12000
+  - 30000
+  budget_share: 0.65
+  lag_months: 0
+- name: 취업·직장인 커뮤니티
+  cac_krw:
+  - 6075
+  - 16200
+  - 40500
+  budget_share: 0.35
+  lag_months: 0
+sales_cycle_months:
+- 0
+- 0.1
+- 0.5
+mvp_months:
+- 0.75
+- 1.25
+- 2
+gross_margin:
+- 0.62
+- 0.78
+- 0.88
+monthly_churn:
+- 0
+- 0
+- 0
+conversion_calibration: 0.4
+competitors:
+- name: 잘봐요
+  price_krw: 4900
+  price_basis: 음성 면접 낱회 약 4900원
+  source_url: https://welldone-interview.co.kr/en/dwe-interview/intro
+  strength: 0.72
+  share_trigger: 0.05
+  response_probability: 0.26
+  response_type: either
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+- name: 에듀스
+  price_krw: 25000
+  price_basis: 개인 면접 이용권, 부가세 별도
+  source_url: https://m.educe.co.kr/voucher/purchase
+  strength: 0.59
+  share_trigger: 0.05
+  response_probability: 0.18
+  response_type: feature_copy
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+- name: 프리터뷰
+  price_krw: 0
+  price_basis: 비회원 일일 무료 체험 범위
+  source_url: https://preterview.com/guide/ai-mock-interview-comparison-2026
+  strength: 0.48
+  share_trigger: 0.05
+  response_probability: 0.14
+  response_type: feature_copy
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+annual_platform_free_probability: 0.16
+regulation:
+  gate: conditional
+  scope: 실명과 회사명 없이 역할극을 진행하고 시작 전에 생성형 AI 사용을 알린다.
+  events:
+  - name: 대화 예시 개인정보 점검
+    probability: 0.02
+    duration_months: 1
+    conversion_multiplier: 0.8
+    cost_krw: 150000
+sources:
+  서비스와 국내화:
+  - https://www.ycombinator.com/companies/quippy
+  - 한국 적용 범위는 검증 메모에 근거한 추정
+  모집단:
+  - https://mods.go.kr/board.es?act=view&bid=210&list_no=446080&mid=a10301010000
+  - 청년 취업시험 준비 통계는 수요 지표다. 면접과 직장 대화를 준비하는 개인 모집단은 별도 추정했다.
+  규제와 설계 근거:
+  - https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1006184211
+  - https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031809549
+  경쟁 상품 및 가격:
+  - https://welldone-interview.co.kr/en/dwe-interview/intro
+  - https://m.educe.co.kr/voucher/purchase
+  - https://preterview.com/guide/ai-mock-interview-comparison-2026
+  채널 비용:
+  - https://inside.ampm.co.kr/insight/10257
+  - 클릭 비용 참고. 채널별 유료 고객 획득비는 추정
+  월 이탈률: 건별 결제로 월 구독 이탈 없음. 최초 결제만 모형화한다.
+  그 밖의 값: 추정. 자사 요금·원가·기간, 도달 비중·지원 시간·지불의사, 채널 비중·지연, 규제 사건과 경쟁 반응은 가상 운영 조건이다. 신규 진입은 공통 환경을 따른다.
+  전환 보정: 추정. 동일한 국내 상품의 체험 후 구매 실측값이 없어 공통 환경의 0.4를 사용한다. 페르소나 원확률에 한 번 곱하며 민감도 비교값은 0.3·0.5·0.7이다.

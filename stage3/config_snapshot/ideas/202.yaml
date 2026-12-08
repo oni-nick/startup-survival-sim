@@ -1,0 +1,119 @@
+id: '202'
+name: Summer Engine
+korea_version: 제작·비공개 테스트 도구를 제공하고 완성작 공개와 판매는 기존 유통사에 맡긴다.
+segments:
+- name: 내부 시제품을 만드는 인디 게임 제작팀
+  kind: b2b
+  population: 3500
+  reachable_share: 0.24
+  wtp_krw_month:
+  - 13050
+  - 27550
+  - 46400
+  support_hours_per_customer: 0.65
+market_basis: 게임백서의 제작·배급 종사자는 인원 단위다. 구매팀 수는 재검토한 심사표의 수천 곳 추정.
+pricing:
+  model: one_time
+  price_krw_month: 29000
+  setup_fee_krw: 0
+  is_recurring: false
+  payment_method: card
+  unit: 비공개 시제품 생성 크레디트 묶음
+  measurement: 첫 묶음 결제만 집계한다. 월별 지불의사 필드는 해당 월 단건 구매 한도이며 구독 이탈률은 0이다.
+channels:
+- name: 인디 제작자 예제 공유
+  cac_krw:
+  - 7000
+  - 18000
+  - 48000
+  lag_months: 0
+  budget_share: 0.6
+- name: 게임 제작 템플릿 검색
+  cac_krw:
+  - 13000
+  - 32000
+  - 80000
+  lag_months: 0
+  budget_share: 0.4
+sales_cycle_months:
+- 0
+- 0.25
+- 1
+mvp_months:
+- 1
+- 2
+- 3
+gross_margin:
+- 0.35
+- 0.58
+- 0.76
+monthly_churn:
+- 0
+- 0
+- 0
+conversion_calibration: 0.4
+calibration_sensitivity:
+- 0.3
+- 0.5
+- 0.7
+competition_entry: 추정. 공통 환경의 연 1~2곳 진입률을 사용하며 엔진이 시장 규모로 조정한다.
+competitors:
+- name: 슈퍼캣 펑크랜드
+  price_krw: 0
+  source_url: https://docs.punkland.io/punkland
+  price_basis: 검증 자료의 무료 제작 도구
+  strength: 0.78
+  share_trigger: 0.05
+  response_probability: 0.32
+  response_type: feature_copy
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: true
+  annual_free_probability: 0.15
+- name: 엔트리
+  price_krw: 0
+  source_url: https://playentry.org/download/offline
+  price_basis: 검증 자료의 무료 오프라인 제작 프로그램
+  strength: 0.5
+  share_trigger: 0.05
+  response_probability: 0.28
+  response_type: feature_copy
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+regulation:
+  gate: none
+  events: []
+  scope: 제작팀 내부에서만 규칙을 수정하고 실행한다. 외부 테스트 모집과 유통은 제품 범위 밖이다.
+sources:
+  한국화:
+  - https://www.ycombinator.com/companies/summer-engine
+  - https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=291207
+  - https://www.law.go.kr/lsInfoP.do?lsiSeq=282791
+  경쟁제품:
+  - https://docs.punkland.io/punkland
+  - https://playentry.org/download/offline
+  모형입력: 추정. 출처에 명시한 공개 가격 외의 금액·기간·확률·시간·수량·도달률·경쟁 반응·정책 임계값은 가상 입력이다.
+  검증자료:
+  - https://www.ycombinator.com/companies/summer-engine
+  - https://docs.punkland.io/punkland
+  - https://www.pangyotechnovalley.org/base/board/read?boardManagementNo=16&boardNo=3971&menuLevel=2&menuNo=15
+  - https://www.connect.or.kr/programs
+  - https://playentry.org/download/offline
+  - https://welcon.kocca.kr/ko/info/business/1957374
+  - https://www.law.go.kr/법령/게임산업진흥에관한법률/제21조
+  - https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=291207&viewCls=lsRvsDocInfoR
+  이탈_참고: https://chartmogul.com/blog/good-customer-churn-rate/
+annual_platform_free_probability: 0

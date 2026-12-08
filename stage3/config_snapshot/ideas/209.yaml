@@ -1,0 +1,112 @@
+id: 209
+name: Telamont
+korea_version: 한글 시방서와 도면의 불일치 후보를 표시하고 최종 검토는 담당 설계자가 수행한다.
+segments:
+- name: 설계도서를 대조하는 시공사 기술팀
+  kind: b2b
+  population: 12316
+  reachable_share: 0.16
+  wtp_krw_month:
+  - 55000
+  - 110000
+  - 170000
+  support_hours_per_customer: 1.8
+market_basis: 대한건설협회 회원사를 시공사 측 모수로 삼고 도서 형식과 기술팀 접촉 가능성을 도달률에 반영한다.
+pricing:
+  model: one_time
+  price_krw_month: 99000
+  setup_fee_krw: 0
+  payment_method: card
+  is_recurring: false
+  unit: 자재표와 시방서 한 묶음 선결제
+channels:
+- name: 기술팀 원격 시연
+  cac_krw:
+  - 60000
+  - 125000
+  - 250000
+  lag_months: 1
+  budget_share: 0.6
+- name: 시방서 검토 검색
+  cac_krw:
+  - 90000
+  - 190000
+  - 380000
+  lag_months: 0
+  budget_share: 0.4
+sales_cycle_months:
+- 0.25
+- 0.75
+- 2
+mvp_months:
+- 1.5
+- 2.5
+- 4
+gross_margin:
+- 0.49
+- 0.66
+- 0.81
+monthly_churn:
+- 0
+- 0
+- 0
+competitors:
+- name: EOM 도면검토
+  price_krw: 110000
+  price_basis: 수전별 전문 검토 선결제, 부가세 포함
+  source_url: https://www.eom.co.kr/bluecart/goods/dwg_study.htm
+  strength: 0.68
+  share_trigger: 0.05
+  response_probability: 0.18
+  response_type: either
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+- name: 코너스톤 도면관리
+  price_krw: 20000
+  price_basis: Standard 1인 월 요금, 부가세 별도
+  source_url: https://csttec.com/dms/price
+  strength: 0.54
+  share_trigger: 0.05
+  response_probability: 0.23
+  response_type: either
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+annual_platform_free_probability: 0.06
+entrant_assumption: 추정. 연 신규 진입 기준 1.5곳, 시장 규모에 따른 증감은 공통 엔진을 따른다.
+regulation:
+  gate: conditional
+  scope: 텍스트가 있는 자재표와 시방서의 의심 위치만 제시한다. 설계자가 수정과 승인을 맡는다.
+  events:
+  - name: 도면 사용권 재확인
+    probability: 0.02
+    duration_months: 1
+    conversion_multiplier: 0.8
+    cost_krw: 120000
+    block_sales: false
+conversion_calibration: 0.4
+sources:
+  서비스와 업무 범위:
+  - https://www.ycombinator.com/companies/telamont
+  - https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1070853&cbIdx=86
+  구매층: 대한건설협회 회원사를 시공사 측 모수로 삼고 도서 형식과 기술팀 접촉 가능성을 도달률에 반영한다.
+  경쟁사 요금 기준:
+  - https://www.eom.co.kr/bluecart/goods/dwg_study.htm
+  - https://csttec.com/dms/price
+  추정 범위: 공개 근거를 명시한 모집단과 대체재 요금 이외의 모든 수치 및 확률은 추정이다. 가격은 판매 실험의 제안가이고 경쟁 강도와 반응은 시나리오 값이다.
+  구매 확률: 추정. sim/params/korea_env.yaml의 conversion_calibration을 체험 후 구매 원확률에 한 번 곱한다. 민감도 계수는 0.3, 0.5, 0.7이다.
+  시장 배경: https://www.cak.or.kr/lay1/program/S1T149C158/stat/statisticsMemberProgram.do
+  업무 경계: https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1026114947

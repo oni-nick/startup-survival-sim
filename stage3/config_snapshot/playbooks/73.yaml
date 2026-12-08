@@ -1,0 +1,129 @@
+id: '73'
+team: 계획 기본 4인. 대표·영업 1명, 개발 2명, 운영·마케팅 1명. 1인당 월 160시간.
+basis: 추정. 매월 첫 일치 규칙을 적용한다. 지원사업 신청은 자격 충족 시나리오에 한한다.
+rules:
+- condition:
+    launched: false
+  rationale: 접수 메모로 만든 배정안을 기존 일정과 대조할 수 있는 시제품을 만들고 원격 시험을 모집한다.
+  action:
+    allocation:
+      development: 0.74
+      sales: 0.16
+      marketing: 0.04
+      support: 0.06
+    channel_budgets_krw:
+      수리 접수 프로그램 검색: 0
+      서비스센터 배정표 시연: 0
+    apply_grant: true
+- condition:
+    runway:
+      lt: 3
+  rationale: 현금 회수가 가까운 기존 문의에 시간을 배정한다.
+  action:
+    allocation:
+      development: 0.12
+      sales: 0.56
+      marketing: 0.02
+      support: 0.3
+    channel_budgets_krw:
+      수리 접수 프로그램 검색: 0
+      서비스센터 배정표 시연: 0
+- condition:
+    capacity_pressure: true
+    team_size: 4
+    runway:
+      gte: 10
+    mrr:
+      gte: 8000000
+  rationale: 고객 지원을 담당할 운영 인력을 채용한다. 우선 과제는 기사 접근 권한 점검이다.
+  action:
+    allocation:
+      development: 0.18
+      sales: 0.2
+      marketing: 0.06
+      support: 0.56
+    channel_budgets_krw:
+      수리 접수 프로그램 검색: 85000
+      서비스센터 배정표 시연: 0
+    hire: 1
+- condition:
+    capacity_pressure: true
+  rationale: 추가 유입을 줄이고 고객 지원 시간을 늘린다. 우선 과제는 기사 접근 권한 점검이다.
+  action:
+    allocation:
+      development: 0.2
+      sales: 0.16
+      marketing: 0.04
+      support: 0.6
+    channel_budgets_krw:
+      수리 접수 프로그램 검색: 0
+      서비스센터 배정표 시연: 0
+- condition:
+    churn:
+      gt: 0
+    churn_reason: 배정 오류
+  rationale: 접수 메모로 만든 배정안을 기존 일정과 대조해 해지 원인을 수정한다.
+  action:
+    allocation:
+      development: 0.48
+      sales: 0.18
+      marketing: 0.04
+      support: 0.3
+    channel_budgets_krw:
+      수리 접수 프로그램 검색: 0
+      서비스센터 배정표 시연: 85000
+- condition:
+    churn:
+      gt: 0
+    churn_reason: 가격
+  rationale: 가격 부담 해지에 대응해 낮은 월정액을 시험한다.
+  action:
+    allocation:
+      development: 0.15
+      sales: 0.45
+      marketing: 0.1
+      support: 0.3
+    channel_budgets_krw:
+      수리 접수 프로그램 검색: 170000
+      서비스센터 배정표 시연: 0
+    price_krw_month: 50000
+- condition:
+    month:
+      gte: 8
+    customers: 0
+    pipeline: 0
+  rationale: 중복 방문을 확인하는 접수·작업표 상품으로 범위를 좁혀 재시연한다.
+  action:
+    allocation:
+      development: 0.6
+      sales: 0.28
+      marketing: 0.07
+      support: 0.05
+    channel_budgets_krw:
+      수리 접수 프로그램 검색: 0
+      서비스센터 배정표 시연: 170000
+    pivot: true
+- condition:
+    pipeline:
+      lt: 5
+  rationale: 접수 메모로 만든 배정안을 기존 일정과 대조하는 원격 시연으로 견적 문의를 확보한다.
+  action:
+    allocation:
+      development: 0.18
+      sales: 0.5
+      marketing: 0.22
+      support: 0.1
+    channel_budgets_krw:
+      수리 접수 프로그램 검색: 170000
+      서비스센터 배정표 시연: 340000
+- condition: always
+  rationale: 기존 문의의 유료 도입을 지원하고 재구매 사유를 확인한다.
+  action:
+    allocation:
+      development: 0.19
+      sales: 0.47
+      marketing: 0.12
+      support: 0.22
+    channel_budgets_krw:
+      수리 접수 프로그램 검색: 340000
+      서비스센터 배정표 시연: 170000
