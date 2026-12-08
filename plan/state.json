@@ -894,11 +894,11 @@
       "web_search": false,
       "checkpoint": null,
       "instructions": "Implement the shared Korean-market monthly engine (pure Python + numpy, deterministic per seed, NO LLM/network calls):\n- sim/schema.py: pydantic models for the idea card (plan 2-2 YAML; uncertain values are [low, mid, high] triangular), persona file rows (2-3), playbook (2-5 rule policy, condition->action rules). Provide `python -m sim.validate_card <idea_yaml>` (exit 0 valid, 1 invalid) that also validates sim/personas/<id>.jsonl and sim/playbooks/<id>.yaml if present.\n- sim/params/korea_env.yaml: plan 2-6 values, preferring data/kr_sim_params.json (keep ids, source_url, is_estimate). Never edit data/ originals.\n- sim/engine.py: monthly turn per 3-1 (events, team decision via policy, product progress/MVP, funnel by channel/persona, churn, cash flow incl. salary scenarios A/B/C, 4대보험, VAT quarterly, B2B collection lag, grants as probabilistic delayed inflows with a flag to disable, competitor rules 2-4, team capacity 2-5). Event log per month (for stories later). Failure = cash < 0.\n- sim/run.py: `python -m sim.run --ideas shortlist --reps 50 --scenarios all` with common random numbers and seed = 1000*idea_index + rep (map string ids like '57-k1' to a stable integer). Scenarios = capital {5천만,1억,3억} x salary {A,B,C}. Outputs parquet per run under stage3/runs/ (gitignored) + summary CSV with plan 3-3 metrics + Sim score 3-4.\n- sim/tests/: sanity tests (0 customers -> cash falls by fixed cost each month; doubling price lowers conversion; same seed = same result; schema validation of a sample card in sim/tests/fixtures/). Keep code simple; ~1,300 lines max.",
-      "status": "todo",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "last_error": null,
-      "started_at": null,
-      "finished_at": null
+      "started_at": "2026-12-09 01:41:03 KST",
+      "finished_at": "2026-12-09 01:53:31 KST"
     },
     {
       "id": "W21",

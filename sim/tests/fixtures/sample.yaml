@@ -1,0 +1,15 @@
+id: 57-k1
+name: 표본 서비스
+korea_version: 가상의 월 구독 업무 도구
+segments:
+  - {name: 소기업, population: 100000, reachable_share: 0.5, wtp_krw_month: [30000, 50000, 90000]}
+pricing: {model: subscription, price_krw_month: 40000, setup_fee_krw: 10000}
+channels:
+  - {name: 검색, cac_krw: [10000, 15000, 20000]}
+sales_cycle_months: [0, 0, 0]
+mvp_months: [0, 0, 0]
+gross_margin: [0.75, 0.75, 0.75]
+monthly_churn: [0.05, 0.05, 0.05]
+competitors: []
+regulation: {gate: none, events: []}
+sources: [추정, https://www.notion.com/pricing]
