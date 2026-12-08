@@ -1,0 +1,123 @@
+id: 32-k1
+name: Blinka 변형 · 외화 매출 대사
+korea_version: 법인이 직접 내려받은 외화 입금표와 인보이스를 브라우저에서 대조한다.
+segments:
+- name: 외화 인보이스를 직접 대사하는 수출사
+  kind: b2b
+  population: 10000
+  reachable_share: 0.1
+  wtp_krw_month:
+  - 34500
+  - 69000
+  - 110400
+  support_hours_per_customer: 1.6
+market_basis: 관세청 수출 중소·중견기업 중 반복 외화 청구와 자체 경리 기능이 있는 법인 수를 추정했다.
+pricing:
+  model: subscription
+  price_krw_month: 69000
+  setup_fee_krw: 0
+  payment_method: invoice
+  unit: 업체당 월 구독
+channels:
+- name: 외화 대사 양식 검색
+  cac_krw:
+  - 95000
+  - 210000
+  - 430000
+  budget_share: 0.6
+  lag_months: 0
+- name: 수출 경리 온라인 세미나
+  cac_krw:
+  - 118750
+  - 262500
+  - 537500
+  budget_share: 0.4
+  lag_months: 1
+sales_cycle_months:
+- 0.25
+- 1
+- 2
+mvp_months:
+- 1
+- 2
+- 3
+gross_margin:
+- 0.72
+- 0.84
+- 0.93
+monthly_churn:
+- 0.018
+- 0.035
+- 0.065
+competitors:
+- name: 이카운트 ERP
+  price_krw: 40000
+  price_basis: ERP 월 요금
+  source_url: https://www.ecount.com/kr/ecount/join/ecount-faqs
+  strength: 0.76
+  share_trigger: 0.05
+  response_probability: 0.28
+  response_type: either
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4
+  - 6
+  platform: false
+  annual_free_probability: 0
+- name: 웹케시 경리나라
+  price_krw: 69000
+  price_basis: 표준형 월 요금, 부가세 별도
+  source_url: https://kyungrinara.com/home/home_1000.html
+  strength: 0.58
+  share_trigger: 0.05
+  response_probability: 0.2
+  response_type: either
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4
+  - 6
+  platform: false
+  annual_free_probability: 0
+annual_platform_free_probability: 0.08
+regulation:
+  gate: conditional
+  scope: 사용자가 확보한 법인 파일을 브라우저 안에서 비교하고 차액을 표시한다. 계좌 접속이나 송금 지시는 취급하지 않는다.
+  events:
+  - name: 파일 반출 여부 사내 검토
+    probability: 0.025
+    duration_months: 1
+    conversion_multiplier: 0.8
+    cost_krw: 150000
+conversion_calibration: 0.4
+calibration_sensitivity:
+- 0.3
+- 0.5
+- 0.7
+sources:
+  서비스와 국내 경쟁 상품 및 시장·규제 근거:
+  - https://www.ycombinator.com/companies/blinka
+  - https://www.ecount.com/kr/ecount/join/ecount-faqs
+  - https://kyungrinara.com/home/home_1000.html
+  - https://www.wehago.com/landing/ko/tpayplan/
+  - https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0002&lsiSeq=290247&urlMode=lsScJoRltInfoR
+  - https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10184463
+  시장 규모와 가격: 검증 메모의 국내 모집단 및 비교 상품을 참고했다. 실제 구매층의 수·도달률·지불의사·자사 구독료는 추정이다. 경쟁 가격 조건은 각 price_basis에 표시했다.
+  영업 비용:
+  - https://inside.ampm.co.kr/insight/60037
+  - 추정. 업종별 유료 고객 획득비에는 광고·시연 비용을 포함했다.
+  월 이탈률:
+  - https://chartmogul.com/blog/good-customer-churn-rate/
+  - 글로벌 SaaS 자료를 국내 세부 업종에 적용한 추정.
+  전환 보정:
+  - https://chartmogul.com/ko/reports/saas-conversion-report/
+  - 동일 국내 고객군의 실측 전환율이 없어 공통 환경의 보정계수 0.4를 채택했다(추정). 구매 원확률에 엔진이 한 번 곱한다.
+  운영 가정: 추정. 지원 시간·영업 및 개발 기간·마진·채널 비중·지연·경쟁 반응·무료화·규제 사건의 모든 수치와 페르소나 및 월간 정책 수치는 가상 실험값이다. 신규 진입은 공통 환경의 시장 규모
+    연동 규칙을 따른다.
