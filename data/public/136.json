@@ -1,0 +1,259 @@
+{
+  "id": "136",
+  "values": [
+    {
+      "name": "네이버 월간 검색수요 (사무실임대,공장임대)",
+      "value": 79.26467,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2024-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (사무실임대,공장임대)",
+      "value": 79.61432,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2025-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (사무실임대,공장임대)",
+      "value": 93.63212,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2025-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (사무실임대,공장임대)",
+      "value": 100,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2025-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (사무실임대,공장임대)",
+      "value": 90.72896,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2025-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (사무실임대,공장임대)",
+      "value": 80.03814,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2025-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (사무실임대,공장임대)",
+      "value": 88.01652,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2025-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (사무실임대,공장임대)",
+      "value": 96.21741,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2025-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (사무실임대,공장임대)",
+      "value": 86.48018,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2025-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (사무실임대,공장임대)",
+      "value": 87.93176,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2025-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (사무실임대,공장임대)",
+      "value": 68.24539,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2025-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (사무실임대,공장임대)",
+      "value": 66.04153,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2025-11",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (사무실임대,공장임대)",
+      "value": 64.33566,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2025-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (사무실임대,공장임대)",
+      "value": 70.089,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2026-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (사무실임대,공장임대)",
+      "value": 57.07777,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2026-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (사무실임대,공장임대)",
+      "value": 72.07035,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2026-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (사무실임대,공장임대)",
+      "value": 64.30387,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2026-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (사무실임대,공장임대)",
+      "value": 59.29222,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2026-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (사무실임대,공장임대)",
+      "value": 62.66158,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2026-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (사무실임대,공장임대)",
+      "value": 64.81246,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2026-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (사무실임대,공장임대)",
+      "value": 64.90781,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2026-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (사무실임대,공장임대)",
+      "value": 60.57427,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2026-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (사무실임대,공장임대)",
+      "value": 60.53189,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2026-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (사무실임대,공장임대)",
+      "value": 54.77855,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2026-11",
+      "is_estimate": false
+    },
+    {
+      "name": "전국 제조업 사업체 수 (전국사업체조사 잠정치)",
+      "value": 504728,
+      "unit": "개 사업체",
+      "source_url": "https://www.mods.go.kr/boardDownload.es?bid=233&list_no=438719&seq=7#page=6",
+      "date": "2024",
+      "is_estimate": false
+    },
+    {
+      "name": "부동산플래닛 탐색플러스 월 구독료",
+      "value": 9900,
+      "unit": "원/월 (부가세 포함)",
+      "source_url": "https://www.bdsplanet.com/products",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "부동산플래닛 탐색플러스 연 구독료",
+      "value": 95040,
+      "unit": "원/년 (부가세 포함)",
+      "source_url": "https://www.bdsplanet.com/products",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "부동산플래닛 한국 앱스토어 누적 별점 평가",
+      "value": 17,
+      "unit": "건",
+      "source_url": "https://itunes.apple.com/lookup?id=1621637899&country=kr",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "부동산플래닛 한국 앱스토어 최신순 첫 페이지 본문 리뷰 표본",
+      "value": 12,
+      "unit": "건 (조회 표본)",
+      "source_url": "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=1621637899/sortby=mostrecent/json",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "부동산플래닛 공개 리뷰에 나타난 불편",
+      "value": "앱을 열 때마다 다시 로그인해야 한다고 보고했다.",
+      "unit": "리뷰 사례",
+      "source_url": "https://apps.apple.com/kr/app/id1621637899?platform=iphone&see-all=reviews",
+      "date": "2025-07-08",
+      "is_estimate": false
+    }
+  ],
+  "sources": [
+    "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+    "https://www.mods.go.kr/boardDownload.es?bid=233&list_no=438719&seq=7#page=6",
+    "https://www.bdsplanet.com/products",
+    "https://itunes.apple.com/lookup?id=1621637899&country=kr",
+    "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=1621637899/sortby=mostrecent/json",
+    "https://apps.apple.com/kr/app/id1621637899?platform=iphone&see-all=reviews"
+  ],
+  "unavailable": [
+    "네이버 검색광고의 키워드별 절대 월간 검색수와 클릭당 비용은 광고 계정 자료가 필요하다.",
+    "제조업 사업체 통계에서 이전·증설 후보지를 직접 비교하는 기업 총무팀 수를 분리할 수 없다.",
+    "공개 리뷰만으로 불만 유형별 발생률을 확인할 수 없다.",
+    "한국 앱스토어 본문 리뷰 전체의 누적 건수는 확인되지 않았다."
+  ]
+}

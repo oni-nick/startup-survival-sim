@@ -1,0 +1,267 @@
+{
+  "id": "20",
+  "values": [
+    {
+      "name": "네이버 월간 검색수요 (식자재유통,식자재발주,식자재주문)",
+      "value": 30.03814,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2024-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (식자재유통,식자재발주,식자재주문)",
+      "value": 28.87264,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2025-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (식자재유통,식자재발주,식자재주문)",
+      "value": 28.85145,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2025-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (식자재유통,식자재발주,식자재주문)",
+      "value": 31.80758,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2025-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (식자재유통,식자재발주,식자재주문)",
+      "value": 29.6673,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2025-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (식자재유통,식자재발주,식자재주문)",
+      "value": 26.65819,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2025-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (식자재유통,식자재발주,식자재주문)",
+      "value": 28.70311,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2025-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (식자재유통,식자재발주,식자재주문)",
+      "value": 31.00233,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2025-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (식자재유통,식자재발주,식자재주문)",
+      "value": 27.96143,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2025-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (식자재유통,식자재발주,식자재주문)",
+      "value": 24.45433,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2025-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (식자재유통,식자재발주,식자재주문)",
+      "value": 24.89934,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2025-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (식자재유통,식자재발주,식자재주문)",
+      "value": 23.06632,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2025-11",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (식자재유통,식자재발주,식자재주문)",
+      "value": 20.88366,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2025-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (식자재유통,식자재발주,식자재주문)",
+      "value": 22.75905,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2026-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (식자재유통,식자재발주,식자재주문)",
+      "value": 18.10764,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2026-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (식자재유통,식자재발주,식자재주문)",
+      "value": 21.2545,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2026-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (식자재유통,식자재발주,식자재주문)",
+      "value": 19.48506,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2026-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (식자재유통,식자재발주,식자재주문)",
+      "value": 21.05318,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2026-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (식자재유통,식자재발주,식자재주문)",
+      "value": 19.56982,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2026-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (식자재유통,식자재발주,식자재주문)",
+      "value": 19.27315,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2026-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (식자재유통,식자재발주,식자재주문)",
+      "value": 18.70099,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2026-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (식자재유통,식자재발주,식자재주문)",
+      "value": 18.34075,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2026-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (식자재유통,식자재발주,식자재주문)",
+      "value": 16.63488,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2026-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (식자재유통,식자재발주,식자재주문)",
+      "value": 16.1051,
+      "unit": "상대지수 (전체 이용자·기기, 다섯 검색어 묶음의 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+      "date": "2026-11",
+      "is_estimate": false
+    },
+    {
+      "name": "전국 음식료품 도매 사업체 수 (담배 제외, 통계청 서비스업조사)",
+      "value": 117.6,
+      "unit": "천 개 사업체",
+      "source_url": "https://atfis.or.kr/home/pdf/file.do?file=%2Fboard%2F202302%2F0dfd28e7-07af-4116-a9a6-c181e87d620e.pdf#page=66",
+      "date": "2020",
+      "is_estimate": false
+    },
+    {
+      "name": "이카운트 ERP 기본 사용료",
+      "value": 40000,
+      "unit": "원/월 (부가세 별도)",
+      "source_url": "https://www.ecount.com/kr/ecount/join/pricing",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "이카운트 ERP 최초 가입비",
+      "value": 200000,
+      "unit": "원/회 (부가세 별도)",
+      "source_url": "https://www.ecount.com/kr/ecount/join/pricing",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "이카운트 ERP 연 선납 사용료",
+      "value": 440000,
+      "unit": "원/년 (부가세 별도)",
+      "source_url": "https://www.ecount.com/kr/ecount/join/pricing",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "이카운트ERP 한국 앱스토어 누적 별점 평가",
+      "value": 99,
+      "unit": "건",
+      "source_url": "https://itunes.apple.com/lookup?id=913034041&country=kr",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "이카운트ERP 한국 앱스토어 최신순 첫 페이지 본문 리뷰 표본",
+      "value": 50,
+      "unit": "건 (조회 표본)",
+      "source_url": "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=913034041/sortby=mostrecent/json",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "이카운트ERP 공개 리뷰에 나타난 불편",
+      "value": "알림을 눌러도 빈 화면이 나오고 읽은 알림 숫자가 남는다고 보고했다.",
+      "unit": "리뷰 사례",
+      "source_url": "https://apps.apple.com/kr/app/id913034041?platform=iphone&see-all=reviews",
+      "date": "2022-05-27",
+      "is_estimate": false
+    }
+  ],
+  "sources": [
+    "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93d833422df8402cee27ec5d99219a95",
+    "https://atfis.or.kr/home/pdf/file.do?file=%2Fboard%2F202302%2F0dfd28e7-07af-4116-a9a6-c181e87d620e.pdf#page=66",
+    "https://www.ecount.com/kr/ecount/join/pricing",
+    "https://itunes.apple.com/lookup?id=913034041&country=kr",
+    "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=913034041/sortby=mostrecent/json",
+    "https://apps.apple.com/kr/app/id913034041?platform=iphone&see-all=reviews"
+  ],
+  "unavailable": [
+    "네이버 검색광고의 키워드별 절대 월간 검색수와 클릭당 비용은 광고 계정 자료가 필요하다.",
+    "도매업 통계에서 식당의 메시지 주문을 직접 입력하는 도매상 수를 분리할 수 없다.",
+    "공개 리뷰만으로 불만 유형별 발생률을 확인할 수 없다.",
+    "한국 앱스토어 본문 리뷰 전체의 누적 건수는 확인되지 않았다."
+  ]
+}
