@@ -2407,11 +2407,11 @@
       "web_search": true,
       "checkpoint": null,
       "instructions": "Build 7-10 acquirer profiles (네이버, 카카오, 토스, 쿠팡, 우아한형제들, 당근, 야놀자, sector #1s) with strategic interests and recent acquisitions (web search, cite URLs) in runs/acquirer_profiles.md. For each top-10 idea use its 18-month state (deep run if present, else fast-mode median) and score interest 0-5, reason, price range (revenue multiple + basis) per acquirer -> runs/acquirers.csv. Cross-validation by Grok cannot run tonight: write a random 20% sample (seed 20261209) of the LLM judgments (cards, acquirer, red-team, panel) to runs/crosscheck_queue.jsonl for a morning cross-check, and say so.",
-      "status": "todo",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "last_error": null,
-      "started_at": null,
-      "finished_at": null
+      "started_at": "2026-12-09 04:45:10 KST",
+      "finished_at": "2026-12-09 04:50:33 KST"
     },
     {
       "id": "W66",
