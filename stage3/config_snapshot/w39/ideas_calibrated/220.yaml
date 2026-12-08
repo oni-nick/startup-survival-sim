@@ -1,0 +1,114 @@
+id: 220
+name: Trepo
+korea_version: 사용자가 재고를 입력하면 부족한 품목을 고르고 국내 장보기몰에서 직접 주문하도록 연결한다.
+segments:
+- name: 재고를 공유하는 온라인 장보기 가구
+  kind: b2c
+  population: 23250000
+  reachable_share: 0.008
+  wtp_krw_month:
+  - 0
+  - 3500
+  - 7500
+  support_hours_per_customer: 0.04
+market_basis: 총조사의 전체 가구가 상한이다. 온라인 장보기, 재고 기록 의향, 초기 채널 접촉을 모두 만족하는 비율을 도달률로 추정했다.
+pricing:
+  model: subscription
+  price_krw_month: 3900
+  setup_fee_krw: 0
+  payment_method: card
+  is_recurring: true
+  unit: 가구당 월 구독
+channels:
+- name: 집밥 식단 검색
+  cac_krw:
+  - 7500
+  - 15500
+  - 33000
+  lag_months: 0
+  budget_share: 0.6
+- name: 장보기 가족 커뮤니티
+  cac_krw:
+  - 4800
+  - 9900
+  - 24000
+  lag_months: 0
+  budget_share: 0.4
+sales_cycle_months:
+- 0
+- 0.1
+- 0.5
+mvp_months:
+- 0.75
+- 1.5
+- 2.5
+gross_margin:
+- 0.64
+- 0.78
+- 0.9
+monthly_churn:
+- 0.07
+- 0.13
+- 0.23
+competitors:
+- name: 냉집사
+  price_krw: 0
+  price_basis: 바코드 등록 무료
+  source_url: https://apps.apple.com/kr/app/id6768685652
+  strength: 0.68
+  share_trigger: 0.05
+  response_probability: 0.18
+  response_type: feature_copy
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+- name: 만개의레시피
+  price_krw: 0
+  price_basis: 무료 다운로드 기준, 앱 내 구입 별도
+  source_url: https://apps.apple.com/kr/app/id494190282
+  strength: 0.54
+  share_trigger: 0.05
+  response_probability: 0.23
+  response_type: feature_copy
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+annual_platform_free_probability: 0.18
+entrant_assumption: 추정. 연 신규 진입 기준 1.5곳, 시장 규모에 따른 증감은 공통 엔진을 따른다.
+regulation:
+  gate: conditional
+  scope: 품목 목록과 판매처 링크를 제공하고 판매처에서 주문·결제를 받는다.
+  events:
+  - name: 판매처 이동 경로 재검토
+    probability: 0.02
+    duration_months: 1
+    conversion_multiplier: 0.8
+    cost_krw: 120000
+    block_sales: false
+conversion_calibration: 0.4
+sources:
+  서비스와 업무 범위:
+  - https://www.ycombinator.com/companies/trepo
+  구매층: 총조사의 전체 가구가 상한이다. 온라인 장보기, 재고 기록 의향, 초기 채널 접촉을 모두 만족하는 비율을 도달률로 추정했다.
+  경쟁사 요금 기준:
+  - https://apps.apple.com/kr/app/id6768685652
+  - https://apps.apple.com/kr/app/id494190282
+  추정 범위: 공개 근거를 명시한 모집단과 대체재 요금 이외의 모든 수치 및 확률은 추정이다. 가격은 판매 실험의 제안가이고 경쟁 강도와 반응은
+    시나리오 값이다.
+  구매 확률: 추정. sim/params/korea_env.yaml의 conversion_calibration을 체험 후 구매 원확률에 한 번 곱한다.
+    민감도 계수는 0.3, 0.5, 0.7이다.
+  시장 배경: https://www.census.go.kr/sub/ehpp/db/ehppdb100m01
+  업무 경계: https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1025742415
+  월 이탈 범위 참고: https://revenuecat.com/blog/growth/subscription-app-trends-benchmarks-2026

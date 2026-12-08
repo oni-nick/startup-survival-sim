@@ -1,0 +1,117 @@
+id: 20
+team_assumption: 계획 2-5 기본 4인. 대표·영업 1명, 개발 2명, 운영·마케팅 1명, 인당 월 160시간.
+basis: 추정. 매월 직전 상태에 처음 맞는 규칙을 적용한다. 예산은 월 원 단위다.
+rules:
+- condition:
+    launched: false
+  rationale: 상자와 낱개 혼용 사례로 첫 시연을 완성한다.
+  action:
+    allocation:
+      development: 0.72
+      sales: 0.15
+      marketing: 0.08
+      support: 0.05
+    channel_budgets_krw:
+      도매상 주문장 원격 시연: 0
+      수발주 프로그램 검색: 0
+- condition:
+    runway:
+      lt: 3
+  rationale: 잔여 현금으로 기존 상담의 결제를 먼저 확보한다.
+  action:
+    allocation:
+      development: 0.1
+      sales: 0.55
+      marketing: 0.05
+      support: 0.3
+    channel_budgets_krw:
+      도매상 주문장 원격 시연: 30000
+      수발주 프로그램 검색: 0
+- condition:
+    month:
+      gte: 7
+    customers: 0
+    pipeline: 0
+  rationale: 청과 도매의 작업 하나로 시범 상품을 좁힌다.
+  action:
+    allocation:
+      development: 0.55
+      sales: 0.3
+      marketing: 0.1
+      support: 0.05
+    channel_budgets_krw:
+      도매상 주문장 원격 시연: 60000
+      수발주 프로그램 검색: 0
+    pivot: true
+- condition:
+    churn_reason: 품목·수량 오인식
+  rationale: 품목·수량 오인식 사례를 고객과 재현하고 수정한다.
+  action:
+    allocation:
+      development: 0.48
+      sales: 0.17
+      marketing: 0.05
+      support: 0.3
+    channel_budgets_krw:
+      도매상 주문장 원격 시연: 40000
+      수발주 프로그램 검색: 0
+- condition:
+    capacity_pressure: true
+    team_size: 4
+    runway:
+      gte: 12
+    customers:
+      gte: 30
+  rationale: 상담 적체가 생기고 운영 자금이 충분하면 영업 한 명을 채용한다.
+  action:
+    allocation:
+      development: 0.16
+      sales: 0.52
+      marketing: 0.08
+      support: 0.24
+    channel_budgets_krw:
+      도매상 주문장 원격 시연: 120000
+      수발주 프로그램 검색: 0
+    hire: 1
+- condition:
+    month: 3
+    runway:
+      gte: 5
+  rationale: 시연 사례를 정리해 자격을 충족하는 경우 지원사업에 신청한다.
+  action:
+    allocation:
+      development: 0.28
+      sales: 0.36
+      marketing: 0.22
+      support: 0.14
+    channel_budgets_krw:
+      도매상 주문장 원격 시연: 120000
+      수발주 프로그램 검색: 60000
+    apply_grant: true
+- condition:
+    customers: 0
+    pipeline:
+      gte: 3
+  rationale: 도매 사업장 월 이용료 시범 가격으로 대기 고객의 결제를 확인한다.
+  action:
+    allocation:
+      development: 0.22
+      sales: 0.53
+      marketing: 0.1
+      support: 0.15
+    channel_budgets_krw:
+      도매상 주문장 원격 시연: 120000
+      수발주 프로그램 검색: 40000
+    price_krw_month: 62100
+- condition: always
+  rationale: 도매상 주문장 원격 시연에서 기존 주문장과 합계가 맞는지 구매자에게 보여준다.
+  action:
+    allocation:
+      development: 0.2
+      sales: 0.37
+      marketing: 0.13
+      support: 0.3
+    channel_budgets_krw:
+      도매상 주문장 원격 시연: 240000
+      수발주 프로그램 검색: 120000
+    price_krw_month: 69000

@@ -1,0 +1,107 @@
+id: '119'
+name: Mantle Machines
+korea_version: 제조사가 쓰는 수리 접수·원격 진단 문진과 기사 방문 일정 관리 도구로 범위를 좁힌다.
+segments:
+- name: 방문 기사를 배정하는 산업기계 제조사
+  kind: b2b
+  population: 4200
+  reachable_share: 0.14
+  wtp_krw_month:
+  - 67050
+  - 141550
+  - 238400
+  support_hours_per_customer: 2
+market_basis: 자체 방문 서비스를 운영하는 제조사 수는 심사표의 수천 곳 추정.
+pricing:
+  model: subscription
+  price_krw_month: 149000
+  setup_fee_krw: 0
+  is_recurring: true
+  payment_method: invoice
+  unit: 서비스센터 기사 계정 묶음
+channels:
+- name: 제조사 서비스센터 원격 시연
+  cac_krw:
+  - 70000
+  - 150000
+  - 330000
+  lag_months: 1
+  budget_share: 0.6
+- name: 기사 배정 양식 검색
+  cac_krw:
+  - 50000
+  - 120000
+  - 240000
+  lag_months: 0
+  budget_share: 0.4
+sales_cycle_months:
+- 0.5
+- 1.5
+- 3
+mvp_months:
+- 1
+- 2
+- 4
+gross_margin:
+- 0.72
+- 0.83
+- 0.91
+monthly_churn:
+- 0.018
+- 0.04
+- 0.085
+conversion_calibration: 0.4
+calibration_sensitivity:
+- 0.3
+- 0.5
+- 0.7
+competition_entry: 추정. 공통 환경의 연 1~2곳 진입률을 사용하며 엔진이 시장 규모로 조정한다.
+competitors:
+- name: 네이버웍스
+  price_krw: 0
+  source_url: https://naver.worksmobile.com/products/naver-works/calendar/
+  price_basis: 공유 캘린더 사용 조직의 추가 지출 추정
+  strength: 0.78
+  share_trigger: 0.05
+  response_probability: 0.32
+  response_type: feature_copy
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: true
+  annual_free_probability: 0.12
+- name: 가비아 하이웍스
+  price_krw: 0
+  source_url: https://main.hiworks.com/product/function/groupware/schedule
+  price_basis: 기존 그룹웨어에서 기사 일정을 공유할 때의 추가 지출 추정
+  strength: 0.68
+  share_trigger: 0.05
+  response_probability: 0.31
+  response_type: feature_copy
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+regulation:
+  gate: none
+  events: []
+  scope: 고객 제조사가 진단·현장 수리를 수행하고 도구는 접수 문진과 일정표를 제공한다.
+sources:
+  한국화:
+  - https://www.ycombinator.com/companies/mantle-machines
+  경쟁제품:
+  - https://naver.worksmobile.com/products/naver-works/calendar/
+  - https://main.hiworks.com/product/function/groupware/schedule
+  모형입력: 추정. 출처에 명시한 공개 가격 외의 금액·기간·확률·시간·수량·도달률·경쟁 반응·정책 임계값은 가상 입력이다.
+  이탈_참고: https://chartmogul.com/blog/good-customer-churn-rate/
+annual_platform_free_probability: 0

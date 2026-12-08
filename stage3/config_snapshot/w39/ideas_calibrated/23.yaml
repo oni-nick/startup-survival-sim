@@ -1,0 +1,117 @@
+id: 23
+name: Aucert
+korea_version: 안드로이드 시험 빌드에서 주요 구매 흐름을 재생하고 오류 화면을 기록한다.
+segments:
+- name: 안드로이드 구매 흐름을 반복 배포하는 앱 운영 조직
+  population: 6500
+  reachable_share: 0.18
+  wtp_krw_month:
+  - 54450
+  - 99000
+  - 148500
+  support_hours_per_customer: 1.4
+  kind: b2b
+pricing:
+  model: subscription
+  price_krw_month: 99000
+  setup_fee_krw: 0
+  is_recurring: true
+  unit: 앱 하나의 월 회귀검사 이용료
+  payment_method: invoice
+channels:
+- name: 개발자 커뮤니티 시연
+  cac_krw:
+  - 70000
+  - 155000
+  - 310000
+  lag_months: 1
+  budget_share: 0.6
+- name: 모바일 QA 검색
+  cac_krw:
+  - 87500
+  - 193750
+  - 387500
+  lag_months: 0
+  budget_share: 0.4
+sales_cycle_months:
+- 0.25
+- 1
+- 2.5
+mvp_months:
+- 1
+- 2
+- 4
+gross_margin:
+- 0.48
+- 0.68
+- 0.81
+monthly_churn:
+- 0.025
+- 0.05
+- 0.09
+competitors:
+- name: 앱테스트에이아이
+  price_krw: 0
+  price_basis: 무작위 기기 무료 테스트 기준. 지정 기기 상용 견적은 별도
+  source_url: https://apptest.ai/docs/ko/running-tests-on-demand/index.html
+  strength: 0.74
+  share_trigger: 0.05
+  response_probability: 0.2
+  response_type: feature_copy
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+- name: 삼성전자 Remote Test Lab
+  price_krw: 0
+  price_basis: 갤럭시 원격 실기기 테스트 무료
+  source_url: https://developer.samsung.com/sdp/news/en/2026/03/26/march-2026-samsung-dev-insight
+  strength: 0.63
+  share_trigger: 0.05
+  response_probability: 0.16
+  response_type: feature_copy
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: true
+  annual_free_probability: 0.1
+annual_platform_free_probability: 0
+entrant_assumption: 추정. 공통 엔진의 연 1.5곳 기준으로 도달 시장 크기에 따라 신규 진입 빈도를 조정한다.
+regulation:
+  gate: conditional
+  scope: 고객 시험 빌드와 모의 주문만 사용하며 캡처의 보관 기한과 접근 권한을 정한다.
+  events:
+  - name: 시험 화면 개인정보 가림 재검수
+    probability: 0.02
+    duration_months: 1
+    conversion_multiplier: 0.8
+    cost_krw: 150000
+conversion_calibration: 0.4
+sources:
+  원안: https://www.ycombinator.com/companies/aucert
+  시장과 업무 범위:
+  - https://www.ycombinator.com/companies/aucert
+  - https://apptest.ai/docs/ko/running-tests-on-demand/index.html
+  - https://apptest.ai/contact-us/index.html
+  - https://developer.samsung.com/sdp/news/en/2026/03/26/march-2026-samsung-dev-insight
+  - https://lunetest.app/pricing
+  - https://m.korea.kr/briefing/pressReleaseView.do?newsId=156790718
+  - https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1034553847
+  경쟁사 가격·범위:
+  - https://apptest.ai/docs/ko/running-tests-on-demand/index.html
+  - https://developer.samsung.com/sdp/news/en/2026/03/26/march-2026-samsung-dev-insight
+  모집단: 앱 마켓 거래액과 별도로 외부 QA 예산이 있는 운영 조직 수를 추정했다.
+  모형 입력: 추정. 위 출처의 명시 요금을 제외한 모집단·도달률·제안가·영업비·기간·마진·이탈·지원시간·규제 사건·경쟁 반응은 모두 시나리오 값이다.
+    기간·비용 범위는 하한·최빈·상한 순이다.
+  전환 보정: 추정. 동일 국내 구매층의 조건부 전환율 미확인. 체험 후 구매 원확률에 엔진이 0.4를 한 번 적용한다. 민감도 계수는 0.3,
+    0.5, 0.7이다.

@@ -2964,11 +2964,11 @@
       "web_search": false,
       "checkpoint": "CP3",
       "instructions": "Apply panel adjustments (write calibrated copies to sim/ideas_calibrated/<id>.yaml; never overwrite W21-W26 cards), include shocks and baseline policies from W48 if available, re-run all 30 x 9 scenarios, sensitivity for the top 5 (conversion calibration factor, price, CAC, churn, MVP months each +/-30%; any single-variable rank flip -> add to 'assumptions to verify by interview'). If no benchmark for calibration factor, run 0.3/0.5/0.7. Write stage3/summary.csv, stage3/report.md (Korean: MRR distribution chart images or tables, survival bars, sensitivity table, failure-cause summary, and the assumptions that moved results most), stage3/config_snapshot/ (yaml + git hash). If results clash with intuition, find and explain the driving variable.",
-      "status": "todo",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "last_error": null,
-      "started_at": null,
-      "finished_at": null
+      "started_at": "2026-12-09 05:25:06 KST",
+      "finished_at": "2026-12-09 05:49:07 KST"
     },
     {
       "id": "W40",

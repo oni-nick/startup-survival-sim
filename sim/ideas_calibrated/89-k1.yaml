@@ -1,0 +1,111 @@
+id: 89-k1
+name: Hesper AI 변형 · 사고서류 불일치 표시
+korea_version: 사내 사고번호에 연결된 정비 견적과 청구서의 부품명·수량 차이를 표시한다.
+segments:
+- name: 사고 차량 정비비를 검토하는 법인 차량관리팀
+  kind: b2b
+  population: 3500
+  reachable_share: 0.16
+  wtp_krw_month:
+  - 35550
+  - 75050
+  - 126400
+  support_hours_per_customer: 1.5
+market_basis: 정비 비용 대조에 드는 시간을 줄일 법인을 수천 곳으로 본 심사표 추정.
+pricing:
+  model: one_time
+  price_krw_month: 79000
+  setup_fee_krw: 0
+  is_recurring: false
+  payment_method: card
+  unit: 사고서류 묶음 이용권
+  measurement: 첫 묶음 결제만 집계한다. 월별 지불의사 필드는 해당 월 단건 구매 한도이며 구독 이탈률은 0이다.
+channels:
+- name: 차량관리 실무자 사례 시연
+  cac_krw:
+  - 45000
+  - 100000
+  - 230000
+  lag_months: 1
+  budget_share: 0.6
+- name: 정비비 대조 검색광고
+  cac_krw:
+  - 65000
+  - 140000
+  - 260000
+  lag_months: 0
+  budget_share: 0.4
+sales_cycle_months:
+- 0.5
+- 1
+- 2
+mvp_months:
+- 1
+- 2
+- 3
+gross_margin:
+- 0.56
+- 0.72
+- 0.85
+monthly_churn:
+- 0
+- 0
+- 0
+conversion_calibration: 0.4
+calibration_sensitivity:
+- 0.3
+- 0.5
+- 0.7
+competition_entry: 추정. 공통 환경의 연 1~2곳 진입률을 사용하며 엔진이 시장 규모로 조정한다.
+competitors:
+- name: 카택스
+  price_krw: 40000
+  source_url: https://docs.cartax.biz/guidebook/manual/biz_web/car/management
+  price_basis: 정비 지출 장부 대체. 비교용 조직당 비용 추정
+  strength: 0.65
+  share_trigger: 0.05
+  response_probability: 0.3
+  response_type: either
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+- name: 롯데오토케어
+  price_krw: 60000
+  source_url: https://www.lotteautocare.com/
+  price_basis: 정비 이력 확인·관리 대행의 간접 대체. 비교 예산 추정
+  strength: 0.52
+  share_trigger: 0.05
+  response_probability: 0.28
+  response_type: either
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: true
+  annual_free_probability: 0.07
+regulation:
+  gate: none
+  events: []
+  scope: 비식별 견적·청구서에서 다른 행과 원문 위치를 표시한다. 보장·과실·손해액은 판단하지 않는다.
+sources:
+  한국화:
+  - https://www.ycombinator.com/companies/hesper-ai
+  - https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1017591721
+  - https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260911&lsiSeq=283839
+  - https://www.mods.go.kr/boardDownload.es?bid=233&list_no=438719&seq=7#page=6
+  경쟁제품:
+  - https://docs.cartax.biz/guidebook/manual/biz_web/car/management
+  - https://www.lotteautocare.com/
+  모형입력: 추정. 출처에 명시한 공개 가격 외의 금액·기간·확률·시간·수량·도달률·경쟁 반응·정책 임계값은 가상 입력이다.
+  이탈_참고: https://chartmogul.com/blog/good-customer-churn-rate/
+annual_platform_free_probability: 0

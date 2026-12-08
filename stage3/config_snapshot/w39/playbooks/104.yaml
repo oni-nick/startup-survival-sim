@@ -1,0 +1,100 @@
+id: 104
+team_assumption: 계획 2-5 기본 4인. CEO·영업 1명, 개발 2명, 운영·마케팅 1명, 인당 월 160시간.
+source: 추정. 매월 첫 일치 규칙을 적용한다. 검증한 제품 범위를 유지하고 피벗은 보류한다.
+rules:
+- purpose: 의원 지정 환자의 연락처·일정만 위탁 처리한다. 위탁계약과 접근권한을 확인한 후 예약 변경 요청을 데스크에 전달한다.
+  condition:
+    month: 1
+  action:
+    allocation:
+      development: 0.75
+      sales: 0.15
+      marketing: 0.05
+      support: 0.05
+    channel_budgets_krw:
+      치과 데스크 온라인 시연: 0
+      치과 예약관리 검색: 0
+    apply_grant: true
+- purpose: 보험 업무를 제외하고 의원이 지정한 환자의 예약 확인과 일정 변경만 지원한다.
+  condition:
+    launched: false
+  action:
+    allocation:
+      development: 0.8
+      sales: 0.1
+      marketing: 0.05
+      support: 0.05
+    channel_budgets_krw:
+      치과 데스크 온라인 시연: 0
+      치과 예약관리 검색: 0
+- purpose: 현금이 부족하면 유료 유입을 줄이고 진행 중인 구매를 마무리한다.
+  condition:
+    runway:
+      lt: 3
+  action:
+    allocation:
+      development: 0.15
+      sales: 0.55
+      marketing: 0.05
+      support: 0.25
+    channel_budgets_krw:
+      치과 데스크 온라인 시연: 0
+      치과 예약관리 검색: 0
+- purpose: 상담이 밀리고 지출 여력이 있으면 고객 대응 인원을 한 명 늘린다.
+  condition:
+    capacity_pressure: true
+    runway:
+      gte: 12
+    cash:
+      gte: 80000000
+    team_size: 4
+  action:
+    allocation:
+      development: 0.2
+      sales: 0.5
+      marketing: 0.1
+      support: 0.2
+    channel_budgets_krw:
+      치과 데스크 온라인 시연: 160000
+      치과 예약관리 검색: 53333
+    hire: 1
+- purpose: 예약 변경 중복 이탈이 발생하면 해당 사례를 재현하고 지원에 시간을 배정한다.
+  condition:
+    churn_reason: 예약 변경 중복
+  action:
+    allocation:
+      development: 0.35
+      sales: 0.16
+      marketing: 0.04
+      support: 0.45
+    channel_budgets_krw:
+      치과 데스크 온라인 시연: 80000
+      치과 예약관리 검색: 0
+- purpose: 출시 후 잠재 주문이 적으면 의원당 월 구독의 체험 가격을 시험한다.
+  condition:
+    pipeline:
+      lt: 3
+    month:
+      gte: 4
+  action:
+    allocation:
+      development: 0.23
+      sales: 0.37
+      marketing: 0.3
+      support: 0.1
+    channel_budgets_krw:
+      치과 데스크 온라인 시연: 160000
+      치과 예약관리 검색: 320000
+    price_krw_month: 84200
+- purpose: 상담 수요가 회복되면 치과 데스크 온라인 시연에 집중하고 기본 가격을 적용한다.
+  condition: always
+  action:
+    allocation:
+      development: 0.2
+      sales: 0.4
+      marketing: 0.25
+      support: 0.15
+    channel_budgets_krw:
+      치과 데스크 온라인 시연: 320000
+      치과 예약관리 검색: 160000
+    price_krw_month: 99000

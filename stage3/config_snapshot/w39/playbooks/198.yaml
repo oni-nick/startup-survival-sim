@@ -1,0 +1,127 @@
+id: 198
+team_assumption: 계획 2-5 기본 4인. CEO·영업 1명, 개발 2명, 운영·마케팅 1명. 1인당 월 160시간.
+source: 추정. 기본 팀 구성은 계획 2-5를 따른다. 월별 조건·시간 배분·가격·채널 예산·채용 기준은 가상 운영 결정이다. 위에서 처음 맞는 규칙을 적용한다.
+rules:
+- purpose: 첫 달에는 지원사업 신청과 시제품 제작을 병행한다.
+  condition:
+    month: 1
+  action:
+    allocation:
+      development: 0.75
+      sales: 0.15
+      marketing: 0.1
+      support: 0
+    channel_budgets_krw:
+      급여 검산 검색광고: 0
+      사업주 모임 온라인 설명회: 0
+    apply_grant: true
+- purpose: 출시 전에는 지원 범위를 좁혀 시제품을 완성한다.
+  condition:
+    launched: false
+  action:
+    allocation:
+      development: 0.8
+      sales: 0.15
+      marketing: 0.05
+      support: 0
+    channel_budgets_krw:
+      급여 검산 검색광고: 0
+      사업주 모임 온라인 설명회: 0
+- purpose: 현금 소진이 임박하면 유료 유입을 중단하고 기존 상담을 마무리한다.
+  condition:
+    runway:
+      lt: 3
+  action:
+    allocation:
+      development: 0.15
+      sales: 0.5
+      marketing: 0.05
+      support: 0.3
+    channel_budgets_krw:
+      급여 검산 검색광고: 0
+      사업주 모임 온라인 설명회: 0
+- purpose: 매출이 지원 인력 비용을 감당할 때 한 명을 채용한다.
+  condition:
+    capacity_pressure: true
+    mrr:
+      gte: 7000000
+    runway:
+      gte: 8
+    team_size: 4
+  action:
+    allocation:
+      development: 0.2
+      sales: 0.25
+      marketing: 0.05
+      support: 0.5
+    channel_budgets_krw:
+      급여 검산 검색광고: 12000
+      사업주 모임 온라인 설명회: 0
+    hire: 1
+- purpose: 입력 서식 대조와 오류 발생 행 표시를 개선
+  condition:
+    capacity_pressure: true
+  action:
+    allocation:
+      development: 0.32
+      sales: 0.15
+      marketing: 0.03
+      support: 0.5
+    channel_budgets_krw:
+      급여 검산 검색광고: 12000
+      사업주 모임 온라인 설명회: 0
+- purpose: 가격 부담 이탈이 관측되면 고정된 시험 요금으로 조정한다.
+  condition:
+    churn_reason: 가격 부담
+    churn:
+      gte: 1
+  action:
+    allocation:
+      development: 0.2
+      sales: 0.35
+      marketing: 0.15
+      support: 0.3
+    channel_budgets_krw:
+      급여 검산 검색광고: 24000
+      사업주 모임 온라인 설명회: 12000
+    price_krw_month: 10200
+- purpose: 매출·상담이 모두 없으면 고객 과제를 좁혀 재출시한다. 마감한 달의 익명 급여표로 합계 차이를 재현
+  condition:
+    month:
+      gte: 6
+    customers: 0
+    pipeline: 0
+  action:
+    allocation:
+      development: 0.65
+      sales: 0.25
+      marketing: 0.05
+      support: 0.05
+    channel_budgets_krw:
+      급여 검산 검색광고: 12000
+      사업주 모임 온라인 설명회: 0
+    pivot: true
+- purpose: 마감한 달의 익명 급여표로 합계 차이를 재현
+  condition:
+    pipeline:
+      lt: 4
+  action:
+    allocation:
+      development: 0.18
+      sales: 0.45
+      marketing: 0.17
+      support: 0.2
+    channel_budgets_krw:
+      급여 검산 검색광고: 72000
+      사업주 모임 온라인 설명회: 24000
+- purpose: 월간 상담을 결제로 연결하고 반복 문의를 줄인다. 입력 서식 대조와 오류 발생 행 표시를 개선
+  condition: always
+  action:
+    allocation:
+      development: 0.2
+      sales: 0.42
+      marketing: 0.16
+      support: 0.22
+    channel_budgets_krw:
+      급여 검산 검색광고: 48000
+      사업주 모임 온라인 설명회: 36000

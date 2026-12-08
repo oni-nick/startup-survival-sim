@@ -1,0 +1,119 @@
+id: 198
+name: Spine
+korea_version: 급여 입력 검산과 신고 일정 알림을 제공하고 사업주가 직접 신고·지급한다.
+segments:
+- name: 전담 인사 담당자 없이 급여를 직접 관리하는 고용주
+  kind: b2b
+  population: 74050
+  reachable_share: 0.1
+  wtp_krw_month:
+  - 5000
+  - 15000
+  - 30000
+  support_hours_per_customer: 0.65
+market_basis: 2026년 8월 고용원이 있는 자영업자 148만 1천 명 중 직접 검산하는 사업주를 5%로 추정했다.
+pricing:
+  model: subscription
+  price_krw_month: 12000
+  setup_fee_krw: 0
+  payment_method: card
+channels:
+- name: 급여 검산 검색광고
+  cac_krw:
+  - 30000
+  - 70000
+  - 150000
+  budget_share: 0.6
+  lag_months: 1
+- name: 사업주 모임 온라인 설명회
+  cac_krw:
+  - 20000
+  - 45000
+  - 95000
+  budget_share: 0.4
+  lag_months: 0
+sales_cycle_months:
+- 0
+- 0.75
+- 2
+mvp_months:
+- 1
+- 2
+- 3
+gross_margin:
+- 0.75
+- 0.86
+- 0.93
+monthly_churn:
+- 0.02
+- 0.045
+- 0.08
+conversion_calibration: 0.4
+annual_platform_free_probability: 0.07
+competitors:
+- name: 페이존
+  price_krw: 12000
+  price_basis: 월 자동결제
+  source_url: https://www.payzon.co.kr/pzServiceGuide/guidePayment.php
+  strength: 0.78
+  share_trigger: 0.05
+  response_probability: 0.25
+  response_type: either
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+- name: 급여박사
+  price_krw: 33000
+  price_basis: 임직원 10인 미만 월 요금, 부가세 포함
+  source_url: https://drpay.co.kr/pages/page_25.php
+  strength: 0.66
+  share_trigger: 0.05
+  response_probability: 0.2
+  response_type: price_cut
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+regulation:
+  gate: none
+  scope: 사업주가 신고·지급하며 제품은 산술 검산과 일정 알림을 제공한다.
+  events:
+  - name: 급여 입력 항목 안내 재검토
+    probability: 0.025
+    duration_months: 1
+    cost_krw: 200000
+    conversion_multiplier: 0.85
+sources:
+  id, name, korea_version:
+  - https://www.ycombinator.com/companies/spine
+  - 국내 적용 범위는 숏리스트·검증 메모의 추정
+  market_basis, segments.population:
+  - https://mods.go.kr/board.es?act=view&bid=210&list_no=447820&mid=a10301030200
+  - 2026년 8월 고용원이 있는 자영업자 148만 1천 명 중 직접 검산하는 사업주를 5%로 추정했다.
+  regulation.scope:
+  - https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1025590421
+  - https://www.law.go.kr/lsInfoP.do?lsiSeq=243059
+  competitors.name, price_krw, price_basis:
+  - https://www.payzon.co.kr/pzServiceGuide/guidePayment.php
+  - https://drpay.co.kr/pages/page_25.php
+  monthly_churn:
+  - https://chartmogul.com/blog/good-customer-churn-rate/
+  - 해외 SaaS 자료를 참고한 국내 월 범위 추정
+  channels.cac_krw:
+  - https://inside.ampm.co.kr/insight/10257
+  - 국내 검색 클릭 비용 참고. 유료 구매까지의 채널별 비용은 추정
+  그 밖의 입력값: 추정. 세그먼트 비중·지원시간·지불의사, 자사 가격, 영업·개발 기간, 매출총이익률, 채널 배분·지연, 경쟁사 반응·강도, 규제
+    대응 사건의 빈도·비용은 국내 실측치가 없는 시나리오 값이다.
+  conversion_calibration: 추정. 계획 2-3의 기본 범위에서 0.4를 선택했다. 엔진이 체험 후 구매 원확률에 곱한다.
+  경쟁사 진입: 추정. 계획 2-4와 공통 환경의 연간 신규 진입 삼각분포 [1, 1.5, 2]를 따른다.

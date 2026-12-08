@@ -1,0 +1,136 @@
+id: 49
+name: Constor
+korea_version: 축척을 지정한 벡터 도면에서 단일 공종의 자재 수량을 세고 검토자가 수정한다.
+segments:
+- name: 전기 도면을 직접 견적하는 전문건설사
+  kind: b2b
+  population: 10000
+  reachable_share: 0.17
+  wtp_krw_month:
+  - 20000
+  - 50000
+  - 90000
+  support_hours_per_customer: 1.1
+market_basis: 2026년 11월 전문건설업체 59,128곳 중 단일 공종 벡터 도면으로 직접 견적하는 조직 수는 심사표를 참고한 추정이다.
+pricing:
+  model: one_time
+  price_krw_month: 45000
+  setup_fee_krw: 0
+  payment_method: card
+  is_recurring: false
+  unit: 벡터 도면 묶음당 선결제
+channels:
+- name: 전기 견적 실무 시연
+  cac_krw:
+  - 25000
+  - 74000
+  - 160000
+  budget_share: 0.65
+  lag_months: 1
+- name: 물량산출 검색
+  cac_krw:
+  - 33750
+  - 99900
+  - 216000
+  budget_share: 0.35
+  lag_months: 0
+sales_cycle_months:
+- 0.25
+- 1
+- 2
+mvp_months:
+- 1
+- 2
+- 3.5
+gross_margin:
+- 0.65
+- 0.8
+- 0.89
+monthly_churn:
+- 0
+- 0
+- 0
+conversion_calibration: 0.4
+competitors:
+- name: 전기견적공무
+  price_krw: 50000
+  price_basis: 약 5장 단순 수량 산출 외주
+  source_url: https://kmong.com/gig/756941
+  strength: 0.72
+  share_trigger: 0.05
+  response_probability: 0.26
+  response_type: either
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+- name: 스퀘어디자인
+  price_krw: 600000
+  price_basis: 물량산출서와 내역서 묶음
+  source_url: https://kmong.com/gig/818699
+  strength: 0.59
+  share_trigger: 0.05
+  response_probability: 0.18
+  response_type: feature_copy
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+- name: 퓨인소프트 QTMPro
+  price_krw: 0
+  price_basis: 출시 기념 내역서 도구 가격
+  source_url: https://qtmpro.com/pricing.html
+  strength: 0.48
+  share_trigger: 0.05
+  response_probability: 0.14
+  response_type: feature_copy
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+annual_platform_free_probability: 0.06
+regulation:
+  gate: conditional
+  scope: 사용 권한을 확보한 도면만 받고 산출 위치와 수량을 함께 제공한다. 시공사가 검토한 뒤 견적과 계약 범위를 확정한다.
+  events:
+  - name: 도면 열람 권한 재확인
+    probability: 0.02
+    duration_months: 1
+    conversion_multiplier: 0.8
+    cost_krw: 150000
+sources:
+  서비스와 국내화:
+  - https://www.ycombinator.com/companies/constor
+  - 한국 적용 범위는 검증 메모에 근거한 추정
+  모집단:
+  - https://www.kosca.or.kr/const/status/sidoMonth.do
+  - 2026년 11월 전문건설업체 59,128곳 중 단일 공종 벡터 도면으로 직접 견적하는 조직 수는 심사표를 참고한 추정이다.
+  규제와 설계 근거:
+  - https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1021221393
+  경쟁 상품 및 가격:
+  - https://kmong.com/gig/756941
+  - https://kmong.com/gig/818699
+  - https://qtmpro.com/pricing.html
+  채널 비용:
+  - https://inside.ampm.co.kr/insight/10257
+  - 클릭 비용 참고. 채널별 유료 고객 획득비는 추정
+  월 이탈률: 건별 결제로 월 구독 이탈 없음. 최초 결제만 모형화한다.
+  그 밖의 값: 추정. 자사 요금·원가·기간, 도달 비중·지원 시간·지불의사, 채널 비중·지연, 규제 사건과 경쟁 반응은 가상 운영 조건이다. 신규
+    진입은 공통 환경을 따른다.
+  전환 보정: 추정. 동일한 국내 상품의 체험 후 구매 실측값이 없어 공통 환경의 0.4를 사용한다. 페르소나 원확률에 한 번 곱하며 민감도 비교값은
+    0.3·0.5·0.7이다.

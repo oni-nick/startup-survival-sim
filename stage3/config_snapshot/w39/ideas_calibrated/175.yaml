@@ -1,0 +1,144 @@
+id: '175'
+name: Rezora IO
+korea_version: 출장 수리 중 놓친 전화를 받아 예약을 잡고 긴급 문의는 기사에게 연결한다.
+segments:
+- name: 부재중 전화를 예약으로 받는 출장 수리업체
+  kind: b2b
+  population: 10000
+  reachable_share: 0.16
+  wtp_krw_month:
+  - 29500
+  - 59000
+  - 94400
+  support_hours_per_customer: 1.25
+market_basis: 건설업 소상공인 중 출장 수리 문의를 기존 회선으로 받는 업체를 추정했다.
+pricing:
+  model: subscription
+  price_krw_month: 59000
+  setup_fee_krw: 0
+  payment_method: card
+  unit: 업체당 월 구독
+channels:
+- name: 출장 수리 전화비서 검색
+  cac_krw:
+  - 65000
+  - 140000
+  - 290000
+  budget_share: 0.6
+  lag_months: 0
+- name: 설비업자 온라인 시연
+  cac_krw:
+  - 81250
+  - 175000
+  - 362500
+  budget_share: 0.4
+  lag_months: 1
+sales_cycle_months:
+- 0
+- 0.5
+- 1.5
+mvp_months:
+- 1
+- 2
+- 3
+gross_margin:
+- 0.45
+- 0.62
+- 0.76
+monthly_churn:
+- 0.025
+- 0.05
+- 0.09
+competitors:
+- name: KT AI전화 스탠다드
+  price_krw: 19800
+  price_basis: 3년 약정 월 요금
+  source_url: https://m.product.kt.com/sohostatic/product/1553/accordion/accordion_20241106172730.html
+  strength: 0.76
+  share_trigger: 0.05
+  response_probability: 0.28
+  response_type: feature_copy
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4
+  - 6
+  platform: true
+  annual_free_probability: 0.08
+- name: LG유플러스 U+AI전화
+  price_krw: 7700
+  price_basis: 3년 약정 월 요금
+  source_url: https://image.lguplus.com/internet-iptv/soho/internet-phone-plan/1000003061
+  strength: 0.58
+  share_trigger: 0.05
+  response_probability: 0.2
+  response_type: feature_copy
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4
+  - 6
+  platform: true
+  annual_free_probability: 0.07
+- name: 네이버 스마트콜
+  price_krw: 0
+  price_basis: 사업주 이용료 무료
+  source_url: https://smartplace.naver.com/introduction/solution-market/smartcall
+  strength: 0.68
+  share_trigger: 0.05
+  response_probability: 0.16
+  response_type: feature_copy
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4
+  - 6
+  platform: true
+  annual_free_probability: 0.12
+annual_platform_free_probability: 0
+regulation:
+  gate: conditional
+  scope: 통화 첫머리에 AI 응대를 알리고 연락처·주소 처리 위탁을 문서화한다. 긴급 요청은 기사에게 연결한다.
+  events:
+  - name: 착신 설정 점검
+    probability: 0.025
+    duration_months: 1
+    conversion_multiplier: 0.8
+    cost_krw: 150000
+conversion_calibration: 0.708048695652174
+calibration_sensitivity:
+- 0.3
+- 0.5
+- 0.7
+sources:
+  서비스와 국내 경쟁 상품 및 시장·규제 근거:
+  - https://www.ycombinator.com/companies/rezora-io
+  - https://m.product.kt.com/sohostatic/product/1553/accordion/accordion_20241106172730.html
+  - https://image.lguplus.com/internet-iptv/soho/internet-phone-plan/1000003061
+  - https://smartplace.naver.com/introduction/solution-market/smartcall
+  - https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1066231&cbIdx=86&parentSeq=1066231
+  - https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1034553847
+  - https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031809497
+  시장 규모와 가격: 검증 메모의 국내 모집단 및 비교 상품을 참고했다. 실제 구매층의 수·도달률·지불의사·자사 구독료는 추정이다. 경쟁 가격 조건은
+    각 price_basis에 표시했다.
+  영업 비용:
+  - https://inside.ampm.co.kr/insight/60037
+  - 추정. 업종별 유료 고객 획득비에는 광고·시연 비용을 포함했다.
+  월 이탈률:
+  - https://chartmogul.com/blog/good-customer-churn-rate/
+  - 글로벌 SaaS 자료를 국내 세부 업종에 적용한 추정.
+  전환 보정:
+  - https://chartmogul.com/ko/reports/saas-conversion-report/
+  - 동일 국내 고객군의 실측 전환율이 없어 공통 환경의 보정계수 0.4를 채택했다(추정). 구매 원확률에 엔진이 한 번 곱한다.
+  운영 가정: 추정. 지원 시간·영업 및 개발 기간·마진·채널 비중·지연·경쟁 반응·무료화·규제 사건의 모든 수치와 페르소나 및 월간 정책 수치는
+    가상 실험값이다. 신규 진입은 공통 환경의 시장 규모 연동 규칙을 따른다.
+  conversion_calibration_w39: 추정. 합성 고객 패널이 제안한 값. https://github.com/oni-nick/startup-survival-sim/blob/240765aa8ed7b890a5b153b0f1e4a1e5ee648238/stage3/panel/175.json

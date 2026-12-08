@@ -1,0 +1,114 @@
+id: 152
+name: Particularity
+korea_version: 공공기관의 증거 수집을 쇼핑몰의 자사 화면 점검과 변경 이력 보관으로 바꾼다.
+segments:
+- name: 결제 화면을 직접 운영하는 자사몰
+  kind: b2b
+  population: 18000
+  reachable_share: 0.14
+  wtp_krw_month:
+  - 35000
+  - 95000
+  - 190000
+  support_hours_per_customer: 0.9
+market_basis: 거래액 자료는 시장 배경이다. 자체 결제·해지 흐름을 수정할 수 있는 운영사 수는 별도 추정했다.
+pricing:
+  model: subscription
+  price_krw_month: 79000
+  setup_fee_krw: 0
+  payment_method: invoice
+  is_recurring: true
+  unit: 사업체당 월 구독
+channels:
+- name: 몰 운영자 시연
+  cac_krw:
+  - 65000
+  - 145000
+  - 290000
+  lag_months: 1
+  budget_share: 0.6
+- name: 결제 화면 점검 검색
+  cac_krw:
+  - 95000
+  - 200000
+  - 370000
+  lag_months: 0
+  budget_share: 0.4
+sales_cycle_months:
+- 0.25
+- 1
+- 2
+mvp_months:
+- 1
+- 2
+- 3.5
+gross_margin:
+- 0.57
+- 0.73
+- 0.86
+monthly_churn:
+- 0.025
+- 0.055
+- 0.1
+competitors:
+- name: 유호스트 Moncat
+  price_krw: 300000
+  price_basis: 트랜잭션 점검 URL당 월 요금
+  source_url: https://service.moncat.co.kr/customer/askFee.do
+  strength: 0.68
+  share_trigger: 0.05
+  response_probability: 0.18
+  response_type: either
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+- name: 와탭 URL 모니터링
+  price_krw: 0
+  price_basis: 기본 URL 접속 감시 무료
+  source_url: https://docs.whatap.io/url/url-intro
+  strength: 0.54
+  share_trigger: 0.05
+  response_probability: 0.23
+  response_type: feature_copy
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+annual_platform_free_probability: 0.12
+entrant_assumption: 추정. 연 신규 진입 기준 1.5곳, 시장 규모에 따른 증감은 공통 엔진을 따른다.
+regulation:
+  gate: conditional
+  scope: 자사몰 테스트 계정의 표시액과 해지 경로를 기록하고 운영자가 변경 내용을 판독한다.
+  events:
+  - name: 테스트 화면 개인정보 가림 재점검
+    probability: 0.02
+    duration_months: 1
+    conversion_multiplier: 0.8
+    cost_krw: 120000
+    block_sales: false
+conversion_calibration: 0.4
+sources:
+  서비스와 업무 범위:
+  - https://www.ycombinator.com/companies/particularity
+  구매층: 거래액 자료는 시장 배경이다. 자체 결제·해지 흐름을 수정할 수 있는 운영사 수는 별도 추정했다.
+  경쟁사 요금 기준:
+  - https://service.moncat.co.kr/customer/askFee.do
+  - https://docs.whatap.io/url/url-intro
+  추정 범위: 공개 근거를 명시한 모집단과 대체재 요금 이외의 모든 수치 및 확률은 추정이다. 가격은 판매 실험의 제안가이고 경쟁 강도와 반응은
+    시나리오 값이다.
+  구매 확률: 추정. sim/params/korea_env.yaml의 conversion_calibration을 체험 후 구매 원확률에 한 번 곱한다.
+    민감도 계수는 0.3, 0.5, 0.7이다.
+  시장 배경: https://m.korea.kr/briefing/pressReleaseView.do?newsId=156791690
+  업무 경계: https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031806317
+  월 이탈 범위 참고: https://chartmogul.com/blog/good-customer-churn-rate/

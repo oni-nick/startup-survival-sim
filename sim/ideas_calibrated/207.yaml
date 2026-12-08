@@ -1,0 +1,120 @@
+id: 207
+name: Taan.ai
+korea_version: 짧은 광고 영상의 장면 전환에 음악을 맞춰 납품용 음원을 만든다.
+segments:
+- name: 광고 영상별 음원을 납품하는 편집 사업자
+  kind: b2b
+  population: 1362
+  reachable_share: 0.32
+  wtp_krw_month:
+  - 7000
+  - 20000
+  - 42000
+  support_hours_per_customer: 0.35
+market_basis: 2023년 광고제작업 1,362개 사업체를 대리 지표로 사용했다. 그중 숏폼 영상 편집에 닿는 몫은 추정이며 미등록 개인은
+  합산하지 않았다.
+pricing:
+  model: one_time
+  price_krw_month: 19000
+  setup_fee_krw: 0
+  payment_method: card
+  is_recurring: false
+  unit: 광고 영상 한 편의 납품용 음원
+channels:
+- name: 편집자 커뮤니티 시연
+  cac_krw:
+  - 9000
+  - 28000
+  - 69000
+  budget_share: 0.65
+  lag_months: 1
+- name: 광고음악 검색
+  cac_krw:
+  - 12150
+  - 37800
+  - 93150
+  budget_share: 0.35
+  lag_months: 0
+sales_cycle_months:
+- 0
+- 0.25
+- 1
+mvp_months:
+- 1
+- 1.75
+- 3
+gross_margin:
+- 0.42
+- 0.61
+- 0.78
+monthly_churn:
+- 0
+- 0
+- 0
+conversion_calibration: 0.4
+competitors:
+- name: 뮤팟
+  price_krw: 49000
+  price_basis: 비즈니스 멤버십 월 요금, 납품처 조건 확인
+  source_url: https://www.mewpot.com/payment/subscription/detail_business
+  strength: 0.72
+  share_trigger: 0.05
+  response_probability: 0.26
+  response_type: either
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+- name: BGM팩토리
+  price_krw: 60000
+  price_basis: 100인 미만 기업 프로덕션 월 구독
+  source_url: https://www.bgmfactory.com/ko/price/info
+  strength: 0.59
+  share_trigger: 0.05
+  response_probability: 0.18
+  response_type: feature_copy
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+annual_platform_free_probability: 0.13
+regulation:
+  gate: conditional
+  scope: 광고 매체와 납품 후 사용 범위를 확인한 음원·모델로 작업하고 인공지능 사용을 고지하고 결과물에 표시한다.
+  events:
+  - name: 납품 매체 이용허락 재확인
+    probability: 0.02
+    duration_months: 1
+    conversion_multiplier: 0.8
+    cost_krw: 150000
+sources:
+  서비스와 국내화:
+  - https://www.ycombinator.com/companies/taanai
+  - 한국 적용 범위는 검증 메모에 근거한 추정
+  모집단:
+  - https://www.mcst.go.kr/site/s_policy/dept/deptView.jsp?pDataCD=0417000000&pSeq=1976
+  - 2023년 광고제작업 1,362개 사업체를 대리 지표로 사용했다. 그중 숏폼 영상 편집에 닿는 몫은 추정이며 미등록 개인은 합산하지 않았다.
+  규제와 설계 근거:
+  - https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029422975
+  - https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031810733
+  경쟁 상품 및 가격:
+  - https://www.mewpot.com/payment/subscription/detail_business
+  - https://www.bgmfactory.com/ko/price/info
+  채널 비용:
+  - https://inside.ampm.co.kr/insight/10257
+  - 클릭 비용 참고. 채널별 유료 고객 획득비는 추정
+  월 이탈률: 건별 결제로 월 구독 이탈 없음. 최초 결제만 모형화한다.
+  그 밖의 값: 추정. 자사 요금·원가·기간, 도달 비중·지원 시간·지불의사, 채널 비중·지연, 규제 사건과 경쟁 반응은 가상 운영 조건이다. 신규
+    진입은 공통 환경을 따른다.
+  전환 보정: 추정. 동일한 국내 상품의 체험 후 구매 실측값이 없어 공통 환경의 0.4를 사용한다. 페르소나 원확률에 한 번 곱하며 민감도 비교값은
+    0.3·0.5·0.7이다.

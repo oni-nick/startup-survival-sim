@@ -1,0 +1,124 @@
+id: '73'
+name: Fleety
+korea_version: 전화·카톡 문의를 작업표로 바꾸고 소속 기사 배정을 추천한다.
+segments:
+- name: 소속 기사의 방문을 배정하는 수리업체
+  kind: b2b
+  population: 4500
+  reachable_share: 0.18
+  wtp_krw_month:
+  - 29500
+  - 59000
+  - 94400
+  support_hours_per_customer: 1.5
+market_basis: 가전제품 수리업 사업체 가운데 복수 기사 배정 수요가 있는 점포를 추정했다. 설비업 전체로 확대하지 않았다.
+pricing:
+  model: subscription
+  price_krw_month: 59000
+  setup_fee_krw: 0
+  payment_method: card
+  unit: 업체당 월 구독
+channels:
+- name: 수리 접수 프로그램 검색
+  cac_krw:
+  - 75000
+  - 170000
+  - 370000
+  budget_share: 0.6
+  lag_months: 0
+- name: 서비스센터 배정표 시연
+  cac_krw:
+  - 93750
+  - 212500
+  - 462500
+  budget_share: 0.4
+  lag_months: 1
+sales_cycle_months:
+- 0.25
+- 0.75
+- 2
+mvp_months:
+- 1
+- 2
+- 3
+gross_margin:
+- 0.64
+- 0.78
+- 0.89
+monthly_churn:
+- 0.025
+- 0.045
+- 0.085
+competitors:
+- name: 정수리 파트너
+  price_krw: 21890
+  price_basis: 제조사 포털 월 이용권, 부가세 포함
+  source_url: https://jungsuri.com/partner-pass
+  strength: 0.76
+  share_trigger: 0.05
+  response_probability: 0.28
+  response_type: either
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4
+  - 6
+  platform: false
+  annual_free_probability: 0
+- name: 정진이엔씨 EV Flow
+  price_krw: 0
+  price_basis: 충전설비 접수 포털 무료, 출동 별도 정산
+  source_url: https://www.evflow.co.kr/service-guide
+  strength: 0.58
+  share_trigger: 0.05
+  response_probability: 0.2
+  response_type: feature_copy
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4
+  - 6
+  platform: false
+  annual_free_probability: 0
+annual_platform_free_probability: 0.08
+regulation:
+  gate: conditional
+  scope: 접수 메모의 연락처·주소 처리 위탁을 문서화하고 담당 기사에게 배정된 건만 공개한다. 추천에는 기술·일정·담당 구역을 쓴다.
+  events:
+  - name: 기사 접근 권한 점검
+    probability: 0.025
+    duration_months: 1
+    conversion_multiplier: 0.8
+    cost_krw: 150000
+conversion_calibration: 0.4
+calibration_sensitivity:
+- 0.3
+- 0.5
+- 0.7
+sources:
+  서비스와 국내 경쟁 상품 및 시장·규제 근거:
+  - https://www.ycombinator.com/companies/fleety
+  - https://jungsuri.com/partner-pass
+  - https://www.evflow.co.kr/service-guide
+  - https://www.miribom-khba.co.kr/
+  - https://www.datakorea.io/profile/industry_detail/S9531
+  - https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1034553847
+  시장 규모와 가격: 검증 메모의 국내 모집단 및 비교 상품을 참고했다. 실제 구매층의 수·도달률·지불의사·자사 구독료는 추정이다. 경쟁 가격 조건은
+    각 price_basis에 표시했다.
+  영업 비용:
+  - https://inside.ampm.co.kr/insight/60037
+  - 추정. 업종별 유료 고객 획득비에는 광고·시연 비용을 포함했다.
+  월 이탈률:
+  - https://chartmogul.com/blog/good-customer-churn-rate/
+  - 글로벌 SaaS 자료를 국내 세부 업종에 적용한 추정.
+  전환 보정:
+  - https://chartmogul.com/ko/reports/saas-conversion-report/
+  - 동일 국내 고객군의 실측 전환율이 없어 공통 환경의 보정계수 0.4를 채택했다(추정). 구매 원확률에 엔진이 한 번 곱한다.
+  운영 가정: 추정. 지원 시간·영업 및 개발 기간·마진·채널 비중·지연·경쟁 반응·무료화·규제 사건의 모든 수치와 페르소나 및 월간 정책 수치는
+    가상 실험값이다. 신규 진입은 공통 환경의 시장 규모 연동 규칙을 따른다.

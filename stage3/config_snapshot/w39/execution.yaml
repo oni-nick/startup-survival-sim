@@ -1,0 +1,224 @@
+code_git_commit: 240765aa8ed7b890a5b153b0f1e4a1e5ee648238
+ids:
+- '235'
+- '198'
+- '3'
+- '11'
+- '38'
+- '104'
+- '166'
+- '49'
+- '207'
+- '178'
+- '175'
+- '214'
+- 32-k1
+- '128'
+- '73'
+- '209'
+- 66-k1
+- '152'
+- '220'
+- 10-k1
+- '136'
+- '20'
+- '23'
+- '24'
+- '78'
+- 89-k1
+- '119'
+- '233'
+- '202'
+- '185'
+scenarios:
+- 50000000_A
+- 50000000_B
+- 50000000_C
+- 100000000_A
+- 100000000_B
+- 100000000_C
+- 300000000_A
+- 300000000_B
+- 300000000_C
+months: 18
+policy_reps:
+  rule: 50
+  playbook: 10
+  oracle: 10
+convergence:
+  prefixes:
+  - 30
+  - 50
+  threshold: 0.03
+  expanded: 100
+shocks:
+- kind: recession
+  month: 4
+  duration: 3
+- kind: platform_entry
+  month: 7
+  duration: null
+- kind: channel_cost
+  month: 10
+  duration: 3
+grants_enabled: true
+pivot_allowed: true
+seed: 1000 * sim.run.idea_index(id) + rep
+common_seed: rep (0부터 시작)
+calibration_grid:
+  values:
+  - 0.3
+  - 0.5
+  - 0.7
+  reps: 50
+  scope: 전체 후보·시나리오, 규칙 정책
+sensitivity:
+  multipliers:
+  - 0.7
+  - 1.3
+  variables:
+  - conversion_calibration
+  - price
+  - cac
+  - churn
+  - mvp
+  scope: 보정 후 상위 후보, 규칙 정책 기준 실행과 같은 시드·반복
+adjustments:
+  '235':
+    old: 0.4
+    new: 0.6349680170575693
+    ratio: 2.1748400852878467
+  '3':
+    old: 0.4
+    new: 0.4
+    ratio: 0.5446856516976999
+  '104':
+    old: 0.4
+    new: 0.4
+    ratio: 0.7943872644574398
+  '178':
+    old: 0.4
+    new: 0.6741463414634147
+    ratio: 2.370731707317073
+  '175':
+    old: 0.4
+    new: 0.708048695652174
+    ratio: 2.54024347826087
+  '214':
+    old: 0.4
+    new: 0.4
+    ratio: 1.1372222222222224
+  '128':
+    old: 0.4
+    new: 0.4
+    ratio: 1.115395063129062
+  '220':
+    old: 0.4
+    new: 0.4
+    ratio: 1.3534814550420557
+  10-k1:
+    old: 0.4
+    new: 0.4
+    ratio: 1.3077956989247312
+  '20':
+    old: 0.4
+    new: 0.4
+    ratio: 1.2453333333333332
+benchmark_urls:
+  ChartMogul SaaS 전환 조사: https://chartmogul.com/ko/reports/saas-conversion-report/
+  RevenueCat 앱 구독 코호트: https://www.revenuecat.com/state-of-subscription-apps
+  Plan AI 온보딩 프로젝트: https://www.plan-ai.co.kr/cases/saas-onboarding-acceleration
+input_sha256:
+  ideas_calibrated/10-k1.yaml: dc8242aab44e5923903c1ef7fa4bcbe9a39bcad58a3f7703d3706b6786a96126
+  ideas_calibrated/104.yaml: 38b20341ac51a3677c3e9940e7cb1135dd6e5a1454acc0dcca88f134db43adef
+  ideas_calibrated/11.yaml: 8d939dd4a669bf4dfdd55997f894295105bcd6970764fe414dd375d4a4eb739b
+  ideas_calibrated/119.yaml: 93afcf3a2d3e064e776efd02b4564584fa3eb04d17ca9af2acd630e202cb5c82
+  ideas_calibrated/128.yaml: 5fb8639a7c686d686de9b9adddcaa267b899feee6fd42df17a78f69aa7dd7a6f
+  ideas_calibrated/136.yaml: bf9979473117b188ccfb72ed3fa686a3580805a49fee8b6b253abc66c137ab8c
+  ideas_calibrated/152.yaml: c3002b42313a41723f5624f92759284617459062375dee5ff170e3cb259ee59f
+  ideas_calibrated/166.yaml: 63481a2eba30c395633934d39e699b34cfa51ffa6b824119aa5b212460c83d92
+  ideas_calibrated/175.yaml: 1bfbf5f3f255270c63b562dab49b2f0b3ddaa0d65ff03c82f752c75b33fa9dc5
+  ideas_calibrated/178.yaml: ed3b667ef5975b7893a4d6683053da67b80937cfae6cf5a850d9bcde950d2242
+  ideas_calibrated/185.yaml: 07bf8f3466fb843841fb21e473eb342d50bf6bcb7b7a4b0607b4d1b0a8581aac
+  ideas_calibrated/198.yaml: cd8d1a99e00a41dfaed3b79a7cee8277e80fb4f00c326c0c76e0c52273caaa53
+  ideas_calibrated/20.yaml: 0f63d0376f07cfe2d3aac25d136ae74122dd6fa7336ff186ef209e9ed4bbd758
+  ideas_calibrated/202.yaml: d7fe5ecc24ac147ea133a8c0f46a31d8ceeed947334b4187c2850567a9d12568
+  ideas_calibrated/207.yaml: 79812017df197a206f07f463999378b6d2b76194aad5455b44964eaba95d6254
+  ideas_calibrated/209.yaml: 1ff278bcc717a83f98c90efdc465a1b4c68a87f14e9d7edb5bacedea04a6ae99
+  ideas_calibrated/214.yaml: 9c36d03916896947d1d6bd01f120f16c71c2a8308389b70dc61a027198ea7381
+  ideas_calibrated/220.yaml: 345284252e5f2d75c05a499eb01e1efcb88176e54131672cae0dbc82c7481843
+  ideas_calibrated/23.yaml: 84616e890792ce1fd00b46100023b89f775882ef809c0d284b1bda4c9ce955ec
+  ideas_calibrated/233.yaml: d00d22b97095ebcb839bd3464d68ab697d8871e1bbd587771204b05dd8f8a072
+  ideas_calibrated/235.yaml: 020a58c6598704ddbbeb61f8bfd895772c83fa556fcb06ed8d81b40969d3acc5
+  ideas_calibrated/24.yaml: c5941f83be471f013bdae988d31eeda335973b1105c8e49d8f9600021079a284
+  ideas_calibrated/3.yaml: 1f6765eb39ccd5be134dd19b22067a4232f06bd482ebd803681f6a266a926063
+  ideas_calibrated/32-k1.yaml: 6fb9aac8c078e70aad9f9d54022fecdcd657020e35ae0e53f0d8eadfdfc2b621
+  ideas_calibrated/38.yaml: 0ecb854ad5cac460699b703dd519a5f807df497555717be83d8c8d7a624446e6
+  ideas_calibrated/49.yaml: 06ce09fd512a911e664e153bf356ae07c051eb5515a9cd6c96ee9f6cd0a603a7
+  ideas_calibrated/66-k1.yaml: a9285831087867c3ca373929a18941ee49a82ed10ea8cc7ed248e95c2aeeb95d
+  ideas_calibrated/73.yaml: e29bcddefa5e55b750a9d65aabb54d5188352a2535f41815e547b99b9d16311d
+  ideas_calibrated/78.yaml: 7befe43fa1c9c6258b9b7917e56f41075adfe17d74fbdd67036733b73c2ff0d2
+  ideas_calibrated/89-k1.yaml: 7a84aa6cff0f5d422871520d62aa7d29f07035aa8e34fa876f3c7e0205f7c1d5
+  params/korea_env.yaml: dd28f389c02f41c487c13954035224f6d860607bfb27d9f5a58a4fb19b7a4928
+  personas/10-k1.jsonl: f980c4c3fa2357298f72aa074780e0e7d26f4d111b3440023899babe40dddcf0
+  personas/104.jsonl: fa018c92170e5718dbe7332470d1c285d851ae8ad6ee3d3f8f7425be783bca30
+  personas/11.jsonl: 7168e664753036fb6436893d56f931031f4d42bd250083b337eb3f358c48c6af
+  personas/119.jsonl: 0b0bf69efb4fc84ec281e395fc4ac7f5385b598ddbb117fdd3134cde5b6f85d2
+  personas/128.jsonl: a2e632f041f069de2acd777fac54b976ffdddbca788e138137c717fafac77870
+  personas/136.jsonl: 9404f337a5f9ed458dfbc914611a9991dab46c437eac5368ffe0241b6067e3dd
+  personas/152.jsonl: f45a98886e8906ee4820994b23aa696a066b14c647b6eec5dcef477a152a7d3e
+  personas/166.jsonl: 43df645b3d4c389337b9435a69d8b3cb2a6f8f36982cb3c6d77b98e33791b961
+  personas/175.jsonl: 8135d1ef34ea71c02f888a119d61d180183c0ffcc8fe2d98b10008248b1949b3
+  personas/178.jsonl: 121030f635a05c591965c6027739d46a014899fcea01ea577e209328ed151b4c
+  personas/185.jsonl: 3c13889cb33b0a942ad74d4c107789a22227fcdaee6b3cf4bae40aadace080c3
+  personas/198.jsonl: d4383582ef378d36a54c20657ff9ad8e7906bb8f0a43843f65d268a0bfcbc423
+  personas/20.jsonl: 846261695afbbe5c1d2583cac2f8ed1943bd309d96e4011dac6a842ffae87d04
+  personas/202.jsonl: c962aae823686e50c208b43dc00b89c30a586ad0b53f95b7ab718da91479ab55
+  personas/207.jsonl: 3d574725d932ba7e954cfcecf7b7e929a98530e588c6d3e7b3dd7c363f05df8a
+  personas/209.jsonl: 02b109cd50ae4a14274553da295d5de65a55c35ebd84965c2cc046c9884307d9
+  personas/214.jsonl: 8f0f6fc7227259c406ac8c41b01471ec7797bf3d2fbdf22a491dcb56a6caae9e
+  personas/220.jsonl: 43815eef0e984e937e04ea1c3e42af9bbb3917313861c74985880f3d0f246690
+  personas/23.jsonl: dec8f1984fab594664bf3c89d81e18f53d4412d7c568d96fd62f1e2f9d428801
+  personas/233.jsonl: 9e688cf85731ad6e42044e7a126f2d17fca01ffca9e6db12acc474444293d5d6
+  personas/235.jsonl: be183cb269ef71e593e678a75a1b063b9e7d6a72ccd24ac86a1ad8348aa2de94
+  personas/24.jsonl: 0f34b4e7481fe9251dcb28ac95436ebea47f72c30d61f5dd553b474e0fbaa3d4
+  personas/3.jsonl: 3c77f188f3d0d6d4c0e91c2d9083a1467de57e63ca0a1357085b45a70de521b0
+  personas/32-k1.jsonl: 00119b82bc1840a38a05102c2d1a98dc5276e63b6ce71d45c36750cbf4fbd55c
+  personas/38.jsonl: a4e4bbd957c9d2d6973a6dbeaf6fb912bff27e7f4d3f7df40a7475ce499f9df4
+  personas/49.jsonl: 4def85773461e9fc8ff032bd3e94d253a286d057fb7c51d1bab0d13e6738800e
+  personas/66-k1.jsonl: 0a7af42523155bde4e7dff36b8e53f88b5bc2726cd8c8cfc8595e53de1411189
+  personas/73.jsonl: 6fc03a6d97a78da95b0eb221327c3ad8fb060b8d0ee753ef45fed65d3989a7f1
+  personas/78.jsonl: 9e478a8a243d4ffd187c643f8e6f3363084489a44ca1eb5193c0a733bcb10990
+  personas/89-k1.jsonl: 6fbc9b04f0c834ae3c1077bcadd8d4b5fd5b2ea28fb9a06e6461defdae377c46
+  playbooks/10-k1.yaml: a766a67bd6e0177a11d7210bc80483cb802be8eb0f2f76ab2bb6b1d514bd392b
+  playbooks/104.yaml: ecf1d616dadba155ea92b3a15b44679ef448d3e4eaae9b5ff69d1cb7e9b794bc
+  playbooks/11.yaml: c9c1cef782734a822a958d88637a470420a6566cffd16199ba82f70795816c44
+  playbooks/119.yaml: 32c75cd4fff989499fe7c571247bbb11eafb59126c2907e8082fb70d4a56f322
+  playbooks/128.yaml: a48ebfbb6c736d3d30ba66202bf8ebc71cce74e1f7e1bdc8816355033bfce22e
+  playbooks/136.yaml: 42a00b9f17392d5300d4840ba19548f43ce967746641f4ab96f427fc2d9dbbc7
+  playbooks/152.yaml: a0e1ced848507977d1e632e3dd5323a6bab24c2755ea6a154e40988e9ffe8f9a
+  playbooks/166.yaml: e021687d2f042c2a60c9e8b064159a51b7099bc78d675645d2f90bcddaebc298
+  playbooks/175.yaml: 7cfb802a1d6100fb31880b54b959853e433a3116a2a0f5f0f1484719faacb841
+  playbooks/178.yaml: 12be2533f121c5fe89eba3e177525f587f78ebda77ca8d12590537af8cc77244
+  playbooks/185.yaml: 53a5240dc39cd14dde9686a62870cc8049d81a17d58d3c8aa394f8512cdb635b
+  playbooks/198.yaml: 923f27ea840df771abb3ceba25661074086c13dcb55e43a927ec06930ff8a312
+  playbooks/20.yaml: c6b868a5e568efcca4ed1bbbb24baefc7da0b1a59d9e3e6b1ef0f1c3f1a0e70c
+  playbooks/202.yaml: b7cb9c7ce1c25faee5eda3bbd665644f8a31fe46678ee96cc56fe9620aed75de
+  playbooks/207.yaml: 14ac731a3bbf77a107641fd6ac185651408dab67836e62dba6e0c535a5b1618f
+  playbooks/209.yaml: 02ec1c84c2e066ba84471d025b45b72448b88c12fedc49ddb3f58656284ab63a
+  playbooks/214.yaml: b7b8283ead1ea03616b39d6b126d4d6be6702ae321520a627411ee7e6e989352
+  playbooks/220.yaml: 800faf3107a8dc1a36c7d26398f3bb44eefe81ad1d2315fdcba1becc3d51fe2b
+  playbooks/23.yaml: 6649783981bf0da496f19989c962e6ccdab2f35e46047e586c5986dc38386a88
+  playbooks/233.yaml: df9a657943cf5f12a45bf5b5fb369cb079a2ac956dc0d94f4cc301084e0d4067
+  playbooks/235.yaml: 2e2ae0805130898e4288ab1a643b072da126d9417705ac98ad3474b935cb531e
+  playbooks/24.yaml: 6a371b9c4abda21b1a7dc2312cd366c4ee21d46e97ec1530a3ffe64405298742
+  playbooks/3.yaml: 03460c279f04ad4d65fc578252d26282759628f444a50857a9b2df0bcb21b17c
+  playbooks/32-k1.yaml: cdba3e2b8778e204b05ac4bf317b56af537625ae8a15a4625e9837abfdc85c35
+  playbooks/38.yaml: 6c2b95c909c327cccc21f01b1c52f4e63b21fec56d842b94c0b0eab4685f5431
+  playbooks/49.yaml: 23f550cdd03f1f3c323a690a9b48dd683a4b2e776fcabb656d26a41c1f4a127c
+  playbooks/66-k1.yaml: b38682cd3b3d7aeb3501e31ea1b5d3b6536df4819ee2075c609e8f3452199e5f
+  playbooks/73.yaml: a8dd515b285aac9b497fb4571630f543c478c7ca872a6b0a418eda10fe96a63a
+  playbooks/78.yaml: 6a5473c7dc246ccd6a77368fd14d7f158ffa98df42d757085ca5ca7907f8e654
+  playbooks/89-k1.yaml: eea5e0f169a5c0edf5741003c75b56288f7c69f13ba540f70a444a27e26d5249
+reproduction_command: .venv\Scripts\python.exe -m stage3.config_snapshot.w39.run_cp3
+runs_dir: stage3/runs/calibrated

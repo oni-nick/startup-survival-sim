@@ -1,0 +1,137 @@
+id: 38
+name: Capveon
+korea_version: 국내 입찰·발주계획 공고를 제품·공종과 대조해 관련 공고를 알린다.
+segments:
+- name: 제품·공종별 발주 공고를 추적하는 민간 공급사
+  kind: b2b
+  population: 10000
+  reachable_share: 0.14
+  wtp_krw_month:
+  - 12000
+  - 37000
+  - 80000
+  support_hours_per_customer: 0.9
+market_basis: 조달 계약액은 구독 매출과 단위가 다르다. 심사표의 유료 공고 추적 수요 약 1만 업체를 추정 모집단으로 삼았다.
+pricing:
+  model: subscription
+  price_krw_month: 33000
+  setup_fee_krw: 0
+  payment_method: card
+channels:
+- name: 공종별 온라인 시연
+  cac_krw:
+  - 35000
+  - 78000
+  - 170000
+  budget_share: 0.6
+  lag_months: 1
+- name: 입찰 공고 검색광고
+  cac_krw:
+  - 50000
+  - 110000
+  - 230000
+  budget_share: 0.4
+  lag_months: 0
+sales_cycle_months:
+- 0.5
+- 1
+- 2.5
+mvp_months:
+- 1
+- 1.5
+- 2.5
+gross_margin:
+- 0.72
+- 0.84
+- 0.92
+monthly_churn:
+- 0.02
+- 0.045
+- 0.08
+conversion_calibration: 0.4
+annual_platform_free_probability: 0.09
+competitors:
+- name: 아이건설넷
+  price_krw: 39600
+  price_basis: 월 자동결제 표시가
+  source_url: https://www.igunsul.net/service_center/cost_info
+  strength: 0.78
+  share_trigger: 0.05
+  response_probability: 0.25
+  response_type: either
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+- name: 인포21C
+  price_krw: 33000
+  price_basis: 입찰정보 1개월, 부가세 포함
+  source_url: https://infose.info21c.net/info21c/payment/index/index
+  strength: 0.66
+  share_trigger: 0.05
+  response_probability: 0.2
+  response_type: price_cut
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+- name: 비드유
+  price_krw: 22000
+  price_basis: 정보이용료 1개월
+  source_url: https://www.bidu.co.kr/conty/?cd=support&cf=manual
+  strength: 0.7
+  share_trigger: 0.05
+  response_probability: 0.18
+  response_type: either
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+regulation:
+  gate: none
+  scope: 공식 공고 제공 항목과 이용 조건을 따르고 알림에 원문을 연결한다.
+  events:
+  - name: 공고 제공 항목 변경 대응
+    probability: 0.025
+    duration_months: 1
+    cost_krw: 200000
+    conversion_multiplier: 0.85
+sources:
+  id, name, korea_version:
+  - https://www.ycombinator.com/companies/capveon
+  - 국내 적용 범위는 숏리스트·검증 메모의 추정
+  market_basis, segments.population:
+  - https://www.pps.go.kr/kor/bbs/view.do?bbsSn=2606260005&key=00634
+  - 조달 계약액은 구독 매출과 단위가 다르다. 심사표의 유료 공고 추적 수요 약 1만 업체를 추정 모집단으로 삼았다.
+  regulation.scope:
+  - https://www.law.go.kr/LSW/lsLawLinkInfo.do?chrClsCd=010202&lsJoLnkSeq=900120921
+  - https://www.data.go.kr/data/15129394/openapi.do
+  competitors.name, price_krw, price_basis:
+  - https://www.igunsul.net/service_center/cost_info
+  - https://infose.info21c.net/info21c/payment/index/index
+  - https://www.bidu.co.kr/conty/?cd=support&cf=manual
+  monthly_churn:
+  - https://chartmogul.com/blog/good-customer-churn-rate/
+  - 해외 SaaS 자료를 참고한 국내 월 범위 추정
+  channels.cac_krw:
+  - https://inside.ampm.co.kr/insight/10257
+  - 국내 검색 클릭 비용 참고. 유료 구매까지의 채널별 비용은 추정
+  그 밖의 입력값: 추정. 세그먼트 비중·지원시간·지불의사, 자사 가격, 영업·개발 기간, 매출총이익률, 채널 배분·지연, 경쟁사 반응·강도, 규제
+    대응 사건의 빈도·비용은 국내 실측치가 없는 시나리오 값이다.
+  conversion_calibration: 추정. 계획 2-3의 기본 범위에서 0.4를 선택했다. 엔진이 체험 후 구매 원확률에 곱한다.
+  경쟁사 진입: 추정. 계획 2-4와 공통 환경의 연간 신규 진입 삼각분포 [1, 1.5, 2]를 따른다.
