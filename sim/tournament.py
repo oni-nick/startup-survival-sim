@@ -203,10 +203,23 @@ def card_location(key):
     return IDEAS / f'{key}.yaml'
 
 
-def generation_two():
-    previous = ROOT / 'gen1'
+GEN3_SOURCE = SOURCE.replace('f846167a05e6be0a3dfa3f59d89b138f21ff408e', '832cc519bdb3c251a604eae549f5b1b31b57bb85')
+GEN3_DESIGNS = [
+    ('g2-m02', 'g2-c02', 'main_channel', 21000),
+    ('235', 'g2-c04', 'localization', 17900),
+    ('g2-m04', 'g2-c04', 'localization', 13900),
+    ('g1-c08', 'g2-m01', 'pricing', 16900),
+    ('g2-c04', 'g2-m02', 'pricing', 18900),
+    ('g2-c02', 'g2-m04', 'pricing', 19900),
+    ('g2-c03', 'g2-m01', 'pricing', 21900),
+    ('g2-m01', 'g2-c04', 'localization', 22900),
+]
+
+
+def next_generation(generation, designs, source_url):
+    previous = ROOT / f'gen{generation - 1}'
     parents = select_parents(previous / 'summary.csv')
-    if parents != [spec[0] for spec in GEN2_DESIGNS]:
+    if parents != [spec[0] for spec in designs]:
         raise ValueError('상위 부모가 달라져 교차 조합 재검토가 필요합니다')
     ancestry = json.loads((previous / 'lineage.json').read_text(encoding='utf-8'))['candidates']
     paths = {p: card_location(p) for p in parents}
@@ -214,12 +227,12 @@ def generation_two():
     entries = {p: dict(kind='parent', parents=ancestry[p]['parents'], genes=ancestry[p]['genes'],
                        audience_id=ancestry[p]['audience_id'], screening=ancestry[p]['screening'])
                for p in parents}
-    out = ROOT / 'gen2'
+    out = ROOT / f'gen{generation}'
     (out / 'cards').mkdir(parents=True, exist_ok=True)
-    for index, (base, donor, cross_gene, mutation_price) in enumerate(GEN2_DESIGNS, 1):
+    for index, (base, donor, cross_gene, mutation_price) in enumerate(designs, 1):
         audience = entries[base]['audience_id']
         for kind in ('crossover', 'mutation'):
-            child = f'g2-{kind[0]}{index:02}'
+            child = f'g{generation}-{kind[0]}{index:02}'
             card = deepcopy(originals[base])
             crossed = kind == 'crossover'
             gene = cross_gene if crossed else 'pricing'
@@ -242,7 +255,7 @@ def generation_two():
                            f"월 {values['pricing'][1]:,}원에 판매한다.")
             card.update(id=child, name=f"{originals[audience]['name'] if audience in originals else base} · {child}",
                         genes=values, korea_version=description)
-            card['sources']['토너먼트 입력'] = [GEN2_SOURCE + paths[p].as_posix() for p in family] + [
+            card['sources']['토너먼트 입력'] = [source_url + paths[p].as_posix() for p in family] + [
                 '추정. 제안 가격과 채널 비용은 제품 가설이며 다른 수치는 기본 부모의 근거를 계승했다.']
             profile = list(PROFILES[audience])
             profile[:2] = [values['features'], values['localization']]
@@ -257,19 +270,26 @@ def generation_two():
             entries[child] = dict(kind=kind, parents=family, genes=values, gene_sources=inherited,
                                   description=description, audience_id=audience, screening=screening)
     evaluate_generation(out, entries, paths)
-    lineage = dict(generation=2, selected_parents=parents, scenario=BASE.key, policy='rule', months=18, reps=30,
-                   sources=[GEN2_SOURCE + path for path in ('plan/execution_plan.md', 'runs/tournament/gen1/summary.csv')],
+    lineage = dict(generation=generation, selected_parents=parents, scenario=BASE.key, policy='rule', months=18, reps=30,
+                   sources=[source_url + path for path in ('plan/execution_plan.md', (previous / 'summary.csv').as_posix())],
                    candidates=entries)
     (out / 'lineage.json').write_text(json.dumps(lineage, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 
 
+def generation_two():
+    next_generation(2, GEN2_DESIGNS, GEN2_SOURCE)
+
+
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument('--generation', type=int, choices=(1, 2), default=1)
-    if parser.parse_args().generation == 1:
+    parser.add_argument('--generation', type=int, choices=(1, 2, 3), default=1)
+    generation = parser.parse_args().generation
+    if generation == 1:
         generation_one()
-    else:
+    elif generation == 2:
         generation_two()
+    else:
+        next_generation(3, GEN3_DESIGNS, GEN3_SOURCE)
 
 
 if __name__ == '__main__':

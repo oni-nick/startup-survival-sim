@@ -1,0 +1,129 @@
+id: g3-c07
+name: Vyra · g3-c07
+korea_version: 제품 영상을 직접 게시하는 소형 판매사 대상 서비스로, 제품 영상 자막과 게시용 파일 출력 기능에 국내 판매자용 자막 양식 방식을 적용하고 네이버 검색광고 채널에서 월 15,900원에 판매한다.
+segments:
+- name: 제품 영상을 직접 게시하는 소형 판매사
+  kind: b2b
+  population: 42000
+  reachable_share: 0.18
+  wtp_krw_month:
+  - 6000
+  - 20000
+  - 45000
+  support_hours_per_customer: 0.25
+market_basis: 2024년 도·소매 소상공인 210만 곳 중 반복 제작 비중을 2%로 추정했다.
+pricing:
+  model: subscription
+  price_krw_month: 15900
+  setup_fee_krw: 0
+  payment_method: card
+channels:
+- name: 판매자 커뮤니티 시연
+  cac_krw:
+  - 16000
+  - 34000
+  - 85000
+  budget_share: 0.4
+  lag_months: 1
+- name: 네이버 검색광고
+  cac_krw:
+  - 40000
+  - 85000
+  - 170000
+  budget_share: 0.6
+  lag_months: 0
+sales_cycle_months:
+- 0
+- 0.25
+- 1
+mvp_months:
+- 1
+- 1.5
+- 2.5
+gross_margin:
+- 0.55
+- 0.71
+- 0.84
+monthly_churn:
+- 0.04
+- 0.07
+- 0.12
+conversion_calibration: 0.4
+annual_platform_free_probability: 0.15
+competitors:
+- name: 비디오스튜
+  price_krw: 8250
+  price_basis: 라이트 연 선결제 월 환산
+  source_url: https://videostew.com/ko/pricing
+  strength: 0.78
+  share_trigger: 0.05
+  response_probability: 0.25
+  response_type: either
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+- name: 타입캐스트
+  price_krw: 9900
+  price_basis: 베이직 월 요금. 더빙·자막 작업 대안
+  source_url: https://typecast.ai/kr/text-to-speech/
+  strength: 0.66
+  share_trigger: 0.05
+  response_probability: 0.2
+  response_type: price_cut
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+regulation:
+  gate: none
+  scope: 판매자가 촬영본과 음원의 광고 이용권을 확인한 뒤 게시용 파일을 내보낸다.
+  events:
+  - name: 음원 이용권 재확인
+    probability: 0.025
+    duration_months: 1
+    cost_krw: 200000
+    conversion_multiplier: 0.85
+sources:
+  id, name, korea_version:
+  - https://www.ycombinator.com/companies/vyra
+  - 국내 적용 범위는 숏리스트·검증 메모의 추정
+  market_basis, segments.population:
+  - https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1066231&cbIdx=86&parentSeq=1066231
+  - 2024년 도·소매 소상공인 210만 곳 중 반복 제작 비중을 2%로 추정했다.
+  regulation.scope:
+  - https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033063597
+  competitors.name, price_krw, price_basis:
+  - https://videostew.com/ko/pricing
+  - https://typecast.ai/kr/text-to-speech/
+  monthly_churn:
+  - https://chartmogul.com/blog/good-customer-churn-rate/
+  - 해외 SaaS 자료를 참고한 국내 월 범위 추정
+  channels.cac_krw:
+  - https://inside.ampm.co.kr/insight/10257
+  - 국내 검색 클릭 비용 참고. 유료 구매까지의 채널별 비용은 추정
+  그 밖의 입력값: 추정. 세그먼트 비중·지원시간·지불의사, 자사 가격, 영업·개발 기간, 매출총이익률, 채널 배분·지연, 경쟁사 반응·강도, 규제 대응 사건의 빈도·비용은 국내 실측치가 없는 시나리오 값이다.
+  conversion_calibration: 추정. 계획 2-3의 기본 범위에서 0.4를 선택했다. 엔진이 체험 후 구매 원확률에 곱한다.
+  경쟁사 진입: 추정. 계획 2-4와 공통 환경의 연간 신규 진입 삼각분포 [1, 1.5, 2]를 따른다.
+  토너먼트 입력:
+  - https://github.com/oni-nick/startup-survival-sim/blob/832cc519bdb3c251a604eae549f5b1b31b57bb85/runs/tournament/gen2/cards/g2-c03.yaml
+  - https://github.com/oni-nick/startup-survival-sim/blob/832cc519bdb3c251a604eae549f5b1b31b57bb85/runs/tournament/gen2/cards/g2-m01.yaml
+  - 추정. 제안 가격과 채널 비용은 제품 가설이며 다른 수치는 기본 부모의 근거를 계승했다.
+genes:
+  target: 제품 영상을 직접 게시하는 소형 판매사
+  pricing:
+  - subscription
+  - 15900
+  main_channel: 네이버 검색광고
+  features: 제품 영상 자막과 게시용 파일 출력
+  localization: 국내 판매자용 자막 양식

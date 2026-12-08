@@ -1,0 +1,131 @@
+id: g3-c01
+name: g2-m02 · g3-c01
+korea_version: 승인된 자료로 업무 초안을 만드는 사무직 사용자 대상 서비스로, 승인 자료를 모아 문서 초안 작성 기능에 출처와 사용 권한 확인 방식을 적용하고 네이버 검색광고 채널에서 월 22,000원에 판매한다.
+segments:
+- name: 승인된 자료로 업무 초안을 만드는 사무직 사용자
+  kind: b2b
+  population: 500000
+  reachable_share: 0.09
+  wtp_krw_month:
+  - 5000
+  - 14000
+  - 30000
+  support_hours_per_customer: 0.35
+market_basis: 경영·회계 관련 사무직 426.2만 명을 참고해 별도 도구를 쓸 수 있는 좌석을 추정했다. 기획·마케팅 종사자 증감은 더하지 않았다.
+pricing:
+  model: subscription
+  price_krw_month: 22000
+  setup_fee_krw: 0
+  payment_method: card
+  is_recurring: true
+  unit: 사용자 한 좌석 월 구독
+channels:
+- name: 네이버 검색광고
+  cac_krw:
+  - 40000
+  - 85000
+  - 170000
+  budget_share: 0.65
+  lag_months: 0
+- name: 사무 자동화 온라인 시연
+  cac_krw:
+  - 16200
+  - 47250
+  - 120150
+  budget_share: 0.35
+  lag_months: 1
+sales_cycle_months:
+- 0
+- 0.5
+- 1.5
+mvp_months:
+- 1
+- 1.5
+- 2.5
+gross_margin:
+- 0.49
+- 0.68
+- 0.82
+monthly_churn:
+- 0.035
+- 0.065
+- 0.105
+conversion_calibration: 0.4
+competitors:
+- name: 한컴독스
+  price_krw: 10900
+  price_basis: 기업용 월 요금
+  source_url: https://support.hancomdocs.com/7b472f2e-5693-429d-b625-14b97ac2e9a9
+  strength: 0.72
+  share_trigger: 0.05
+  response_probability: 0.26
+  response_type: either
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+- name: 네이버웍스 코어
+  price_krw: 4000
+  price_basis: Lite 월간 계약 인당 월 요금
+  source_url: https://naver.worksmobile.com/pricing/
+  strength: 0.59
+  share_trigger: 0.05
+  response_probability: 0.18
+  response_type: feature_copy
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: true
+  annual_free_probability: 0.15
+annual_platform_free_probability: 0
+regulation:
+  gate: conditional
+  scope: 사용 권한을 확인한 파일과 웹 자료만 읽고 출처를 붙인다. 개인정보 처리 위탁 시 목적과 보호조치를 문서화한다.
+  events:
+  - name: 문서 접근권한 재검토
+    probability: 0.02
+    duration_months: 1
+    conversion_multiplier: 0.8
+    cost_krw: 150000
+sources:
+  서비스와 국내화:
+  - https://www.ycombinator.com/companies/rivereditor
+  - 한국 적용 범위는 검증 메모에 근거한 추정
+  모집단:
+  - https://mods.go.kr/board.es?act=view&bid=211&list_no=433146&mid=a10301030100&nPage=1&ref_bid=&tag=
+  - 경영·회계 관련 사무직 426.2만 명을 참고해 별도 도구를 쓸 수 있는 좌석을 추정했다. 기획·마케팅 종사자 증감은 더하지 않았다.
+  규제와 설계 근거:
+  - https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1034553847
+  경쟁 상품 및 가격:
+  - https://support.hancomdocs.com/7b472f2e-5693-429d-b625-14b97ac2e9a9
+  - https://naver.worksmobile.com/pricing/
+  채널 비용:
+  - https://inside.ampm.co.kr/insight/10257
+  - 클릭 비용 참고. 채널별 유료 고객 획득비는 추정
+  월 이탈률:
+  - https://chartmogul.com/blog/good-customer-churn-rate/
+  - 국내 용례에 적용한 추정
+  그 밖의 값: 추정. 자사 요금·원가·기간, 도달 비중·지원 시간·지불의사, 채널 비중·지연, 규제 사건과 경쟁 반응은 가상 운영 조건이다. 신규 진입은 공통 환경을 따른다.
+  전환 보정: 추정. 동일한 국내 상품의 체험 후 구매 실측값이 없어 공통 환경의 0.4를 사용한다. 페르소나 원확률에 한 번 곱하며 민감도 비교값은 0.3·0.5·0.7이다.
+  토너먼트 입력:
+  - https://github.com/oni-nick/startup-survival-sim/blob/832cc519bdb3c251a604eae549f5b1b31b57bb85/runs/tournament/gen2/cards/g2-m02.yaml
+  - https://github.com/oni-nick/startup-survival-sim/blob/832cc519bdb3c251a604eae549f5b1b31b57bb85/runs/tournament/gen2/cards/g2-c02.yaml
+  - 추정. 제안 가격과 채널 비용은 제품 가설이며 다른 수치는 기본 부모의 근거를 계승했다.
+genes:
+  target: 승인된 자료로 업무 초안을 만드는 사무직 사용자
+  pricing:
+  - subscription
+  - 22000
+  main_channel: 네이버 검색광고
+  features: 승인 자료를 모아 문서 초안 작성
+  localization: 출처와 사용 권한 확인
