@@ -708,11 +708,11 @@
       "web_search": true,
       "checkpoint": null,
       "instructions": "For ranks 16..20 of stage1/shortlist_pre.csv, use web search (2026 facts) to find: 3 domestic competitors (name, URL, price), the relevant regulation clause (law.go.kr preferred), 1 market-size source, and the YC page customer/price info (yc_url).\nWrite stage1/verify/b4.md in Korean: one section per idea with these facts + URLs, a '검증 메모' with revised S1-S4 and why, and 'T1-T4 still pass: yes/no (reason)'. Do NOT edit stage1/screening.csv; W19 applies the changes.",
-      "status": "todo",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "last_error": null,
-      "started_at": null,
-      "finished_at": null
+      "started_at": "2026-12-09 01:24:18 KST",
+      "finished_at": "2026-12-09 01:29:35 KST"
     },
     {
       "id": "W17",
