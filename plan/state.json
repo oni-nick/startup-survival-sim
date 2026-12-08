@@ -3112,11 +3112,11 @@
       "web_search": false,
       "checkpoint": null,
       "instructions": "Implement report/ (~600 lines) and run `.venv\\Scripts\\python.exe -m report.build` to produce report/index.html: single file, all CSS/JS/plotly inlined (include_plotlyjs='inline' once), opens offline and on mobile. Sections and rules exactly per the plan's report section (10 sections + appendix + advanced sections where data exists; conclusion-sentence chart titles; 만 원/억 원; fixed 3 colors; red only for cash risk; story sentences from event logs for P10/median/P90 runs; honesty line at top and appendix). Missing upstream data -> show a clear '데이터 없음 (작업 Wxx 실패)' note instead of NaN. Verify: >=10 plotly charts, no 'NaN' text. Do not start a web server (never port 8710); if you check rendering, open the file directly.",
-      "status": "todo",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "last_error": null,
-      "started_at": null,
-      "finished_at": null
+      "started_at": "2026-12-09 05:57:43 KST",
+      "finished_at": "2026-12-09 06:10:52 KST"
     },
     {
       "id": "W69",
