@@ -171,11 +171,11 @@
       "web_search": true,
       "checkpoint": null,
       "instructions": "Score exactly the companies with id 72..95 (inclusive) from data/yc_fall2026_239.jsonl. One CSV row per company, UTF-8 (with BOM is fine), columns exactly:\nid,name,kr_customer,kr_version,H1,H2,H3,condition,verdict,S1,S2,S3,S4,objective_score,competitors,rationale,source_urls\n- H1/H2/H3 values: 통과 / 조건부 / 탈락 per plan 1-1. verdict per the 1-1 rule. condition = one line for 조건부, else empty.\n- S1..S4 integers 1-5 per plan 1-2. objective_score = (S1*0.30+S2*0.20+S3*0.25+S4*0.25)*20 rounded to 1 decimal.\n- kr_customer: one-line Korean customer definition. kr_version: one line if a Korean adaptation was used for scoring, else empty.\n- competitors: at least 2 domestic competitors or substitutes, separated by ' | '.\n- rationale: Korean, 1-2 sentences per score group; mark remembered (unsourced) numbers with 추정.\n- source_urls: ' | '-separated URLs for any web-checked facts (empty allowed if all 추정).\n- Do NOT apply team filters T1-T4 here (that is W12). Use web search sparingly for regulation/market facts; prefer speed: 24 companies must finish in this session.",
-      "status": "todo",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "last_error": null,
-      "started_at": null,
-      "finished_at": null
+      "started_at": "2026-12-09 00:31:16 KST",
+      "finished_at": "2026-12-09 00:34:41 KST"
     },
     {
       "id": "W05",
