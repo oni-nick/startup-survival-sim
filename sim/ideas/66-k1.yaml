@@ -1,0 +1,112 @@
+id: 66-k1
+name: ernd 변형 · AI 비용 할인 대조표
+korea_version: 기업이 입력한 청구액과 보유 할인 약정을 대조해 미적용 혜택을 표시한다.
+segments:
+- name: 모델 API와 클라우드를 함께 쓰는 개발사
+  kind: b2b
+  population: 3500
+  reachable_share: 0.27
+  wtp_krw_month:
+  - 40000
+  - 105000
+  - 230000
+  support_hours_per_customer: 0.85
+market_basis: 스크리닝의 수천 곳 추정을 구매 법인 단위로 구체화했다. 약정 입력이 가능한 곳을 우선 접촉한다.
+pricing:
+  model: subscription
+  price_krw_month: 89000
+  setup_fee_krw: 0
+  payment_method: invoice
+  is_recurring: true
+  unit: 사업체당 월 구독
+channels:
+- name: 개발사 재무 세미나
+  cac_krw:
+  - 80000
+  - 160000
+  - 350000
+  lag_months: 1
+  budget_share: 0.6
+- name: 클라우드 비용 검색
+  cac_krw:
+  - 100000
+  - 220000
+  - 430000
+  lag_months: 0
+  budget_share: 0.4
+sales_cycle_months:
+- 0.25
+- 1
+- 2.5
+mvp_months:
+- 1
+- 2
+- 3
+gross_margin:
+- 0.71
+- 0.83
+- 0.91
+monthly_churn:
+- 0.02
+- 0.045
+- 0.09
+competitors:
+- name: 메가존클라우드 SpaceCloudOps
+  price_krw: 100000
+  price_basis: 추정. 계정 연동 비용관리의 월 비교액
+  source_url: https://www.spaceone.megazone.io/pricing
+  strength: 0.68
+  share_trigger: 0.05
+  response_probability: 0.18
+  response_type: either
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+- name: 베스핀글로벌 CFS
+  price_krw: 180000
+  price_basis: 추정. 운영 계약 중 비용관리 업무에 배분한 월 비교액
+  source_url: https://www.bespinglobal.com/download/bespin-library/cfs_service.pdf
+  strength: 0.54
+  share_trigger: 0.05
+  response_probability: 0.23
+  response_type: either
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+annual_platform_free_probability: 0.17
+entrant_assumption: 추정. 연 신규 진입 기준 1.5곳, 시장 규모에 따른 증감은 공통 엔진을 따른다.
+regulation:
+  gate: conditional
+  scope: 재무팀이 입력한 사용료와 보유 약정을 대조한다. 결제·카드 발급·할인 중개는 제품 범위에서 제외한다.
+  events:
+  - name: 계약서 반출 승인 지연
+    probability: 0.02
+    duration_months: 1
+    conversion_multiplier: 0.8
+    cost_krw: 120000
+    block_sales: false
+conversion_calibration: 0.4
+sources:
+  서비스와 업무 범위:
+  - https://www.ycombinator.com/companies/ernd
+  - https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1029473777
+  - https://www.mods.go.kr/boardDownload.es?bid=233&list_no=438719&seq=7#page=6
+  구매층: 스크리닝의 수천 곳 추정을 구매 법인 단위로 구체화했다. 약정 입력이 가능한 곳을 우선 접촉한다.
+  경쟁사 요금 기준:
+  - https://www.spaceone.megazone.io/pricing
+  - https://www.bespinglobal.com/download/bespin-library/cfs_service.pdf
+  추정 범위: 공개 근거를 명시한 모집단과 대체재 요금 이외의 모든 수치 및 확률은 추정이다. 가격은 판매 실험의 제안가이고 경쟁 강도와 반응은 시나리오 값이다.
+  구매 확률: 추정. sim/params/korea_env.yaml의 conversion_calibration을 체험 후 구매 원확률에 한 번 곱한다. 민감도 계수는 0.3, 0.5, 0.7이다.
+  월 이탈 범위 참고: https://chartmogul.com/blog/good-customer-churn-rate/
