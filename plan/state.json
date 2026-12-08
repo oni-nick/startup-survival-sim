@@ -1933,11 +1933,11 @@
       "web_search": false,
       "checkpoint": null,
       "instructions": "Implement sim/deep/ per plan D and F: weekly loop (Mon plan -> week execution -> Fri metrics), 4 role agents with time budgets (default team from 2-5; NO team answers), team note <= 2,000 chars carried week to week, real artifacts (landing copy, price table, ad copy, sales email/Kakao message, CS reply) scored by a synthetic panel into a 0.7-1.3 conversion multiplier, Korean ops calendar (VAT Jan/Apr/Jul/Oct, 원천세·4대보험 10th monthly, 법인세 March, 설/추석 gaps), monthly board report.\nLLM: sim/deep/llm.py `call(role, prompt) -> str` with an on-disk cache keyed by sha256 of the input (sim/deep/cache/). On cache miss it may invoke the LOCAL Codex CLI only: `C:\\Users\\nicho\\AppData\\Local\\Programs\\OpenAI\\Codex\\bin\\codex.exe exec -s read-only --ephemeral -m gpt-6.2-sol -` (prompt on stdin, 5 min timeout), counting against llm_budget (default 46 per run, 700 total in sim/deep/budget.json). On error/timeout/budget exhaustion fall back to the rule playbook decision and log it. No HTTP APIs, no API keys. Provide `python -m sim.deep.run --idea <id> --seed <n> --out runs/deep/<id>_s<n>` that is resumable month by month. Tests (with a fake LLM backend): cached re-run makes 0 calls; resume works.",
-      "status": "todo",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "last_error": null,
-      "started_at": null,
-      "finished_at": null
+      "started_at": "2026-12-09 03:25:38 KST",
+      "finished_at": "2026-12-09 03:36:21 KST"
     },
     {
       "id": "W55",
