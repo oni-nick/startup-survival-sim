@@ -1,0 +1,278 @@
+{
+  "id": "3",
+  "values": [
+    {
+      "name": "네이버 월간 상대 검색수요 (검색광고, 광고관리)",
+      "value": 70.78788,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2024-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (검색광고, 광고관리)",
+      "value": 72.15707,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (검색광고, 광고관리)",
+      "value": 76.06251,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (검색광고, 광고관리)",
+      "value": 87.69129,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (검색광고, 광고관리)",
+      "value": 86.3072,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (검색광고, 광고관리)",
+      "value": 90.2145,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (검색광고, 광고관리)",
+      "value": 92.5654,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (검색광고, 광고관리)",
+      "value": 100,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (검색광고, 광고관리)",
+      "value": 98.72861,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (검색광고, 광고관리)",
+      "value": 97.01573,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (검색광고, 광고관리)",
+      "value": 75.50832,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (검색광고, 광고관리)",
+      "value": 74.35522,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-11",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (검색광고, 광고관리)",
+      "value": 72.76342,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (검색광고, 광고관리)",
+      "value": 67.39472,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (검색광고, 광고관리)",
+      "value": 49.50215,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (검색광고, 광고관리)",
+      "value": 58.66453,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (검색광고, 광고관리)",
+      "value": 52.81428,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (검색광고, 광고관리)",
+      "value": 47.55642,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (검색광고, 광고관리)",
+      "value": 47.46793,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (검색광고, 광고관리)",
+      "value": 48.47014,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (검색광고, 광고관리)",
+      "value": 43.89407,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (검색광고, 광고관리)",
+      "value": 42.00609,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (검색광고, 광고관리)",
+      "value": 41.44165,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (검색광고, 광고관리)",
+      "value": 39.07584,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-11",
+      "is_estimate": false
+    },
+    {
+      "name": "추정 계절성 (같은 달의 두 관측치 평균을 전체 기간 평균으로 나눔)",
+      "value": {
+        "10": 0.86,
+        "11": 0.834,
+        "12": 1.055,
+        "01": 1.026,
+        "02": 0.923,
+        "03": 1.076,
+        "04": 1.023,
+        "05": 1.013,
+        "06": 1.029,
+        "07": 1.091,
+        "08": 1.048,
+        "09": 1.022
+      },
+      "unit": "월별 배수 (단기 추세 포함)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2024-12~2026-11",
+      "is_estimate": true
+    },
+    {
+      "name": "네이버 스마트스토어 판매자 (시장 규모 참고 모집단)",
+      "value": 570000,
+      "unit": "명",
+      "source_url": "https://www.navercorp.com/navercorp_/research/2023/20230915165710_2.pdf#page=9",
+      "date": "2023-06",
+      "is_estimate": false
+    },
+    {
+      "name": "엔비드 파워링크 베이직 할인가",
+      "value": 40000,
+      "unit": "원/월 (부가세 별도)",
+      "source_url": "https://nbid.co.kr/new/manual/",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "엔비드 쇼핑검색 베이직 할인가",
+      "value": 70000,
+      "unit": "원/월 (부가세 별도)",
+      "source_url": "https://nbid.co.kr/new/manual/",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "Meta 광고 관리자 한국 앱스토어 누적 별점 평가",
+      "value": 1912,
+      "unit": "건",
+      "source_url": "https://itunes.apple.com/lookup?country=kr&id=952050883,950277801,964397083,1477376905,1395687500",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "Meta 광고 관리자 한국 앱스토어 최신순 첫 페이지에서 본문을 확인한 리뷰",
+      "value": 50,
+      "unit": "건 (고유 리뷰 ID 기준)",
+      "source_url": "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=964397083/sortby=mostrecent/json",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "Meta 광고 관리자 공개 리뷰에 나타난 불만 사례",
+      "value": "로그인 뒤 빈 화면이 나타남. 집행 중 예산이나 지출 한도를 변경하기 어려움.",
+      "unit": "사례 요약",
+      "source_url": "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=964397083/sortby=mostrecent/json",
+      "date": "2026-12-09",
+      "is_estimate": false
+    }
+  ],
+  "sources": [
+    "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+    "https://www.navercorp.com/navercorp_/research/2023/20230915165710_2.pdf#page=9",
+    "https://nbid.co.kr/new/manual/",
+    "https://itunes.apple.com/lookup?country=kr&id=952050883,950277801,964397083,1477376905,1395687500",
+    "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=964397083/sortby=mostrecent/json"
+  ],
+  "unavailable": [
+    "검색·소셜 광고를 함께 집행하는 판매사의 국내 실측 규모는 공개 모집단 통계에서 분리되지 않는다.",
+    "네이버 검색광고 키워드 도구의 절대 월간 검색수와 광고 계정의 실제 클릭당비용은 광고 계정 자료가 필요하다.",
+    "앱스토어 본문 리뷰의 전체 누적 건수와 불만 발생률은 확인되지 않았다."
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "id": "235",
+  "values": [
+    {
+      "name": "네이버 월간 상대 검색수요 (영상편집, 자동자막)",
+      "value": 14.2414,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2024-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (영상편집, 자동자막)",
+      "value": 12.75858,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (영상편집, 자동자막)",
+      "value": 12.87035,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (영상편집, 자동자막)",
+      "value": 13.02776,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (영상편집, 자동자막)",
+      "value": 11.29718,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (영상편집, 자동자막)",
+      "value": 11.42758,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (영상편집, 자동자막)",
+      "value": 11.12114,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (영상편집, 자동자막)",
+      "value": 10.65916,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (영상편집, 자동자막)",
+      "value": 10.33223,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (영상편집, 자동자막)",
+      "value": 9.47439,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (영상편집, 자동자막)",
+      "value": 8.80564,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (영상편집, 자동자막)",
+      "value": 9.98295,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-11",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (영상편집, 자동자막)",
+      "value": 10.05653,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (영상편집, 자동자막)",
+      "value": 8.59234,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (영상편집, 자동자막)",
+      "value": 7.19707,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (영상편집, 자동자막)",
+      "value": 7.82299,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (영상편집, 자동자막)",
+      "value": 7.36659,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (영상편집, 자동자막)",
+      "value": 7.18683,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (영상편집, 자동자막)",
+      "value": 7.03314,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (영상편집, 자동자막)",
+      "value": 6.40909,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (영상편집, 자동자막)",
+      "value": 6.21536,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (영상편집, 자동자막)",
+      "value": 5.78318,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (영상편집, 자동자막)",
+      "value": 6.35414,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (영상편집, 자동자막)",
+      "value": 6.24609,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-11",
+      "is_estimate": false
+    },
+    {
+      "name": "추정 계절성 (같은 달의 두 관측치 평균을 전체 기간 평균으로 나눔)",
+      "value": {
+        "10": 0.818,
+        "11": 0.876,
+        "12": 1.312,
+        "01": 1.153,
+        "02": 1.083,
+        "03": 1.126,
+        "04": 1.008,
+        "05": 1.005,
+        "06": 0.98,
+        "07": 0.922,
+        "08": 0.893,
+        "09": 0.824
+      },
+      "unit": "월별 배수 (단기 추세 포함)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2024-12~2026-11",
+      "is_estimate": true
+    },
+    {
+      "name": "도·소매업 소상공인 기업체 전체 (시장 규모 참고 모집단)",
+      "value": 2100000,
+      "unit": "개 기업체",
+      "source_url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1066231&cbIdx=86&parentSeq=1066231",
+      "date": "2024",
+      "is_estimate": false
+    },
+    {
+      "name": "비디오스튜 라이트 연 결제",
+      "value": 99000,
+      "unit": "원/년",
+      "source_url": "https://videostew.com/ko/pricing",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "비디오스튜 퍼스널 연 결제",
+      "value": 297000,
+      "unit": "원/년",
+      "source_url": "https://videostew.com/ko/pricing",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "VLLO 한국 앱스토어 누적 별점 평가",
+      "value": 413718,
+      "unit": "건",
+      "source_url": "https://itunes.apple.com/lookup?country=kr&id=952050883,950277801,964397083,1477376905,1395687500",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "VLLO 한국 앱스토어 최신순 첫 페이지에서 본문을 확인한 리뷰",
+      "value": 50,
+      "unit": "건 (고유 리뷰 ID 기준)",
+      "source_url": "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=952050883/sortby=mostrecent/json",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "VLLO 공개 리뷰에 나타난 불만 사례",
+      "value": "타임라인을 축소하면 편집 위치가 끝으로 이동함. 평생 이용권 구매 내역을 찾기 어려움.",
+      "unit": "사례 요약",
+      "source_url": "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=952050883/sortby=mostrecent/json",
+      "date": "2026-12-09",
+      "is_estimate": false
+    }
+  ],
+  "sources": [
+    "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+    "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1066231&cbIdx=86&parentSeq=1066231",
+    "https://videostew.com/ko/pricing",
+    "https://itunes.apple.com/lookup?country=kr&id=952050883,950277801,964397083,1477376905,1395687500",
+    "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=952050883/sortby=mostrecent/json"
+  ],
+  "unavailable": [
+    "제품 영상을 직접 제작하는 소형 판매사의 국내 실측 규모는 공개 모집단 통계에서 분리되지 않는다.",
+    "네이버 검색광고 키워드 도구의 절대 월간 검색수와 광고 계정의 실제 클릭당비용은 광고 계정 자료가 필요하다.",
+    "앱스토어 본문 리뷰의 전체 누적 건수와 불만 발생률은 확인되지 않았다."
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "id": "38",
+  "values": [
+    {
+      "name": "네이버 월간 상대 검색수요 (입찰정보, 입찰공고)",
+      "value": 1.54522,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2024-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (입찰정보, 입찰공고)",
+      "value": 1.7818,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (입찰정보, 입찰공고)",
+      "value": 2.14785,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (입찰정보, 입찰공고)",
+      "value": 1.82744,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (입찰정보, 입찰공고)",
+      "value": 1.6663,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (입찰정보, 입찰공고)",
+      "value": 1.55174,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (입찰정보, 입찰공고)",
+      "value": 1.28908,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (입찰정보, 입찰공고)",
+      "value": 1.43811,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (입찰정보, 입찰공고)",
+      "value": 1.25089,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (입찰정보, 입찰공고)",
+      "value": 1.39154,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (입찰정보, 입찰공고)",
+      "value": 1.19035,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (입찰정보, 입찰공고)",
+      "value": 1.45487,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-11",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (입찰정보, 입찰공고)",
+      "value": 1.39526,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (입찰정보, 입찰공고)",
+      "value": 1.51728,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (입찰정보, 입찰공고)",
+      "value": 1.17265,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (입찰정보, 입찰공고)",
+      "value": 1.44835,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (입찰정보, 입찰공고)",
+      "value": 1.23506,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (입찰정보, 입찰공고)",
+      "value": 0.91558,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (입찰정보, 입찰공고)",
+      "value": 0.9724,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (입찰정보, 입찰공고)",
+      "value": 1.0851,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (입찰정보, 입찰공고)",
+      "value": 0.88857,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (입찰정보, 입찰공고)",
+      "value": 1.01245,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (입찰정보, 입찰공고)",
+      "value": 1.263,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (입찰정보, 입찰공고)",
+      "value": 1.37198,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-11",
+      "is_estimate": false
+    },
+    {
+      "name": "추정 계절성 (같은 달의 두 관측치 평균을 전체 기간 평균으로 나눔)",
+      "value": {
+        "10": 0.897,
+        "11": 1.034,
+        "12": 1.075,
+        "01": 1.207,
+        "02": 1.214,
+        "03": 1.198,
+        "04": 1.061,
+        "05": 0.902,
+        "06": 0.827,
+        "07": 0.923,
+        "08": 0.782,
+        "09": 0.879
+      },
+      "unit": "월별 배수 (단기 추세 포함)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2024-12~2026-11",
+      "is_estimate": true
+    },
+    {
+      "name": "나라장터 등록 중소기업(사업별 중복 제거) (시장 규모 참고 모집단)",
+      "value": 613291,
+      "unit": "개 기업",
+      "source_url": "https://www.pps.go.kr/kor/content.do?key=00167",
+      "date": "2025",
+      "is_estimate": false
+    },
+    {
+      "name": "아이건설넷 한 달 이용권",
+      "value": 44000,
+      "unit": "원/개월",
+      "source_url": "https://www.igunsul.net/service-center/cost-info",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "아이건설넷 월 자동결제 할인가",
+      "value": 39600,
+      "unit": "원/월",
+      "source_url": "https://www.igunsul.net/service-center/cost-info",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "아이건설넷 연 이용권 할인가",
+      "value": 415000,
+      "unit": "원/년",
+      "source_url": "https://www.igunsul.net/service-center/cost-info",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "아이건설넷 한국 앱스토어 누적 별점 평가",
+      "value": 10,
+      "unit": "건",
+      "source_url": "https://itunes.apple.com/lookup?country=kr&id=952050883,950277801,964397083,1477376905,1395687500",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "아이건설넷 한국 앱스토어 최신순 첫 페이지에서 본문을 확인한 리뷰",
+      "value": 5,
+      "unit": "건 (고유 리뷰 ID 기준)",
+      "source_url": "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=1395687500/sortby=mostrecent/json",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "아이건설넷 공개 리뷰에 나타난 불만 사례",
+      "value": "아이폰용 앱 업데이트 지연을 지적함.",
+      "unit": "사례 요약",
+      "source_url": "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=1395687500/sortby=mostrecent/json",
+      "date": "2026-12-09",
+      "is_estimate": false
+    }
+  ],
+  "sources": [
+    "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+    "https://www.pps.go.kr/kor/content.do?key=00167",
+    "https://www.igunsul.net/service-center/cost-info",
+    "https://itunes.apple.com/lookup?country=kr&id=952050883,950277801,964397083,1477376905,1395687500",
+    "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=1395687500/sortby=mostrecent/json"
+  ],
+  "unavailable": [
+    "공종·제품별 공고를 추적하는 제조·시공 중소기업의 국내 실측 규모는 공개 모집단 통계에서 분리되지 않는다.",
+    "네이버 검색광고 키워드 도구의 절대 월간 검색수와 광고 계정의 실제 클릭당비용은 광고 계정 자료가 필요하다.",
+    "앱스토어 본문 리뷰의 전체 누적 건수와 불만 발생률은 확인되지 않았다."
+  ]
+}

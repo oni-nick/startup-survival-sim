@@ -1,0 +1,278 @@
+{
+  "id": "11",
+  "values": [
+    {
+      "name": "네이버 월간 상대 검색수요 (웹호스팅, 서버배포)",
+      "value": 1.16427,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2024-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (웹호스팅, 서버배포)",
+      "value": 1.12422,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (웹호스팅, 서버배포)",
+      "value": 1.18662,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (웹호스팅, 서버배포)",
+      "value": 1.26114,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (웹호스팅, 서버배포)",
+      "value": 1.16427,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (웹호스팅, 서버배포)",
+      "value": 1.02269,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (웹호스팅, 서버배포)",
+      "value": 1.04039,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (웹호스팅, 서버배포)",
+      "value": 1.09721,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (웹호스팅, 서버배포)",
+      "value": 0.90068,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (웹호스팅, 서버배포)",
+      "value": 0.86715,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (웹호스팅, 서버배포)",
+      "value": 0.80288,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (웹호스팅, 서버배포)",
+      "value": 0.83175,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-11",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (웹호스팅, 서버배포)",
+      "value": 0.86342,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2025-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (웹호스팅, 서버배포)",
+      "value": 0.87367,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (웹호스팅, 서버배포)",
+      "value": 0.59797,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (웹호스팅, 서버배포)",
+      "value": 0.80381,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (웹호스팅, 서버배포)",
+      "value": 0.75724,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (웹호스팅, 서버배포)",
+      "value": 0.56537,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (웹호스팅, 서버배포)",
+      "value": 0.60821,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (웹호스팅, 서버배포)",
+      "value": 0.62777,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (웹호스팅, 서버배포)",
+      "value": 0.61194,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (웹호스팅, 서버배포)",
+      "value": 0.58027,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (웹호스팅, 서버배포)",
+      "value": 0.88484,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 상대 검색수요 (웹호스팅, 서버배포)",
+      "value": 0.7265,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음의 공통 최댓값 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2026-11",
+      "is_estimate": false
+    },
+    {
+      "name": "추정 계절성 (같은 달의 두 관측치 평균을 전체 기간 평균으로 나눔)",
+      "value": {
+        "10": 0.966,
+        "11": 0.892,
+        "12": 1.161,
+        "01": 1.144,
+        "02": 1.022,
+        "03": 1.182,
+        "04": 1.1,
+        "05": 0.909,
+        "06": 0.944,
+        "07": 0.987,
+        "08": 0.866,
+        "09": 0.829
+      },
+      "unit": "월별 배수 (단기 추세 포함)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+      "date": "2024-12~2026-11",
+      "is_estimate": true
+    },
+    {
+      "name": "ICT 통합모집단 중 패키지소프트웨어 개발 및 공급 사업체 (시장 규모 참고 모집단)",
+      "value": 43085,
+      "unit": "개 사업체",
+      "source_url": "https://www.kisdi.re.kr/report/fileView.do?arrMasterId=3934580&id=1942316&key=m2101113024770#page=63",
+      "date": "2025",
+      "is_estimate": false
+    },
+    {
+      "name": "클라우드타입 하비",
+      "value": 6600,
+      "unit": "원/월 (메모리 0.5GB당)",
+      "source_url": "https://www.cloudtype.dev/ko/pricing",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "클라우드타입 프로",
+      "value": 22000,
+      "unit": "원/월 (4인·메모리 1GB 기준)",
+      "source_url": "https://www.cloudtype.dev/ko/pricing",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "GitHub 모바일(저장소 관리 대안) 한국 앱스토어 누적 별점 평가",
+      "value": 3701,
+      "unit": "건",
+      "source_url": "https://itunes.apple.com/lookup?country=kr&id=952050883,950277801,964397083,1477376905,1395687500",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "GitHub 모바일(저장소 관리 대안) 한국 앱스토어 최신순 첫 페이지에서 본문을 확인한 리뷰",
+      "value": 50,
+      "unit": "건 (고유 리뷰 ID 기준)",
+      "source_url": "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=1477376905/sortby=mostrecent/json",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "GitHub 모바일(저장소 관리 대안) 공개 리뷰에 나타난 불만 사례",
+      "value": "이중 인증 문제로 컴퓨터 로그인이 어려움. 앱에서 마크다운 파일을 열기 어려움.",
+      "unit": "사례 요약",
+      "source_url": "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=1477376905/sortby=mostrecent/json",
+      "date": "2026-12-09",
+      "is_estimate": false
+    }
+  ],
+  "sources": [
+    "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bd91c5c2caca96a84b2931230259935d",
+    "https://www.kisdi.re.kr/report/fileView.do?arrMasterId=3934580&id=1942316&key=m2101113024770#page=63",
+    "https://www.cloudtype.dev/ko/pricing",
+    "https://itunes.apple.com/lookup?country=kr&id=952050883,950277801,964397083,1477376905,1395687500",
+    "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=1477376905/sortby=mostrecent/json"
+  ],
+  "unavailable": [
+    "기존 호스팅에 웹앱을 배포하는 소규모 제작사의 국내 실측 규모는 공개 모집단 통계에서 분리되지 않는다.",
+    "네이버 검색광고 키워드 도구의 절대 월간 검색수와 광고 계정의 실제 클릭당비용은 광고 계정 자료가 필요하다.",
+    "앱스토어 본문 리뷰의 전체 누적 건수와 불만 발생률은 확인되지 않았다."
+  ]
+}
