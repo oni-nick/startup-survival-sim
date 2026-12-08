@@ -1,0 +1,348 @@
+{
+  "id": "73",
+  "values": [
+    {
+      "name": "네이버 월간 검색수요 (출장수리,에어컨수리,세탁기수리)",
+      "value": 8.4541,
+      "unit": "상대지수 (다섯 묶음의 공통 최고점=100, 전체 기기·연령·성별)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2024-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (출장수리,에어컨수리,세탁기수리)",
+      "value": 8.57093,
+      "unit": "상대지수 (다섯 묶음의 공통 최고점=100, 전체 기기·연령·성별)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2025-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (출장수리,에어컨수리,세탁기수리)",
+      "value": 8.91148,
+      "unit": "상대지수 (다섯 묶음의 공통 최고점=100, 전체 기기·연령·성별)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2025-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (출장수리,에어컨수리,세탁기수리)",
+      "value": 10.73355,
+      "unit": "상대지수 (다섯 묶음의 공통 최고점=100, 전체 기기·연령·성별)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2025-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (출장수리,에어컨수리,세탁기수리)",
+      "value": 13.52258,
+      "unit": "상대지수 (다섯 묶음의 공통 최고점=100, 전체 기기·연령·성별)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2025-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (출장수리,에어컨수리,세탁기수리)",
+      "value": 24.87011,
+      "unit": "상대지수 (다섯 묶음의 공통 최고점=100, 전체 기기·연령·성별)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2025-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (출장수리,에어컨수리,세탁기수리)",
+      "value": 54.29416,
+      "unit": "상대지수 (다섯 묶음의 공통 최고점=100, 전체 기기·연령·성별)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2025-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (출장수리,에어컨수리,세탁기수리)",
+      "value": 100.0,
+      "unit": "상대지수 (다섯 묶음의 공통 최고점=100, 전체 기기·연령·성별)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2025-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (출장수리,에어컨수리,세탁기수리)",
+      "value": 46.71257,
+      "unit": "상대지수 (다섯 묶음의 공통 최고점=100, 전체 기기·연령·성별)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2025-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (출장수리,에어컨수리,세탁기수리)",
+      "value": 16.943,
+      "unit": "상대지수 (다섯 묶음의 공통 최고점=100, 전체 기기·연령·성별)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2025-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (출장수리,에어컨수리,세탁기수리)",
+      "value": 8.28009,
+      "unit": "상대지수 (다섯 묶음의 공통 최고점=100, 전체 기기·연령·성별)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2025-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (출장수리,에어컨수리,세탁기수리)",
+      "value": 7.9122,
+      "unit": "상대지수 (다섯 묶음의 공통 최고점=100, 전체 기기·연령·성별)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2025-11",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (출장수리,에어컨수리,세탁기수리)",
+      "value": 7.95943,
+      "unit": "상대지수 (다섯 묶음의 공통 최고점=100, 전체 기기·연령·성별)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2025-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (출장수리,에어컨수리,세탁기수리)",
+      "value": 9.69449,
+      "unit": "상대지수 (다섯 묶음의 공통 최고점=100, 전체 기기·연령·성별)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2026-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (출장수리,에어컨수리,세탁기수리)",
+      "value": 7.5443,
+      "unit": "상대지수 (다섯 묶음의 공통 최고점=100, 전체 기기·연령·성별)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2026-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (출장수리,에어컨수리,세탁기수리)",
+      "value": 8.25772,
+      "unit": "상대지수 (다섯 묶음의 공통 최고점=100, 전체 기기·연령·성별)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2026-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (출장수리,에어컨수리,세탁기수리)",
+      "value": 13.49275,
+      "unit": "상대지수 (다섯 묶음의 공통 최고점=100, 전체 기기·연령·성별)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2026-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (출장수리,에어컨수리,세탁기수리)",
+      "value": 27.37825,
+      "unit": "상대지수 (다섯 묶음의 공통 최고점=100, 전체 기기·연령·성별)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2026-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (출장수리,에어컨수리,세탁기수리)",
+      "value": 38.80285,
+      "unit": "상대지수 (다섯 묶음의 공통 최고점=100, 전체 기기·연령·성별)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2026-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (출장수리,에어컨수리,세탁기수리)",
+      "value": 78.13517,
+      "unit": "상대지수 (다섯 묶음의 공통 최고점=100, 전체 기기·연령·성별)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2026-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (출장수리,에어컨수리,세탁기수리)",
+      "value": 54.11021,
+      "unit": "상대지수 (다섯 묶음의 공통 최고점=100, 전체 기기·연령·성별)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2026-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (출장수리,에어컨수리,세탁기수리)",
+      "value": 9.61495,
+      "unit": "상대지수 (다섯 묶음의 공통 최고점=100, 전체 기기·연령·성별)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2026-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (출장수리,에어컨수리,세탁기수리)",
+      "value": 6.97755,
+      "unit": "상대지수 (다섯 묶음의 공통 최고점=100, 전체 기기·연령·성별)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2026-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (출장수리,에어컨수리,세탁기수리)",
+      "value": 7.34296,
+      "unit": "상대지수 (다섯 묶음의 공통 최고점=100, 전체 기기·연령·성별)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2026-11",
+      "is_estimate": false
+    },
+    {
+      "name": "1월 검색 계절성 추정",
+      "value": 0.3789,
+      "unit": "배 (해당 달 평균 / 전체 월평균)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2024-12~2026-11",
+      "is_estimate": true
+    },
+    {
+      "name": "2월 검색 계절성 추정",
+      "value": 0.3413,
+      "unit": "배 (해당 달 평균 / 전체 월평균)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2024-12~2026-11",
+      "is_estimate": true
+    },
+    {
+      "name": "3월 검색 계절성 추정",
+      "value": 0.3939,
+      "unit": "배 (해당 달 평균 / 전체 월평균)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2024-12~2026-11",
+      "is_estimate": true
+    },
+    {
+      "name": "4월 검색 계절성 추정",
+      "value": 0.5604,
+      "unit": "배 (해당 달 평균 / 전체 월평균)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2024-12~2026-11",
+      "is_estimate": true
+    },
+    {
+      "name": "5월 검색 계절성 추정",
+      "value": 1.0838,
+      "unit": "배 (해당 달 평균 / 전체 월평균)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2024-12~2026-11",
+      "is_estimate": true
+    },
+    {
+      "name": "6월 검색 계절성 추정",
+      "value": 1.9311,
+      "unit": "배 (해당 달 평균 / 전체 월평균)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2024-12~2026-11",
+      "is_estimate": true
+    },
+    {
+      "name": "7월 검색 계절성 추정",
+      "value": 3.695,
+      "unit": "배 (해당 달 평균 / 전체 월평균)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2024-12~2026-11",
+      "is_estimate": true
+    },
+    {
+      "name": "8월 검색 계절성 추정",
+      "value": 2.0913,
+      "unit": "배 (해당 달 평균 / 전체 월평균)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2024-12~2026-11",
+      "is_estimate": true
+    },
+    {
+      "name": "9월 검색 계절성 추정",
+      "value": 0.5509,
+      "unit": "배 (해당 달 평균 / 전체 월평균)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2024-12~2026-11",
+      "is_estimate": true
+    },
+    {
+      "name": "10월 검색 계절성 추정",
+      "value": 0.3165,
+      "unit": "배 (해당 달 평균 / 전체 월평균)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2024-12~2026-11",
+      "is_estimate": true
+    },
+    {
+      "name": "11월 검색 계절성 추정",
+      "value": 0.3164,
+      "unit": "배 (해당 달 평균 / 전체 월평균)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2024-12~2026-11",
+      "is_estimate": true
+    },
+    {
+      "name": "12월 검색 계절성 추정",
+      "value": 0.3405,
+      "unit": "배 (해당 달 평균 / 전체 월평균)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+      "date": "2024-12~2026-11",
+      "is_estimate": true
+    },
+    {
+      "name": "가전제품 수리업 사업체 (전국사업체조사)",
+      "value": 13782,
+      "unit": "사업체",
+      "source_url": "https://www.datakorea.io/profile/industry_detail/S9531",
+      "date": "2024",
+      "is_estimate": false
+    },
+    {
+      "name": "정수리 파트너 이용권",
+      "value": 21890,
+      "unit": "원/회 (최대 1개월, 부가세 포함, 수동 갱신)",
+      "source_url": "https://jungsuri.com/partner-pass",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "Salesforce Field Service (현장 작업 관리) 한국 앱스토어 별점 평가 수",
+      "value": 99,
+      "unit": "건",
+      "source_url": "https://itunes.apple.com/lookup?id=1163307568&country=kr",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "Salesforce Field Service (현장 작업 관리) 최신순 첫 페이지 본문 리뷰 수",
+      "value": 2,
+      "unit": "건 (조회 표본)",
+      "source_url": "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=1163307568/sortby=mostrecent/json",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "Salesforce Field Service (현장 작업 관리) 본문 리뷰 불편 사례",
+      "value": "근무시간표 항목을 삭제할 수 없고 편집 버튼을 누르기 어렵다고 했다.",
+      "unit": "게시 사례",
+      "source_url": "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=1163307568/sortby=mostrecent/json",
+      "date": "2026-10-20",
+      "is_estimate": false
+    }
+  ],
+  "sources": [
+    "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_85aef3c870ac99eaf04fb106a4e602c8",
+    "https://www.datakorea.io/profile/industry_detail/S9531",
+    "https://jungsuri.com/partner-pass",
+    "https://itunes.apple.com/lookup?id=1163307568&country=kr",
+    "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=1163307568/sortby=mostrecent/json",
+    "https://jungsuri.com/apps"
+  ],
+  "unavailable": [
+    "인용 통계에서 복수 기사 방문 배정 조건을 따로 집계하지 않아 실제 구매 대상 수는 확인할 수 없다.",
+    "검색어별 절대 월간 검색량과 클릭당비용은 네이버 검색광고 계정 자료가 필요하다. 검색지수에는 일반 이용자의 검색도 포함된다.",
+    "앱 본문 리뷰의 전체 누적 건수와 불만 유형별 발생률은 확인되지 않았다.",
+    "정수리 기사 앱은 초대형 테스트 배포 단계여서 공개 스토어 리뷰를 확인할 수 없다.",
+    "가전 출장수리 검색은 소비자 측 서비스 수요 지표다. 배정 소프트웨어의 구매 검색량은 확인되지 않았다."
+  ]
+}
