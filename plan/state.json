@@ -2454,11 +2454,11 @@
       "web_search": false,
       "checkpoint": null,
       "instructions": "Write analysis/bootstrap.py (reusable by W40): 95% bootstrap CIs for every metric and score from run logs; mark overlapping CIs as 동률. Compute Sim with the plan E additions (resilience 0.10, option value 0.05, acquisition appeal 0.10, others scaled down proportionally) where inputs exist; missing inputs -> neutral 0.5 and noted. Write stage4/final_ranking_v0.csv (pre-team; NO team info). NOTE: the plan lists stage4/final_ranking.csv as W66's output; W40 owns that file, so W66 writes the _v0 version.",
-      "status": "todo",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "last_error": null,
-      "started_at": null,
-      "finished_at": null
+      "started_at": "2026-12-09 04:50:37 KST",
+      "finished_at": "2026-12-09 04:58:43 KST"
     },
     {
       "id": "W29",
