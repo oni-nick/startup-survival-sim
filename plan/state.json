@@ -1723,11 +1723,11 @@
       "web_search": false,
       "checkpoint": null,
       "instructions": "Generation 1 of the tournament (plan C-1): genes = target customer, pricing model/price, main channel, core feature bundle, Korean-adaptation style. Parents = top 8 from stage3/summary_v1.csv. Create 8 crossovers + 8 mutations as cards in runs/tournament/gen1/cards/<newid>.yaml (one Korean line each, validated with sim.validate_card, each re-checked against T1-T4 from plan 1-3; failing ones replaced). Run fast mode 30 reps each (base scenario 1억/A). Write summary.csv (id, parents, sim score, t_pass) and lineage.json. Tournament code goes in sim/tournament.py (reuse across generations).",
-      "status": "todo",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "last_error": null,
-      "started_at": null,
-      "finished_at": null
+      "started_at": "2026-12-09 03:14:42 KST",
+      "finished_at": "2026-12-09 03:18:25 KST"
     },
     {
       "id": "W50",

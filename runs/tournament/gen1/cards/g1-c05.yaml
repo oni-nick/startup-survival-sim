@@ -1,0 +1,148 @@
+id: g1-c05
+name: Adside.ai · 판매자 커뮤니티 시연
+korea_version: 판매자 커뮤니티 시연으로 고객을 모집해 광고 성과와 주문 자료 대조 기능을 제공한다.
+segments:
+- name: 광고 계정과 주문 자료를 직접 대조하는 온라인 판매사
+  kind: b2b
+  population: 30000
+  reachable_share: 0.12
+  wtp_krw_month:
+  - 20000
+  - 65000
+  - 150000
+  support_hours_per_customer: 1.1
+market_basis: 온라인 광고비 통계는 매체 지출이다. 복수 채널 운영 판매사 수는 심사표의 수만 곳 추정을 사용했다.
+pricing:
+  model: subscription
+  price_krw_month: 59000
+  setup_fee_krw: 0
+  payment_method: card
+channels:
+- name: 판매자 커뮤니티 시연
+  cac_krw:
+  - 16000
+  - 34000
+  - 85000
+  budget_share: 0.6
+  lag_months: 1
+- name: 광고 성과 분석 검색광고
+  cac_krw:
+  - 65000
+  - 140000
+  - 280000
+  budget_share: 0.4
+  lag_months: 0
+sales_cycle_months:
+- 0.25
+- 1
+- 2
+mvp_months:
+- 1
+- 2
+- 3
+gross_margin:
+- 0.61
+- 0.76
+- 0.86
+monthly_churn:
+- 0.03
+- 0.055
+- 0.1
+conversion_calibration: 0.4
+annual_platform_free_probability: 0
+competitors:
+- name: 엔비드
+  price_krw: 40000
+  price_basis: 신규 이용자 월 행사가
+  source_url: https://nbid.co.kr/new/manual/
+  strength: 0.78
+  share_trigger: 0.05
+  response_probability: 0.25
+  response_type: either
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+- name: 키위비딩
+  price_krw: 60000
+  price_basis: 키워드당 3천 원 × 최소 20개, 베이직 월 최소액
+  source_url: https://www.kiwibidding.com/
+  strength: 0.66
+  share_trigger: 0.05
+  response_probability: 0.2
+  response_type: price_cut
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+- name: 네이버애즈
+  price_krw: 0
+  price_basis: 매체 직접 운영 시 별도 관리료 추정 0원. 클릭 비용 별도
+  source_url: https://ads.naver.com/help/faq/1156
+  strength: 0.7
+  share_trigger: 0.05
+  response_probability: 0.18
+  response_type: feature_copy
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: true
+  annual_free_probability: 0.18
+regulation:
+  gate: none
+  scope: 광고주는 근거 자료와 집행 예산을 확인하고 문구를 승인한다.
+  events:
+  - name: 광고 문안 근거 재검토
+    probability: 0.025
+    duration_months: 1
+    cost_krw: 200000
+    conversion_multiplier: 0.85
+sources:
+  id, name, korea_version:
+  - https://www.ycombinator.com/companies/adsideai
+  - 국내 적용 범위는 숏리스트·검증 메모의 추정
+  market_basis, segments.population:
+  - https://www.kmcc.go.kr/download.do?fileSeq=62433
+  - 온라인 광고비 통계는 매체 지출이다. 복수 채널 운영 판매사 수는 심사표의 수만 곳 추정을 사용했다.
+  regulation.scope:
+  - https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20260701&lsiSeq=286999
+  competitors.name, price_krw, price_basis:
+  - https://nbid.co.kr/new/manual/
+  - https://www.kiwibidding.com/
+  - https://ads.naver.com/help/faq/1156
+  monthly_churn:
+  - https://chartmogul.com/blog/good-customer-churn-rate/
+  - 해외 SaaS 자료를 참고한 국내 월 범위 추정
+  channels.cac_krw:
+  - https://inside.ampm.co.kr/insight/10257
+  - 국내 검색 클릭 비용 참고. 유료 구매까지의 채널별 비용은 추정
+  그 밖의 입력값: 추정. 세그먼트 비중·지원시간·지불의사, 자사 가격, 영업·개발 기간, 매출총이익률, 채널 배분·지연, 경쟁사 반응·강도, 규제 대응 사건의 빈도·비용은 국내 실측치가 없는 시나리오 값이다.
+  conversion_calibration: 추정. 계획 2-3의 기본 범위에서 0.4를 선택했다. 엔진이 체험 후 구매 원확률에 곱한다.
+  경쟁사 진입: 추정. 계획 2-4와 공통 환경의 연간 신규 진입 삼각분포 [1, 1.5, 2]를 따른다.
+  토너먼트 입력:
+  - https://github.com/oni-nick/startup-survival-sim/blob/f846167a05e6be0a3dfa3f59d89b138f21ff408e/sim/ideas/3.yaml
+  - https://github.com/oni-nick/startup-survival-sim/blob/f846167a05e6be0a3dfa3f59d89b138f21ff408e/sim/ideas/235.yaml
+  - 추정. 새 조합의 가격·채널 배분·개발 기간은 제품 가설이며 다른 입력은 기본 부모의 추정을 계승했다.
+genes:
+  target: 광고 계정과 주문 자료를 직접 대조하는 온라인 판매사
+  pricing:
+  - subscription
+  - 59000
+  main_channel: 판매자 커뮤니티 시연
+  features: 광고 성과와 주문 자료 대조
+  localization: 네이버 광고 및 국내 판매 채널 자료 사용

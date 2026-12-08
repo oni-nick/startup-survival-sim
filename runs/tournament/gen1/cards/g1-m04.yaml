@@ -1,0 +1,133 @@
+id: g1-m04
+name: Native · 브랜드 운영자 캠페인 시연
+korea_version: 브랜드 운영자 캠페인 시연을 주 채널로 삼아 이메일 캠페인 양식과 블로그 초안 기능을 제공한다.
+segments:
+- name: 동의 명단과 자체 블로그를 운영하는 중소 브랜드
+  kind: b2b
+  population: 26000
+  reachable_share: 0.14
+  wtp_krw_month:
+  - 39500
+  - 79000
+  - 126400
+  support_hours_per_customer: 1.1
+market_basis: 온라인 광고비는 홍보 지출의 참고치다. 이메일 명단과 블로그를 함께 관리하는 브랜드 수는 추정했다.
+pricing:
+  model: subscription
+  price_krw_month: 79000
+  setup_fee_krw: 0
+  payment_method: card
+  unit: 업체당 월 구독
+channels:
+- name: 이메일 캠페인 양식 검색
+  cac_krw:
+  - 65000
+  - 150000
+  - 340000
+  budget_share: 0.4
+  lag_months: 0
+- name: 브랜드 운영자 캠페인 시연
+  cac_krw:
+  - 81250
+  - 187500
+  - 425000
+  budget_share: 0.6
+  lag_months: 1
+sales_cycle_months:
+- 0
+- 0.6
+- 1.5
+mvp_months:
+- 1
+- 2
+- 3
+gross_margin:
+- 0.57
+- 0.73
+- 0.86
+monthly_churn:
+- 0.035
+- 0.06
+- 0.1
+competitors:
+- name: 스티비
+  price_krw: 8900
+  price_basis: 스탠다드 구독자 500명 이하 월 요금, 부가세 포함
+  source_url: https://help.stibee.com/pricing/understanding/type
+  strength: 0.76
+  share_trigger: 0.05
+  response_probability: 0.28
+  response_type: either
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4
+  - 6
+  platform: false
+  annual_free_probability: 0
+- name: 솔라피
+  price_krw: 18000
+  price_basis: 추정 월 문자 1000건 × 노코드 단문 건당 18원, 부가세 별도
+  source_url: https://solapi.com/notices/notices-2025-07-16
+  strength: 0.58
+  share_trigger: 0.05
+  response_probability: 0.2
+  response_type: either
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4
+  - 6
+  platform: false
+  annual_free_probability: 0
+annual_platform_free_probability: 0.08
+regulation:
+  gate: conditional
+  scope: 예약 발송 직전에 수신 동의 및 철회 여부를 확인하고 블로그 초안은 브랜드 승인을 거친다.
+  events:
+  - name: 수신 동의 기록 재점검
+    probability: 0.025
+    duration_months: 1
+    conversion_multiplier: 0.8
+    cost_krw: 150000
+conversion_calibration: 0.4
+calibration_sensitivity:
+- 0.3
+- 0.5
+- 0.7
+sources:
+  서비스와 국내 경쟁 상품 및 시장·규제 근거:
+  - https://www.ycombinator.com/companies/native
+  - https://help.stibee.com/pricing/understanding/type
+  - https://docs.channel.io/vircle-guide/ko/articles/11월-1일-Standard-전환-이렇게-달라져요-f6a9051f
+  - https://solapi.com/notices/notices-2025-07-16
+  - https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032644981
+  - https://www.kmcc.go.kr/download.do?fileSeq=62433
+  시장 규모와 가격: 검증 메모의 국내 모집단 및 비교 상품을 참고했다. 실제 구매층의 수·도달률·지불의사·자사 구독료는 추정이다. 경쟁 가격 조건은 각 price_basis에 표시했다.
+  영업 비용:
+  - https://inside.ampm.co.kr/insight/60037
+  - 추정. 업종별 유료 고객 획득비에는 광고·시연 비용을 포함했다.
+  월 이탈률:
+  - https://chartmogul.com/blog/good-customer-churn-rate/
+  - 글로벌 SaaS 자료를 국내 세부 업종에 적용한 추정.
+  전환 보정:
+  - https://chartmogul.com/ko/reports/saas-conversion-report/
+  - 동일 국내 고객군의 실측 전환율이 없어 공통 환경의 보정계수 0.4를 채택했다(추정). 구매 원확률에 엔진이 한 번 곱한다.
+  운영 가정: 추정. 지원 시간·영업 및 개발 기간·마진·채널 비중·지연·경쟁 반응·무료화·규제 사건의 모든 수치와 페르소나 및 월간 정책 수치는 가상 실험값이다. 신규 진입은 공통 환경의 시장 규모 연동 규칙을 따른다.
+  토너먼트 입력:
+  - https://github.com/oni-nick/startup-survival-sim/blob/f846167a05e6be0a3dfa3f59d89b138f21ff408e/sim/ideas/128.yaml
+  - 추정. 새 조합의 가격·채널 배분·개발 기간은 제품 가설이며 다른 입력은 기본 부모의 추정을 계승했다.
+genes:
+  target: 동의 명단과 자체 블로그를 운영하는 중소 브랜드
+  pricing:
+  - subscription
+  - 79000
+  main_channel: 브랜드 운영자 캠페인 시연
+  features: 이메일 캠페인 양식과 블로그 초안
+  localization: 수신 동의·철회 확인 및 게시 승인
