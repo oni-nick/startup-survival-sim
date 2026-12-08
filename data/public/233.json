@@ -1,0 +1,291 @@
+{
+  "id": "233",
+  "values": [
+    {
+      "name": "네이버 월별 검색 관심도 (저축,가계부)",
+      "value": 100.0,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2024-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (저축,가계부)",
+      "value": 98.75473,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (저축,가계부)",
+      "value": 70.29603,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (저축,가계부)",
+      "value": 61.32524,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (저축,가계부)",
+      "value": 49.4397,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (저축,가계부)",
+      "value": 47.99373,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (저축,가계부)",
+      "value": 45.19454,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (저축,가계부)",
+      "value": 44.04354,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (저축,가계부)",
+      "value": 48.06823,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (저축,가계부)",
+      "value": 47.71853,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (저축,가계부)",
+      "value": 45.54881,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (저축,가계부)",
+      "value": 52.89117,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-11",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (저축,가계부)",
+      "value": 72.82914,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (저축,가계부)",
+      "value": 73.22902,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (저축,가계부)",
+      "value": 41.17137,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (저축,가계부)",
+      "value": 38.842,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (저축,가계부)",
+      "value": 31.47987,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (저축,가계부)",
+      "value": 29.32384,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (저축,가계부)",
+      "value": 27.8353,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (저축,가계부)",
+      "value": 26.67822,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (저축,가계부)",
+      "value": 29.91226,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (저축,가계부)",
+      "value": 29.81647,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (저축,가계부)",
+      "value": 32.0911,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (저축,가계부)",
+      "value": 37.24703,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-11",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (저축목표,저축계획)",
+      "value": 0.21795,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93585f491526940eb333303f0b1fb43d",
+      "date": "2024-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (저축목표,저축계획)",
+      "value": 0.21795,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93585f491526940eb333303f0b1fb43d",
+      "date": "2025-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (저축목표,저축계획)",
+      "value": 0.21795,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93585f491526940eb333303f0b1fb43d",
+      "date": "2025-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (저축목표,저축계획)",
+      "value": 0.26155,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93585f491526940eb333303f0b1fb43d",
+      "date": "2026-01",
+      "is_estimate": false
+    },
+    {
+      "name": "국내 임금근로자 전체",
+      "value": 22526000,
+      "unit": "명",
+      "source_url": "https://eiec.kdi.re.kr/policy/materialView.do?num=288340",
+      "date": "2026-08",
+      "is_estimate": false
+    },
+    {
+      "name": "리얼바이트 편한가계부 정기구독",
+      "value": 2900,
+      "unit": "원/월",
+      "source_url": "https://apps.apple.com/kr/app/id560481810",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "리얼바이트 편한가계부 정기구독",
+      "value": 24000,
+      "unit": "원/년",
+      "source_url": "https://apps.apple.com/kr/app/id560481810",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "편한가계부 한국 앱스토어 누적 별점 평가",
+      "value": 87901,
+      "unit": "건",
+      "source_url": "https://itunes.apple.com/lookup?id=560481810&country=kr",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "편한가계부 최신순 첫 페이지 본문 리뷰",
+      "value": 50,
+      "unit": "건 (공개 표본)",
+      "source_url": "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=560481810/sortby=mostrecent/json",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "편한가계부 공개 리뷰의 불편 사례",
+      "value": "무료 버전에서 광고가 자주 재생돼 사용을 중단했다고 했다.",
+      "unit": "개별 후기",
+      "source_url": "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=560481810/sortby=mostrecent/json",
+      "date": "2026-11-30",
+      "is_estimate": false
+    }
+  ],
+  "sources": [
+    "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+    "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93585f491526940eb333303f0b1fb43d",
+    "https://eiec.kdi.re.kr/policy/materialView.do?num=288340",
+    "https://apps.apple.com/kr/app/id560481810",
+    "https://itunes.apple.com/lookup?id=560481810&country=kr",
+    "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=560481810/sortby=mostrecent/json"
+  ],
+  "unavailable": [
+    "좁은 검색어 묶음(저축목표,저축계획)의 미반환 월은 결측이다. 넓은 검색어 묶음은 별도 조회여서 두 지수의 수준을 직접 비교할 수 없다.",
+    "저축 목표를 직접 기록할 의향이 있는 직장인 수는 인용 자료에서 확인할 수 없다.",
+    "네이버 검색광고의 절대 월간 검색량과 클릭당 비용은 광고 계정 자료가 필요하다.",
+    "앱스토어 전체 본문 리뷰 수와 불만 유형별 발생률은 확인할 수 없다."
+  ]
+}

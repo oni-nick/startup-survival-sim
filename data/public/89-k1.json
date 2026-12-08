@@ -1,0 +1,265 @@
+{
+  "id": "89-k1",
+  "values": [
+    {
+      "name": "네이버 월별 검색 관심도 (차량정비,자동차수리비)",
+      "value": 3.13521,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2024-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (차량정비,자동차수리비)",
+      "value": 3.20211,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (차량정비,자동차수리비)",
+      "value": 2.77486,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (차량정비,자동차수리비)",
+      "value": 2.89802,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (차량정비,자동차수리비)",
+      "value": 2.50726,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (차량정비,자동차수리비)",
+      "value": 2.34456,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (차량정비,자동차수리비)",
+      "value": 2.26854,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (차량정비,자동차수리비)",
+      "value": 3.48796,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (차량정비,자동차수리비)",
+      "value": 2.33848,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (차량정비,자동차수리비)",
+      "value": 2.24877,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (차량정비,자동차수리비)",
+      "value": 2.50573,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (차량정비,자동차수리비)",
+      "value": 2.24269,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-11",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (차량정비,자동차수리비)",
+      "value": 2.41603,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (차량정비,자동차수리비)",
+      "value": 2.03287,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (차량정비,자동차수리비)",
+      "value": 1.81392,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (차량정비,자동차수리비)",
+      "value": 1.68164,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (차량정비,자동차수리비)",
+      "value": 1.69228,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (차량정비,자동차수리비)",
+      "value": 1.57064,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (차량정비,자동차수리비)",
+      "value": 1.50222,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (차량정비,자동차수리비)",
+      "value": 1.72877,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (차량정비,자동차수리비)",
+      "value": 1.69684,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (차량정비,자동차수리비)",
+      "value": 1.671,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (차량정비,자동차수리비)",
+      "value": 1.64971,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (차량정비,자동차수리비)",
+      "value": 1.44292,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-11",
+      "is_estimate": false
+    },
+    {
+      "name": "카택스 차량관리 무료 연간 결제액",
+      "value": 0,
+      "unit": "원/대·년 (부가세 별도)",
+      "source_url": "https://cartax.biz/price",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "카택스 차량관리 플러스 연간 결제액",
+      "value": 60000,
+      "unit": "원/대·년 (부가세 별도)",
+      "source_url": "https://cartax.biz/price",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "카택스 차량관리 프리미엄 연간 결제액",
+      "value": 108000,
+      "unit": "원/대·년 (부가세 별도)",
+      "source_url": "https://cartax.biz/price",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "카택스가 밝힌 차량관리 이용기업 규모",
+      "value": 100000,
+      "unit": "개 기업 이상 (사업자 자체 집계)",
+      "source_url": "https://docs.cartax.biz/guidebook/main/main",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "카택스 비즈 한국 앱스토어 누적 별점 평가",
+      "value": 54,
+      "unit": "건",
+      "source_url": "https://itunes.apple.com/lookup?id=1153965197&country=kr",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "카택스 비즈 최신순 첫 페이지 본문 리뷰",
+      "value": 33,
+      "unit": "건 (공개 표본)",
+      "source_url": "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=1153965197/sortby=mostrecent/json",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "카택스 비즈 공개 리뷰의 불편 사례",
+      "value": "블루투스 연결이 끊겨 주행 기록 일부가 누락되고 앱이 멈췄다.",
+      "unit": "개별 후기",
+      "source_url": "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=1153965197/sortby=mostrecent/json",
+      "date": "2026-05-07",
+      "is_estimate": false
+    }
+  ],
+  "sources": [
+    "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+    "https://cartax.biz/price",
+    "https://docs.cartax.biz/guidebook/main/main",
+    "https://itunes.apple.com/lookup?id=1153965197&country=kr",
+    "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=1153965197/sortby=mostrecent/json"
+  ],
+  "unavailable": [
+    "사고 정비비 검토를 전담하는 법인 차량관리팀 수는 인용 자료에서 확인할 수 없다.",
+    "네이버 검색광고의 절대 월간 검색량과 클릭당 비용은 광고 계정 자료가 필요하다.",
+    "앱스토어 전체 본문 리뷰 수와 불만 유형별 발생률은 확인할 수 없다."
+  ]
+}

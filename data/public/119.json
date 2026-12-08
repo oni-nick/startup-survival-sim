@@ -1,0 +1,266 @@
+{
+  "id": "119",
+  "values": [
+    {
+      "name": "네이버 월별 검색 관심도 (기계수리,출장수리)",
+      "value": 0.37555,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2024-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (기계수리,출장수리)",
+      "value": 0.36947,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (기계수리,출장수리)",
+      "value": 0.40748,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (기계수리,출장수리)",
+      "value": 0.33906,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (기계수리,출장수리)",
+      "value": 0.3938,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (기계수리,출장수리)",
+      "value": 0.47286,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (기계수리,출장수리)",
+      "value": 0.43485,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (기계수리,출장수리)",
+      "value": 0.40444,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (기계수리,출장수리)",
+      "value": 0.42573,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (기계수리,출장수리)",
+      "value": 0.48198,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (기계수리,출장수리)",
+      "value": 0.47894,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (기계수리,출장수리)",
+      "value": 0.34666,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-11",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (기계수리,출장수리)",
+      "value": 0.32994,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (기계수리,출장수리)",
+      "value": 0.28584,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (기계수리,출장수리)",
+      "value": 0.15204,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (기계수리,출장수리)",
+      "value": 0.12619,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (기계수리,출장수리)",
+      "value": 0.16421,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (기계수리,출장수리)",
+      "value": 0.12315,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (기계수리,출장수리)",
+      "value": 0.06385,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (기계수리,출장수리)",
+      "value": 0.17485,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (기계수리,출장수리)",
+      "value": 0.16725,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (기계수리,출장수리)",
+      "value": 0.05929,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (기계수리,출장수리)",
+      "value": 0.11251,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (기계수리,출장수리)",
+      "value": 0.08362,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-11",
+      "is_estimate": false
+    },
+    {
+      "name": "기타 기계 및 장비 제조업 사업체",
+      "value": 10275,
+      "unit": "개 사업체 (일반기계산업 동향 수록 범위)",
+      "source_url": "https://www.index.go.kr/unity/potal/main/EachDtlPageDetail.do?idx_cd=1154",
+      "date": "2024",
+      "is_estimate": false
+    },
+    {
+      "name": "일진씨앤에스 AS관리 도입 요금",
+      "value": "조직 규모·처리 건수·연동 범위별 견적",
+      "unit": "가격 결정 방식",
+      "source_url": "https://iljincns.co.kr/as/pricing",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "기사 일정 공유 대체재 네이버웍스 코어 Lite 월간 계약",
+      "value": 4000,
+      "unit": "원/인·월 (세금 별도)",
+      "source_url": "https://naver.worksmobile.com/pricing/",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "기사 일정 공유 대체재 네이버웍스 코어 Lite 연간 계약",
+      "value": 3000,
+      "unit": "원/인·월 (세금 별도)",
+      "source_url": "https://naver.worksmobile.com/pricing/",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버웍스 일정 공유 대체재 한국 앱스토어 누적 별점 평가",
+      "value": 4737,
+      "unit": "건",
+      "source_url": "https://itunes.apple.com/lookup?id=6447490502&country=kr",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버웍스 일정 공유 대체재 최신순 첫 페이지 본문 리뷰",
+      "value": 50,
+      "unit": "건 (공개 표본)",
+      "source_url": "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=6447490502/sortby=mostrecent/json",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버웍스 일정 공유 대체재 공개 리뷰의 불편 사례",
+      "value": "업데이트 후 별표 위치가 바뀌어 알아보기 어렵다고 했다.",
+      "unit": "개별 후기",
+      "source_url": "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=6447490502/sortby=mostrecent/json",
+      "date": "2026-12-04",
+      "is_estimate": false
+    }
+  ],
+  "sources": [
+    "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+    "https://www.index.go.kr/unity/potal/main/EachDtlPageDetail.do?idx_cd=1154",
+    "https://iljincns.co.kr/as/pricing",
+    "https://naver.worksmobile.com/pricing/",
+    "https://itunes.apple.com/lookup?id=6447490502&country=kr",
+    "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=6447490502/sortby=mostrecent/json"
+  ],
+  "unavailable": [
+    "방문 기사를 자체 배정하는 산업기계 제조사 수는 인용 자료에서 확인할 수 없다.",
+    "네이버 검색광고의 절대 월간 검색량과 클릭당 비용은 광고 계정 자료가 필요하다.",
+    "앱스토어 전체 본문 리뷰 수와 불만 유형별 발생률은 확인할 수 없다."
+  ]
+}

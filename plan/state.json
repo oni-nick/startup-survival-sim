@@ -1637,11 +1637,11 @@
       "web_search": true,
       "checkpoint": null,
       "instructions": "For ranks 26..30 of stage1/shortlist.csv gather public starting points via web search: relative search demand and seasonality (Naver DataLab pages if readable; no API keys are available, so do not call authenticated APIs), competitor app review counts/complaint types (App Store / Google Play), domestic competitor price tables, segment size (KOSIS / 통계청 / 소상공인 상권정보 pages). Write data/public/<id>.json: {\"id\", \"values\": [{\"name\",\"value\",\"unit\",\"source_url\",\"date\",\"is_estimate\"}], \"sources\": [...], \"unavailable\": [what needs an account, e.g. Naver 검색광고 keyword tool]}. Do not edit sim/ideas cards here.",
-      "status": "todo",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "last_error": null,
-      "started_at": null,
-      "finished_at": null
+      "started_at": "2026-12-09 02:58:39 KST",
+      "finished_at": "2026-12-09 03:04:28 KST"
     },
     {
       "id": "W48",

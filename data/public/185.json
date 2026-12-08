@@ -1,0 +1,332 @@
+{
+  "id": "185",
+  "values": [
+    {
+      "name": "네이버 월별 검색 관심도 (API테스트,Postman)",
+      "value": 2.08456,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2024-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (API테스트,Postman)",
+      "value": 2.16211,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (API테스트,Postman)",
+      "value": 2.15603,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (API테스트,Postman)",
+      "value": 2.33392,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (API테스트,Postman)",
+      "value": 2.3248,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (API테스트,Postman)",
+      "value": 1.87778,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (API테스트,Postman)",
+      "value": 1.71205,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (API테스트,Postman)",
+      "value": 1.89907,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (API테스트,Postman)",
+      "value": 1.73942,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (API테스트,Postman)",
+      "value": 1.82,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (API테스트,Postman)",
+      "value": 1.58129,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (API테스트,Postman)",
+      "value": 1.71661,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-11",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (API테스트,Postman)",
+      "value": 1.59345,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2025-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (API테스트,Postman)",
+      "value": 1.57673,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (API테스트,Postman)",
+      "value": 1.3152,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (API테스트,Postman)",
+      "value": 1.70749,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (API테스트,Postman)",
+      "value": 1.38211,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (API테스트,Postman)",
+      "value": 1.15708,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (API테스트,Postman)",
+      "value": 1.07649,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (API테스트,Postman)",
+      "value": 1.05976,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (API테스트,Postman)",
+      "value": 1.07801,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (API테스트,Postman)",
+      "value": 0.97006,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (API테스트,Postman)",
+      "value": 0.95181,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (API테스트,Postman)",
+      "value": 0.95941,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+      "date": "2026-11",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (결제연동,결제API)",
+      "value": 0.21795,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93585f491526940eb333303f0b1fb43d",
+      "date": "2025-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (결제연동,결제API)",
+      "value": 0.47951,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93585f491526940eb333303f0b1fb43d",
+      "date": "2025-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (결제연동,결제API)",
+      "value": 0.47951,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93585f491526940eb333303f0b1fb43d",
+      "date": "2025-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (결제연동,결제API)",
+      "value": 0.26155,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93585f491526940eb333303f0b1fb43d",
+      "date": "2025-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (결제연동,결제API)",
+      "value": 0.34873,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93585f491526940eb333303f0b1fb43d",
+      "date": "2026-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월별 검색 관심도 (결제연동,결제API)",
+      "value": 0.21795,
+      "unit": "상대지수 (해당 조회의 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93585f491526940eb333303f0b1fb43d",
+      "date": "2026-06",
+      "is_estimate": false
+    },
+    {
+      "name": "포트원 결제 인프라 상반기 신규 도입사",
+      "value": 1741,
+      "unit": "개사 (사업자 자체 집계)",
+      "source_url": "https://blog.portone.io/portone-2026-h1-results/",
+      "date": "2026-06",
+      "is_estimate": false
+    },
+    {
+      "name": "토스페이먼츠 테스트 환경 오류 모의 기능",
+      "value": "테스트 헤더로 결제 오류를 지정해 재현",
+      "unit": "제공 기능",
+      "source_url": "https://docs.tosspayments.com/guides/v2/get-started/environment",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "포트원 결제 통합 서비스 Free (월 순거래액 5천만원 미만)",
+      "value": 0,
+      "unit": "원/월 (월 결제)",
+      "source_url": "https://www.portone.io/pricing",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "포트원 결제 통합 서비스 Growth 1 (5천만원 이상 1억원 미만)",
+      "value": 100000,
+      "unit": "원/월 (월 결제)",
+      "source_url": "https://www.portone.io/pricing",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "포트원 결제 통합 서비스 Growth 2 (1억원 이상 5억원 미만)",
+      "value": 300000,
+      "unit": "원/월 (월 결제)",
+      "source_url": "https://www.portone.io/pricing",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "포트원 결제 통합 서비스 Growth 3 (5억원 이상)",
+      "value": 500000,
+      "unit": "원/월 (월 결제)",
+      "source_url": "https://www.portone.io/pricing",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "HTTPBot 범용 API 테스트 클라이언트 한국 앱스토어 누적 별점 평가",
+      "value": 148,
+      "unit": "건",
+      "source_url": "https://itunes.apple.com/lookup?id=1232603544&country=kr",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "HTTPBot 범용 API 테스트 클라이언트 최신순 첫 페이지 본문 리뷰",
+      "value": 5,
+      "unit": "건 (공개 표본)",
+      "source_url": "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=1232603544/sortby=mostrecent/json",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "HTTPBot 범용 API 테스트 클라이언트 공개 리뷰의 불편 사례",
+      "value": "화면 구성과 조작 방식이 불편하다고 했다.",
+      "unit": "개별 후기",
+      "source_url": "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=1232603544/sortby=mostrecent/json",
+      "date": "2023-01-15",
+      "is_estimate": false
+    }
+  ],
+  "sources": [
+    "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_8079f3e75e396b92a021069269808fac",
+    "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_93585f491526940eb333303f0b1fb43d",
+    "https://blog.portone.io/portone-2026-h1-results/",
+    "https://docs.tosspayments.com/guides/v2/get-started/environment",
+    "https://www.portone.io/pricing",
+    "https://itunes.apple.com/lookup?id=1232603544&country=kr",
+    "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=1232603544/sortby=mostrecent/json"
+  ],
+  "unavailable": [
+    "좁은 검색어 묶음(결제연동,결제API)의 미반환 월은 결측이다. 넓은 검색어 묶음은 별도 조회여서 두 지수의 수준을 직접 비교할 수 없다.",
+    "결제 실패 모의시험 도구를 구매할 국내 개발팀 수와 국내 결제 샌드박스 전용 앱 리뷰는 인용 자료에서 확인할 수 없다.",
+    "네이버 검색광고의 절대 월간 검색량과 클릭당 비용은 광고 계정 자료가 필요하다.",
+    "앱스토어 전체 본문 리뷰 수와 불만 유형별 발생률은 확인할 수 없다."
+  ]
+}
