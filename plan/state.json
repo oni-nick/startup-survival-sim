@@ -3018,11 +3018,11 @@
       "web_search": false,
       "checkpoint": "CP4",
       "instructions": "This is the ONLY item allowed to read ops/team_answers.yaml. Read it (if missing, use plan 4-0 and defaults). Write stage4/team_profile.yaml: each grill-me question (4-2), the answer or default, the mapped parameter, and '미확인' where unanswered. Never record careers, domain experience or skills anywhere (time facts only).\nTeam scenario: build it from team_answers (headcount/hours -> monthly team hours; capital; runway months with unpaid salary; funding preference). PRIMARY scenario = revenue-led: no grant and no investment inflows. SECONDARY scenario = plan-default grant/TIPS probabilities and delays. Re-run stage 3 with the team parameters for both (sim CLI), rank on PRIMARY, report both. Compute Sim_team (4-0 weights), Fit (4-3; F_constraint keeps the TIPS/grant-fit third as the plan defines; F_motivation from answers or default 3 marked 미확인), Final (4-4), bootstrap CIs via analysis/bootstrap.py, tie rule (<5 points -> clear domestic acquirer first), selection rules 4-4.\nOutputs: stage4/final_ranking.csv (id, Sim, Sim_team, Fit parts, Final, CI, tie flag, primary and secondary columns), stage4/interview_guide.md (per top-3: questions + how to find interviewees, online only), final_report.md (Korean; plan 4-5 contents; 90-day plan drafts x3; state at top that Nick prefers revenue-led growth over depending on grants/investment, which are welcome as upside; list every 미확인 default used).",
-      "status": "todo",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "last_error": null,
-      "started_at": null,
-      "finished_at": null
+      "started_at": "2026-12-09 05:49:12 KST",
+      "finished_at": "2026-12-09 05:55:15 KST"
     },
     {
       "id": "W67",

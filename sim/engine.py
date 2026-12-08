@@ -222,7 +222,8 @@ def quantile(value, uniform):
 
 
 def simulate(card, scenario, seed, *, common_seed=None, months=18, personas=(), playbook=None,
-             grants_enabled=True, env=None, investments=None, policy=None, shocks=(), pivot_allowed=None):
+             grants_enabled=True, env=None, investments=None, policy=None, shocks=(), pivot_allowed=None,
+             team_hours=None, unpaid_months=0, zero_revenue_runway=None, tips_recommended=False):
     """정책을 명시하면 확장 규칙을 적용한다. 기존 호출은 1라운드 규칙을 따른다."""
     if months < 1:
         raise ValueError('시뮬레이션 기간은 한 달 이상이어야 합니다')
@@ -267,6 +268,14 @@ def simulate(card, scenario, seed, *, common_seed=None, months=18, personas=(), 
     if fixed_cost is None:
         fixed_cost = sum(env[k] for k in ('bookkeeping_monthly', 'virtual_office_monthly', 'saas_tools_monthly', 'office_monthly_krw'))
     base_hours = team_size * env['person_hours_month'] * env['pre_mvp_development_share']
+    initial_team_size = team_size
+    initial_hours = team_hours if team_hours is not None else team_size * env['person_hours_month']
+    if zero_revenue_runway:
+        # 무매출 런웨이가 나타내는 월 소진액에서 기본 광고비를 빼 중복 계상을 피한다.
+        baseline_ads = card.monthly_ad_budget_krw
+        if baseline_ads is None:
+            baseline_ads = scenario.capital * env['monthly_ad_capital_share']
+        fixed_cost = max(fixed_cost, scenario.capital / zero_revenue_runway - baseline_ads)
     required_hours = draw(rng, card.mvp_months) * base_hours
     margin, churn, expand = (draw(rng, value) for value in (card.gross_margin, card.monthly_churn, card.monthly_expansion))
     calibration = env['conversion_calibration'] if card.conversion_calibration is None else card.conversion_calibration
@@ -372,14 +381,16 @@ def simulate(card, scenario, seed, *, common_seed=None, months=18, personas=(), 
             applied = True
             win_roll, lag_roll = np.random.default_rng([common_seed, 5, month]).random(2)
             won = win_roll < env['grant_win_rate_estimate']
-            due = month + max(1, whole_months(env['grant_first_cash_lag_months'], lag_roll))
+            lag = env['tips_lead_time_months'] if tips_recommended else env['grant_first_cash_lag_months']
+            due = month + max(1, whole_months(lag, lag_roll))
             if won:
-                grants[due] += env['chp_avg_grant_2026']
+                grants[due] += env['tips_rnd_max'] / 24 if tips_recommended else env['chp_avg_grant_2026']
             events.append({'type': 'grant_application', 'selected': bool(won)})
             if extended:
                 events[-1]['possible_cash_month'] = due
         allocation = action.allocation or get_allocation(launched, env)
-        hours = team_size * env['person_hours_month']
+        hours = initial_hours + (team_size - initial_team_size) * env['person_hours_month']
+        available_fte = hours / env['person_hours_month'] if team_hours is not None else team_size
         if pivot_hours and action.allocation is None:
             allocation = get_allocation(False, env)
         development_work = allocation.development * hours
@@ -403,7 +414,7 @@ def simulate(card, scenario, seed, *, common_seed=None, months=18, personas=(), 
         expansion_balance += (customers * price + expansion_balance) * expand
         season = env['season_holiday_b2b_mult'] if (month - 1) % 12 + 1 in (2, 9) else 1
         season = np.where(b2b, season, 1)
-        cap = math.floor(team_size * allocation.sales * env['sales_meetings_per_fte'])
+        cap = math.floor(available_fte * allocation.sales * env['sales_meetings_per_fte'])
         ref_cvr = env['landing_cvr_lead'] * env['default_trial_probability'] * env['meeting_to_purchase_rate']
         # 전환율 변화까지 반영한 획득 비용이 1.4배가 되도록 노출 단가를 환산한다.
         reach_cost_factors = cost_factors * (0.7 if recession else 1)
@@ -515,7 +526,7 @@ def simulate(card, scenario, seed, *, common_seed=None, months=18, personas=(), 
         vat_balance += revenue * vat_rate
         vat_paid = vat_balance if month % 3 == 0 else 0.0
         vat_balance -= vat_paid
-        wage = team_size * monthly_salary
+        wage = 0 if month <= unpaid_months else available_fte * monthly_salary
         social = wage * env['emp_total_social_rate_2027']
         reserve = wage * env['retirement_accrual_rate']
         cogs, fees = revenue * (1 - margin), float(invoices @ fee_rate)

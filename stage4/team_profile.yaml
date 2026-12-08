@@ -1,0 +1,41 @@
+기준: "Nick의 2026-12-09 답변을 우선하고 이전에 확인한 목표는 계획 4-0에서 이어받았다."
+source_urls: ["../ops/team_answers.yaml", "../plan/execution_plan.md", "../sim/params/korea_env.yaml"]
+질문:
+  - 질문: "각자 언제 시작하고 일주일에 몇 시간 가능한가?"
+    답: "N·P 풀타임, 주말 가능. A는 평일 파트타임. K는 주 8시간가량, 오프라인 회의 불가."
+    미확인: "N·P 정확한 시간은 각 주 40시간, A는 주 15시간, 시작일은 전원 첫 달부터로 추정. 주말 시간은 추가하지 않는다."
+    매핑: "weekly_hours × 월 4주(계획의 풀타임 월 160시간 기준). 월 412시간."
+  - 질문: "법인 자본금과 추가 투입 가능액은 얼마인가?"
+    답: "500만 원, 추가 자기자본 0원."
+    매핑: capital_krw, extra_capital_krw
+  - 질문: "업력 요건과 운영사 추천 요건을 충족하는가?"
+    답: "미확인. 보조에서는 초기창업패키지 신청 가능으로 추정. TIPS는 추천 충족 조건부로 따로 실행."
+    매핑: secondary_program, tips_conditional_program
+  - 질문: "매출 없이 몇 개월까지 버티며 급여는 어떻게 지급하는가?"
+    답: "무매출 3개월. 첫 3개월 무급 C, 이후 지급 기준 미확인. 4개월 차부터 근무시간 비례 A로 추정."
+    매핑: zero_revenue_runway, unpaid_months, salary_after
+  - 질문: "후보별로 이 일을 3년간 매일 할 수 있는가? 각자 1~5점."
+    답: "모든 후보에서 전원 미확인. 각 3점 추정. 최저 2점 이하 경고는 실제 응답 후 재판정."
+    매핑: motivation_default, F_motivation
+  - 질문: "고객 유형, 리스크, 첫 매출 시점과 장기 목표는?"
+    답: "B2B·B2C 모두 가능. 높은 리스크 허용, 첫 매출 3개월 이내 우선, 3~5년 내 인수합병 목표."
+    매핑: "T1, Sim_team 가중치, 국내 인수 후보 동점 처리"
+  - 질문: "어떤 자금 조달과 영업 방식을 원하는가? 피할 산업과 운영 제약은?"
+    답: "매출 주도. 지원금·투자는 있으면 좋은 추가 기회. 인맥 할인 없이 온라인 판매·온보딩·운영. 의료·금융·법률·모빌리티 직접 규제 제외. 소규모 단기 구축."
+    매핑: "자금 시나리오, T2~T4, F_constraint"
+parameters:
+  weekly_hours: [40, 40, 15, 8]
+  weeks_per_month: 4
+  monthly_team_hours: 412
+  capital_krw: 5000000
+  extra_capital_krw: 0
+  zero_revenue_runway: 3
+  unpaid_months: 3
+  salary_after: A
+  motivation_default: 3
+  primary_program: none
+  secondary_program: package
+  tips_conditional_program: tips
+  연산: "무매출 월 소진액은 자본금/런웨이로 추정. 여기서 기본 광고비를 뺀 금액을 고정비 하한으로 적용. 매출·광고 집행·충격에 따라 실제 소진 시점은 달라진다."
+  보조: "프로그램별 선정확률과 지급지연은 환경 파일, TIPS 첫 배정액은 심층 엔진 기준. 운영사 추천 확률·투자 금액은 미확인으로 추정 유입 0원. 두 보조 경로를 합산하지 않는다."
+
