@@ -1,4 +1,5 @@
 ﻿"""C-1 토너먼트 카드 생성과 공통 조건 평가. 실행: python -m sim.tournament"""
+import argparse
 import csv
 import json
 import math
@@ -159,7 +160,7 @@ def screen(card, profile):
     }
 
 
-def main():
+def generation_one():
     parents = select_parents(Path('stage3/summary_v1.csv'), initial=True)
     if set(parents) != set(PROFILES):
         raise ValueError('상위 부모가 달라져 교차 조합 재검토가 필요합니다')
@@ -179,6 +180,96 @@ def main():
                    months=18, reps=30, sources=[SOURCE + 'plan/execution_plan.md', SOURCE + 'stage3/summary_v1.csv'],
                    candidates=entries)
     (out / 'lineage.json').write_text(json.dumps(lineage, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+
+
+GEN2_SOURCE = SOURCE.replace('f846167a05e6be0a3dfa3f59d89b138f21ff408e', '5aacf40f8d98cfee943f6257796d30b95846121f')
+# 각 행은 기본 부모, 교차 상대, 제공 형질, 별도 단일 변이의 월 요금(추정)이다.
+GEN2_DESIGNS = [
+    ('235', 'g1-m08', 'pricing', 15900),
+    ('g1-c08', 'g1-m06', 'main_channel', 22000),
+    ('g1-m06', 'g1-c06', 'pricing', 24000),
+    ('g1-c06', '178', 'localization', 14900),
+    ('178', 'g1-m06', 'main_channel', 11900),
+    ('g1-m08', 'g1-m06', 'main_channel', 7900),
+    ('g1-c01', 'g1-m06', 'main_channel', 2500),
+    ('220', 'g1-m06', 'main_channel', 4900),
+]
+
+
+def card_location(key):
+    if key.startswith('g'):
+        generation = int(key.split('-')[0][1:])
+        return ROOT / f'gen{generation}/cards/{key}.yaml'
+    return IDEAS / f'{key}.yaml'
+
+
+def generation_two():
+    previous = ROOT / 'gen1'
+    parents = select_parents(previous / 'summary.csv')
+    if parents != [spec[0] for spec in GEN2_DESIGNS]:
+        raise ValueError('상위 부모가 달라져 교차 조합 재검토가 필요합니다')
+    ancestry = json.loads((previous / 'lineage.json').read_text(encoding='utf-8'))['candidates']
+    paths = {p: card_location(p) for p in parents}
+    originals = {p: read_yaml(path) for p, path in paths.items()}
+    entries = {p: dict(kind='parent', parents=ancestry[p]['parents'], genes=ancestry[p]['genes'],
+                       audience_id=ancestry[p]['audience_id'], screening=ancestry[p]['screening'])
+               for p in parents}
+    out = ROOT / 'gen2'
+    (out / 'cards').mkdir(parents=True, exist_ok=True)
+    for index, (base, donor, cross_gene, mutation_price) in enumerate(GEN2_DESIGNS, 1):
+        audience = entries[base]['audience_id']
+        for kind in ('crossover', 'mutation'):
+            child = f'g2-{kind[0]}{index:02}'
+            card = deepcopy(originals[base])
+            crossed = kind == 'crossover'
+            gene = cross_gene if crossed else 'pricing'
+            family = [base, donor] if crossed else [base]
+            inherited = dict.fromkeys(GENES, base)
+            inherited[gene] = donor if crossed else child
+            values = deepcopy(entries[base]['genes'])
+            values[gene] = deepcopy(entries[donor]['genes'][gene]) if crossed else [card['pricing']['model'], mutation_price]
+            if values[gene] == entries[base]['genes'][gene]:
+                raise ValueError(f'{child}: 선택한 형질이 부모와 동일합니다')
+            if gene == 'pricing':
+                card['pricing']['model'], card['pricing']['price_krw_month'] = values[gene]
+            elif gene == 'main_channel':
+                primary = main_channel(card)
+                new_channel = deepcopy(main_channel(originals[donor]))
+                new_channel['budget_share'] = primary['budget_share']
+                card['channels'][card['channels'].index(primary)] = new_channel
+            description = (f"{values['target']} 대상 서비스로, {values['features']} 기능에 "
+                           f"{values['localization']} 방식을 적용하고 {values['main_channel']} 채널에서 "
+                           f"월 {values['pricing'][1]:,}원에 판매한다.")
+            card.update(id=child, name=f"{originals[audience]['name'] if audience in originals else base} · {child}",
+                        genes=values, korea_version=description)
+            card['sources']['토너먼트 입력'] = [GEN2_SOURCE + paths[p].as_posix() for p in family] + [
+                '추정. 제안 가격과 채널 비용은 제품 가설이며 다른 수치는 기본 부모의 근거를 계승했다.']
+            profile = list(PROFILES[audience])
+            profile[:2] = [values['features'], values['localization']]
+            screening = screen(card, profile)
+            if not all(v['pass'] for v in screening.values()):
+                raise ValueError(f'{child}: 필터 탈락')
+            path = card_location(child)
+            path.write_text(yaml.safe_dump(card, allow_unicode=True, sort_keys=False, width=120), encoding='utf-8')
+            if validate_card.main([str(path)]) != 0:
+                raise ValueError(child)
+            paths[child] = path
+            entries[child] = dict(kind=kind, parents=family, genes=values, gene_sources=inherited,
+                                  description=description, audience_id=audience, screening=screening)
+    evaluate_generation(out, entries, paths)
+    lineage = dict(generation=2, selected_parents=parents, scenario=BASE.key, policy='rule', months=18, reps=30,
+                   sources=[GEN2_SOURCE + path for path in ('plan/execution_plan.md', 'runs/tournament/gen1/summary.csv')],
+                   candidates=entries)
+    (out / 'lineage.json').write_text(json.dumps(lineage, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--generation', type=int, choices=(1, 2), default=1)
+    if parser.parse_args().generation == 1:
+        generation_one()
+    else:
+        generation_two()
 
 
 if __name__ == '__main__':

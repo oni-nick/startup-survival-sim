@@ -79,3 +79,4 @@ W48 | data/public 값으로 기존 카드를 덮어쓰지 않았다. | 검색지
 
 W49 | summary_v1의 규칙 정책 9개 시나리오 단순평균으로 부모 8개를 선발하고 부모와 자손 16개를 모두 1억 원·급여 A·18개월·규칙 정책에서 각 30회 재실행해 함께 정규화했다. | 1차 순위를 재현하고 다음 세대에서 같은 조건의 24개 점수를 비교하기 위해서다. 출처 https://github.com/oni-nick/startup-survival-sim/blob/f846167a05e6be0a3dfa3f59d89b138f21ff408e/plan/execution_plan.md
 W49 | 자손은 타깃 부모의 페르소나·결제 경로를 유지하고 교차는 표시된 제공 부모의 기능·주 채널·가격 중 하나를, 변이는 가격 또는 주 채널 배분 하나를 바꿨다. 자체 가격·교차 적합성·MVP 기간은 추정이다. | 고객층은 그대로여서 구매력 분포를 유지했고, 장보기 메시지 입력은 품목·수량 추출로 한정했다. 치과 예약 카드는 일정 관리 위탁 범위로 심사했다. 출처 https://github.com/oni-nick/startup-survival-sim/blob/f846167a05e6be0a3dfa3f59d89b138f21ff408e/sim/ideas/104.yaml
+W50 | 1세대 상위 부모와 자손을 같은 집단에서 다시 채점했다. 교차는 가격·온라인 주 채널·한국화 방식 중 하나를 계승했고, 단일 변이는 월 구독료만 바꿨다. 새 가격과 채널의 고객 획득 비용은 추정이다. | 고객층과 기능 범위를 유지해 동일한 페르소나로 비교하고, 부모와 자손의 정규화 기준을 맞추기 위해서다. 출처 https://github.com/oni-nick/startup-survival-sim/blob/5aacf40f8d98cfee943f6257796d30b95846121f/runs/tournament/gen1/summary.csv
