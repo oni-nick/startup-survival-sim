@@ -482,11 +482,11 @@
       "web_search": false,
       "checkpoint": null,
       "instructions": "Read all batch CSVs. For originals blocked by regulation / offline / US-only market (verdict 탈락 or 조건부 because of those), create up to 2 Korean online/non-regulated variants per plan 1-0 (never for hardware/bio/space/defense). Variant id = '<orig>-k1' / '-k2'.\nWrite stage1/variants.csv with the same columns as the batches (id,name,kr_customer,kr_version,H1,H2,H3,condition,verdict,S1,S2,S3,S4,objective_score,competitors,rationale,source_urls) plus: variant_of, changed (Korean: what changed - customer/channel/scope). Score each variant like the batches.",
-      "status": "todo",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "last_error": null,
-      "started_at": null,
-      "finished_at": null
+      "started_at": "2026-12-09 00:54:42 KST",
+      "finished_at": "2026-12-09 01:01:05 KST"
     },
     {
       "id": "W12",
