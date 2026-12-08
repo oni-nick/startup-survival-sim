@@ -1,0 +1,249 @@
+{
+  "id": "104",
+  "values": [
+    {
+      "name": "네이버 월간 검색수요 (치과예약,치과검진)",
+      "value": 100,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2024-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (치과예약,치과검진)",
+      "value": 76.59727,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (치과예약,치과검진)",
+      "value": 82.44795,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (치과예약,치과검진)",
+      "value": 69.34673,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (치과예약,치과검진)",
+      "value": 71.35678,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (치과예약,치과검진)",
+      "value": 66.76238,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (치과예약,치과검진)",
+      "value": 64.9318,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (치과예약,치과검진)",
+      "value": 76.70495,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (치과예약,치과검진)",
+      "value": 72.79253,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (치과예약,치과검진)",
+      "value": 66.0445,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (치과예약,치과검진)",
+      "value": 62.6346,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (치과예약,치과검진)",
+      "value": 76.02297,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-11",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (치과예약,치과검진)",
+      "value": 91.81622,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (치과예약,치과검진)",
+      "value": 74.87437,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (치과예약,치과검진)",
+      "value": 73.40272,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (치과예약,치과검진)",
+      "value": 73.18736,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (치과예약,치과검진)",
+      "value": 69.13137,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (치과예약,치과검진)",
+      "value": 70.60301,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (치과예약,치과검진)",
+      "value": 61.05527,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (치과예약,치과검진)",
+      "value": 65.54199,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (치과예약,치과검진)",
+      "value": 68.66475,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (치과예약,치과검진)",
+      "value": 52.40488,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (치과예약,치과검진)",
+      "value": 50.75376,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (치과예약,치과검진)",
+      "value": 48.06173,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-11",
+      "is_estimate": false
+    },
+    {
+      "name": "전국 치과의원",
+      "value": 19330,
+      "unit": "개소",
+      "source_url": "https://www.nhic.kr/announce/wbhaec11404m01.do",
+      "date": "2026-06-30",
+      "is_estimate": false
+    },
+    {
+      "name": "리콜톡 의원용 얼리버드 이용료 (발송비 포함)",
+      "value": 150000,
+      "unit": "원/월",
+      "source_url": "https://www.ddokddok-talk.com/recalltalk",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "똑닥 한국 앱스토어 평가 수",
+      "value": 3.2,
+      "unit": "만 건 (표시 정밀도)",
+      "source_url": "https://apps.apple.com/kr/app/id1014889755",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "똑닥 최신순 공개 피드 첫 페이지의 본문 리뷰 수",
+      "value": 50,
+      "unit": "건 (조회 표본)",
+      "source_url": "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=1014889755/sortby=mostrecent/json",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "똑닥 공개 리뷰에 나타난 불편",
+      "value": "진료 예약 중 구독 결제를 요구한 시점에 불만을 제기했다.",
+      "unit": "게시 리뷰 사례",
+      "source_url": "https://apps.apple.com/kr/app/id1014889755",
+      "date": "2023-09-26",
+      "is_estimate": false
+    }
+  ],
+  "sources": [
+    "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+    "https://www.nhic.kr/announce/wbhaec11404m01.do",
+    "https://www.ddokddok-talk.com/recalltalk",
+    "https://apps.apple.com/kr/app/id1014889755",
+    "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=1014889755/sortby=mostrecent/json"
+  ],
+  "unavailable": [
+    "예약 확인·변경을 외부 서비스에 맡길 치과의원 수는 인용 통계에서 분리되지 않는다.",
+    "네이버 검색광고 키워드별 절대 월간 검색수와 클릭당비용은 광고 계정 자료가 필요하다.",
+    "앱스토어 본문 리뷰의 전체 누적 건수와 불만 유형별 발생률은 확인되지 않았다."
+  ]
+}

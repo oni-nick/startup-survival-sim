@@ -1,0 +1,249 @@
+{
+  "id": "207",
+  "values": [
+    {
+      "name": "네이버 월간 검색수요 (광고음악,배경음악)",
+      "value": 48.92318,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2024-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (광고음악,배경음악)",
+      "value": 34.96051,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (광고음악,배경음악)",
+      "value": 31.76597,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (광고음악,배경음악)",
+      "value": 41.24192,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (광고음악,배경음악)",
+      "value": 38.87293,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (광고음악,배경음악)",
+      "value": 42.21105,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (광고음악,배경음악)",
+      "value": 36.57573,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (광고음악,배경음악)",
+      "value": 28.64321,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (광고음악,배경음악)",
+      "value": 26.09475,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (광고음악,배경음악)",
+      "value": 29.97128,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (광고음악,배경음악)",
+      "value": 28.24838,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (광고음악,배경음악)",
+      "value": 29.21751,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-11",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (광고음악,배경음악)",
+      "value": 30.33022,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (광고음악,배경음악)",
+      "value": 14.86001,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (광고음악,배경음악)",
+      "value": 18.09045,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (광고음악,배경음악)",
+      "value": 22.54127,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (광고음악,배경음악)",
+      "value": 18.05455,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (광고음악,배경음악)",
+      "value": 21.14142,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (광고음악,배경음악)",
+      "value": 16.18808,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (광고음악,배경음악)",
+      "value": 14.3216,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (광고음악,배경음악)",
+      "value": 10.40918,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (광고음악,배경음악)",
+      "value": 16.94185,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (광고음악,배경음악)",
+      "value": 16.29576,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (광고음악,배경음악)",
+      "value": 13.7832,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-11",
+      "is_estimate": false
+    },
+    {
+      "name": "영상광고제작업 사업체 (광고산업조사)",
+      "value": 479,
+      "unit": "개소",
+      "source_url": "https://kodaa.or.kr/post_file_download.cm?c=YTo1OntzOjEwOiJib2FyZF9jb2RlIjtzOjIyOiJiMjAxODA4MjM1YjdlNTAxNTUyMTdlIjtzOjk6InBvc3RfY29kZSI7czoyMjoicDIwMjYwMzMwM2I4NTAxZGMyNTRmOSI7czo5OiJmaWxlX2NvZGUiO3M6MjI6InAyMDI2MDMzMGVkZjM1MjAwMGZkZWYiO3M6MTk6InBvc3RfZG93bmxvYWRfdG9rZW4iO3M6MTM6IjZhMTEyOGZmYWViYjkiO3M6MTE6Im1lbWJlcl9jb2RlIjtOO30%3D#page=33",
+      "date": "2024",
+      "is_estimate": false
+    },
+    {
+      "name": "뮤팟 비즈니스 멤버십 (배경음악·효과음 및 납품용 라이선스)",
+      "value": 49000,
+      "unit": "원/월",
+      "source_url": "https://www.mewpot.com/payment/subscription/detail_business",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "키네마스터 한국 앱스토어 평가 수",
+      "value": 8.4,
+      "unit": "천 건 (표시 정밀도)",
+      "source_url": "https://apps.apple.com/kr/app/id1609369954",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "키네마스터 최신순 공개 피드 첫 페이지의 본문 리뷰 수",
+      "value": 50,
+      "unit": "건 (조회 표본)",
+      "source_url": "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=1609369954/sortby=mostrecent/json",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "키네마스터 공개 리뷰에 나타난 불편",
+      "value": "텍스트 크기와 위치를 전체 장면에 일괄 적용하기 어렵다고 했다.",
+      "unit": "게시 리뷰 사례",
+      "source_url": "https://apps.apple.com/kr/app/id1609369954",
+      "date": "2024-10-09",
+      "is_estimate": false
+    }
+  ],
+  "sources": [
+    "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+    "https://kodaa.or.kr/post_file_download.cm?c=YTo1OntzOjEwOiJib2FyZF9jb2RlIjtzOjIyOiJiMjAxODA4MjM1YjdlNTAxNTUyMTdlIjtzOjk6InBvc3RfY29kZSI7czoyMjoicDIwMjYwMzMwM2I4NTAxZGMyNTRmOSI7czo5OiJmaWxlX2NvZGUiO3M6MjI6InAyMDI2MDMzMGVkZjM1MjAwMGZkZWYiO3M6MTk6InBvc3RfZG93bmxvYWRfdG9rZW4iO3M6MTM6IjZhMTEyOGZmYWViYjkiO3M6MTE6Im1lbWJlcl9jb2RlIjtOO30%3D#page=33",
+    "https://www.mewpot.com/payment/subscription/detail_business",
+    "https://apps.apple.com/kr/app/id1609369954",
+    "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=1609369954/sortby=mostrecent/json"
+  ],
+  "unavailable": [
+    "광고 영상을 반복 편집하는 개인 편집자 수와 사업체와의 중복는 인용 통계에서 분리되지 않는다.",
+    "네이버 검색광고 키워드별 절대 월간 검색수와 클릭당비용은 광고 계정 자료가 필요하다.",
+    "앱스토어 본문 리뷰의 전체 누적 건수와 불만 유형별 발생률은 확인되지 않았다."
+  ]
+}

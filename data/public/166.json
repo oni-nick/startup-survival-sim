@@ -1,0 +1,265 @@
+{
+  "id": "166",
+  "values": [
+    {
+      "name": "네이버 월간 검색수요 (면접연습,모의면접)",
+      "value": 38.26274,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2024-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (면접연습,모의면접)",
+      "value": 26.16654,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (면접연습,모의면접)",
+      "value": 25.91529,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (면접연습,모의면접)",
+      "value": 34.63747,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (면접연습,모의면접)",
+      "value": 29.75592,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (면접연습,모의면접)",
+      "value": 34.92462,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (면접연습,모의면접)",
+      "value": 38.72936,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (면접연습,모의면접)",
+      "value": 47.05671,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (면접연습,모의면접)",
+      "value": 50.78966,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (면접연습,모의면접)",
+      "value": 56.64034,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (면접연습,모의면접)",
+      "value": 48.38478,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (면접연습,모의면접)",
+      "value": 47.91816,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-11",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (면접연습,모의면접)",
+      "value": 22.86432,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (면접연습,모의면접)",
+      "value": 13.173,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (면접연습,모의면접)",
+      "value": 11.30653,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (면접연습,모의면접)",
+      "value": 18.3776,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (면접연습,모의면접)",
+      "value": 21.8234,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (면접연습,모의면접)",
+      "value": 25.16152,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (면접연습,모의면접)",
+      "value": 26.02297,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (면접연습,모의면접)",
+      "value": 30.11486,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (면접연습,모의면접)",
+      "value": 32.7351,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (면접연습,모의면접)",
+      "value": 33.99138,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (면접연습,모의면접)",
+      "value": 39.08829,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (면접연습,모의면접)",
+      "value": 34.70926,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-11",
+      "is_estimate": false
+    },
+    {
+      "name": "청년 비경제활동인구 중 취업시험 준비자 규모 (추정)",
+      "value": 599000,
+      "unit": "명",
+      "source_url": "https://mods.go.kr/board.es?act=view&bid=210&list_no=446080&mid=a10301010000",
+      "date": "2026-05",
+      "is_estimate": true
+    },
+    {
+      "name": "추정 산식",
+      "value": "청년 인구 7,822,000명 × (1 − 경제활동참가율 47.2%) × 비경제활동인구 중 취업시험 준비 비율 14.5%, 천 명 단위 반올림",
+      "unit": "산식",
+      "source_url": "https://mods.go.kr/board.es?act=view&bid=210&list_no=446080&mid=a10301010000",
+      "date": "2026-05",
+      "is_estimate": false
+    },
+    {
+      "name": "패스잇 PRO 얼리버드 구독료",
+      "value": 4900,
+      "unit": "원/월",
+      "source_url": "https://apps.apple.com/kr/app/id6759196274",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "패스잇 PRO 정상 구독료",
+      "value": 6900,
+      "unit": "원/월",
+      "source_url": "https://apps.apple.com/kr/app/id6759196274",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "셀프뷰 한국 앱스토어 평가 수",
+      "value": 4,
+      "unit": "건",
+      "source_url": "https://apps.apple.com/kr/app/id1614755289",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "셀프뷰 최신순 공개 피드 첫 페이지의 본문 리뷰 수",
+      "value": 3,
+      "unit": "건 (조회 표본)",
+      "source_url": "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=1614755289/sortby=mostrecent/json",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "셀프뷰 공개 리뷰에 나타난 불편",
+      "value": "전략게임을 열 수 없거나 소리가 들리지 않는다는 사례가 있었다.",
+      "unit": "게시 리뷰 사례",
+      "source_url": "https://apps.apple.com/kr/app/id1614755289",
+      "date": "2026-12-09",
+      "is_estimate": false
+    }
+  ],
+  "sources": [
+    "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+    "https://mods.go.kr/board.es?act=view&bid=210&list_no=446080&mid=a10301010000",
+    "https://apps.apple.com/kr/app/id6759196274",
+    "https://apps.apple.com/kr/app/id1614755289",
+    "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=1614755289/sortby=mostrecent/json"
+  ],
+  "unavailable": [
+    "한국어 면접 또는 직장 대화 연습을 원하는 국내 개인 수는 인용 통계에서 분리되지 않는다.",
+    "네이버 검색광고 키워드별 절대 월간 검색수와 클릭당비용은 광고 계정 자료가 필요하다.",
+    "앱스토어 본문 리뷰의 전체 누적 건수와 불만 유형별 발생률은 확인되지 않았다."
+  ]
+}

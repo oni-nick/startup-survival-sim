@@ -1,0 +1,258 @@
+{
+  "id": "49",
+  "values": [
+    {
+      "name": "네이버 월간 검색수요 (물량산출,건축적산)",
+      "value": 32.80689,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2024-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (물량산출,건축적산)",
+      "value": 29.36109,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (물량산출,건축적산)",
+      "value": 31.22756,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (물량산출,건축적산)",
+      "value": 36.32447,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (물량산출,건축적산)",
+      "value": 30.72505,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (물량산출,건축적산)",
+      "value": 26.88442,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (물량산출,건축적산)",
+      "value": 23.86934,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (물량산출,건축적산)",
+      "value": 29.43287,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (물량산출,건축적산)",
+      "value": 20.92605,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (물량산출,건축적산)",
+      "value": 25.48456,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (물량산출,건축적산)",
+      "value": 19.20315,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (물량산출,건축적산)",
+      "value": 19.99282,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-11",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (물량산출,건축적산)",
+      "value": 19.63388,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2025-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (물량산출,건축적산)",
+      "value": 14.39339,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (물량산출,건축적산)",
+      "value": 12.09619,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (물량산출,건축적산)",
+      "value": 21.89519,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (물량산출,건축적산)",
+      "value": 14.8959,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (물량산출,건축적산)",
+      "value": 10.26561,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (물량산출,건축적산)",
+      "value": 10.83991,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (물량산출,건축적산)",
+      "value": 11.37832,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (물량산출,건축적산)",
+      "value": 9.54773,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (물량산출,건축적산)",
+      "value": 16.47523,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (물량산출,건축적산)",
+      "value": 16.22397,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (물량산출,건축적산)",
+      "value": 16.43933,
+      "unit": "상대지수 (전체 기기·성별·연령, 다섯 묶음 공통 최고점 100)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+      "date": "2026-11",
+      "is_estimate": false
+    },
+    {
+      "name": "전국 전문건설업 등록업체 (잠정 집계)",
+      "value": 66368,
+      "unit": "개",
+      "source_url": "https://ricon.re.kr/file_download.php?idx=0&no=6213&type=board#page=43",
+      "date": "2025",
+      "is_estimate": false
+    },
+    {
+      "name": "QTM Pro 공사내역 관리 출시 기념 이용료",
+      "value": 0,
+      "unit": "원",
+      "source_url": "https://qtmpro.com/pricing.html",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "CADPOWER for AutoCAD 라이선스",
+      "value": 330000,
+      "unit": "원/년",
+      "source_url": "https://cadpower.kr/",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "아키엠V2 한국 앱스토어 평가 수",
+      "value": 6,
+      "unit": "건",
+      "source_url": "https://apps.apple.com/kr/app/id1533194649",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "아키엠V2 최신순 공개 피드 첫 페이지의 본문 리뷰 수",
+      "value": 6,
+      "unit": "건 (조회 표본)",
+      "source_url": "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=1533194649/sortby=mostrecent/json",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "아키엠V2 공개 리뷰에 나타난 불편",
+      "value": "아이패드에서 화면 회전과 다중 창 지원을 요청했다.",
+      "unit": "게시 리뷰 사례",
+      "source_url": "https://apps.apple.com/kr/app/id1533194649",
+      "date": "2026-12-09",
+      "is_estimate": false
+    }
+  ],
+  "sources": [
+    "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_26bdf2bcd0fa0dd46d603dcb9a27b382",
+    "https://ricon.re.kr/file_download.php?idx=0&no=6213&type=board#page=43",
+    "https://qtmpro.com/pricing.html",
+    "https://cadpower.kr/",
+    "https://apps.apple.com/kr/app/id1533194649",
+    "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=1533194649/sortby=mostrecent/json"
+  ],
+  "unavailable": [
+    "벡터 도면으로 단일 공종의 물량을 산출하는 전문건설사 수는 인용 통계에서 분리되지 않는다.",
+    "네이버 검색광고 키워드별 절대 월간 검색수와 클릭당비용은 광고 계정 자료가 필요하다.",
+    "앱스토어 본문 리뷰의 전체 누적 건수와 불만 유형별 발생률은 확인되지 않았다."
+  ]
+}
