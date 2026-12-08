@@ -1,0 +1,257 @@
+{
+  "id": "152",
+  "values": [
+    {
+      "name": "네이버 월간 검색수요 (웹페이지 캡처, 웹페이지 캡쳐, 전체페이지 캡쳐, 전체페이지 캡처)",
+      "value": 30.79019,
+      "unit": "상대지수 (단일 묶음 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_de098eab6cf64725e62a170a916a75ad",
+      "date": "2024-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (웹페이지 캡처, 웹페이지 캡쳐, 전체페이지 캡쳐, 전체페이지 캡처)",
+      "value": 29.42779,
+      "unit": "상대지수 (단일 묶음 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_de098eab6cf64725e62a170a916a75ad",
+      "date": "2025-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (웹페이지 캡처, 웹페이지 캡쳐, 전체페이지 캡쳐, 전체페이지 캡처)",
+      "value": 19.34604,
+      "unit": "상대지수 (단일 묶음 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_de098eab6cf64725e62a170a916a75ad",
+      "date": "2025-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (웹페이지 캡처, 웹페이지 캡쳐, 전체페이지 캡쳐, 전체페이지 캡처)",
+      "value": 32.15258,
+      "unit": "상대지수 (단일 묶음 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_de098eab6cf64725e62a170a916a75ad",
+      "date": "2025-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (웹페이지 캡처, 웹페이지 캡쳐, 전체페이지 캡쳐, 전체페이지 캡처)",
+      "value": 48.50136,
+      "unit": "상대지수 (단일 묶음 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_de098eab6cf64725e62a170a916a75ad",
+      "date": "2025-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (웹페이지 캡처, 웹페이지 캡쳐, 전체페이지 캡쳐, 전체페이지 캡처)",
+      "value": 33.78746,
+      "unit": "상대지수 (단일 묶음 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_de098eab6cf64725e62a170a916a75ad",
+      "date": "2025-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (웹페이지 캡처, 웹페이지 캡쳐, 전체페이지 캡쳐, 전체페이지 캡처)",
+      "value": 44.14168,
+      "unit": "상대지수 (단일 묶음 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_de098eab6cf64725e62a170a916a75ad",
+      "date": "2025-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (웹페이지 캡처, 웹페이지 캡쳐, 전체페이지 캡쳐, 전체페이지 캡처)",
+      "value": 48.22888,
+      "unit": "상대지수 (단일 묶음 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_de098eab6cf64725e62a170a916a75ad",
+      "date": "2025-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (웹페이지 캡처, 웹페이지 캡쳐, 전체페이지 캡쳐, 전체페이지 캡처)",
+      "value": 80.65395,
+      "unit": "상대지수 (단일 묶음 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_de098eab6cf64725e62a170a916a75ad",
+      "date": "2025-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (웹페이지 캡처, 웹페이지 캡쳐, 전체페이지 캡쳐, 전체페이지 캡처)",
+      "value": 100,
+      "unit": "상대지수 (단일 묶음 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_de098eab6cf64725e62a170a916a75ad",
+      "date": "2025-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (웹페이지 캡처, 웹페이지 캡쳐, 전체페이지 캡쳐, 전체페이지 캡처)",
+      "value": 66.75749,
+      "unit": "상대지수 (단일 묶음 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_de098eab6cf64725e62a170a916a75ad",
+      "date": "2025-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (웹페이지 캡처, 웹페이지 캡쳐, 전체페이지 캡쳐, 전체페이지 캡처)",
+      "value": 91.55313,
+      "unit": "상대지수 (단일 묶음 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_de098eab6cf64725e62a170a916a75ad",
+      "date": "2025-11",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (웹페이지 캡처, 웹페이지 캡쳐, 전체페이지 캡쳐, 전체페이지 캡처)",
+      "value": 95.9128,
+      "unit": "상대지수 (단일 묶음 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_de098eab6cf64725e62a170a916a75ad",
+      "date": "2025-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (웹페이지 캡처, 웹페이지 캡쳐, 전체페이지 캡쳐, 전체페이지 캡처)",
+      "value": 46.32152,
+      "unit": "상대지수 (단일 묶음 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_de098eab6cf64725e62a170a916a75ad",
+      "date": "2026-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (웹페이지 캡처, 웹페이지 캡쳐, 전체페이지 캡쳐, 전체페이지 캡처)",
+      "value": 22.88828,
+      "unit": "상대지수 (단일 묶음 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_de098eab6cf64725e62a170a916a75ad",
+      "date": "2026-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (웹페이지 캡처, 웹페이지 캡쳐, 전체페이지 캡쳐, 전체페이지 캡처)",
+      "value": 35.9673,
+      "unit": "상대지수 (단일 묶음 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_de098eab6cf64725e62a170a916a75ad",
+      "date": "2026-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (웹페이지 캡처, 웹페이지 캡쳐, 전체페이지 캡쳐, 전체페이지 캡처)",
+      "value": 52.04359,
+      "unit": "상대지수 (단일 묶음 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_de098eab6cf64725e62a170a916a75ad",
+      "date": "2026-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (웹페이지 캡처, 웹페이지 캡쳐, 전체페이지 캡쳐, 전체페이지 캡처)",
+      "value": 54.49591,
+      "unit": "상대지수 (단일 묶음 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_de098eab6cf64725e62a170a916a75ad",
+      "date": "2026-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (웹페이지 캡처, 웹페이지 캡쳐, 전체페이지 캡쳐, 전체페이지 캡처)",
+      "value": 2.99727,
+      "unit": "상대지수 (단일 묶음 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_de098eab6cf64725e62a170a916a75ad",
+      "date": "2026-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (웹페이지 캡처, 웹페이지 캡쳐, 전체페이지 캡쳐, 전체페이지 캡처)",
+      "value": 16.89373,
+      "unit": "상대지수 (단일 묶음 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_de098eab6cf64725e62a170a916a75ad",
+      "date": "2026-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (웹페이지 캡처, 웹페이지 캡쳐, 전체페이지 캡쳐, 전체페이지 캡처)",
+      "value": 43.32425,
+      "unit": "상대지수 (단일 묶음 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_de098eab6cf64725e62a170a916a75ad",
+      "date": "2026-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (웹페이지 캡처, 웹페이지 캡쳐, 전체페이지 캡쳐, 전체페이지 캡처)",
+      "value": 64.03269,
+      "unit": "상대지수 (단일 묶음 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_de098eab6cf64725e62a170a916a75ad",
+      "date": "2026-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (웹페이지 캡처, 웹페이지 캡쳐, 전체페이지 캡쳐, 전체페이지 캡처)",
+      "value": 66.75749,
+      "unit": "상대지수 (단일 묶음 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_de098eab6cf64725e62a170a916a75ad",
+      "date": "2026-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (웹페이지 캡처, 웹페이지 캡쳐, 전체페이지 캡쳐, 전체페이지 캡처)",
+      "value": 57.76566,
+      "unit": "상대지수 (단일 묶음 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_de098eab6cf64725e62a170a916a75ad",
+      "date": "2026-11",
+      "is_estimate": false
+    },
+    {
+      "name": "UptimeRobot 한국 App Store 별점 평가 수",
+      "value": 12,
+      "unit": "건",
+      "source_url": "https://itunes.apple.com/lookup?id=1104878581&country=kr",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "UptimeRobot 한국 App Store 최근순 첫 페이지 서면 후기 수",
+      "value": 4,
+      "unit": "건 (공개 표본)",
+      "source_url": "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=1104878581/sortby=mostrecent/json",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "UptimeRobot 공개 후기의 사용 경험",
+      "value": "푸시 알림 설정을 찾기 어렵다는 후기",
+      "unit": "후기 사례",
+      "source_url": "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=1104878581/sortby=mostrecent/json",
+      "date": "2016-08-09",
+      "is_estimate": false
+    },
+    {
+      "name": "Moncat 트랜잭션 모니터링 월간 이용료",
+      "value": 300000,
+      "unit": "원/URL·월",
+      "source_url": "https://service.moncat.co.kr/customer/askFee.do",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "Moncat 트랜잭션 모니터링 연간 이용료",
+      "value": 3420000,
+      "unit": "원/URL·년",
+      "source_url": "https://service.moncat.co.kr/customer/askFee.do",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "전국사업체조사 전자상거래 소매업 (잠정, 입점 판매자 포함)",
+      "value": 334136,
+      "unit": "사업체",
+      "source_url": "https://www.mods.go.kr/boardDownload.es?bid=233&list_no=438719&seq=7#page=21",
+      "date": "2024",
+      "is_estimate": false
+    }
+  ],
+  "sources": [
+    "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_de098eab6cf64725e62a170a916a75ad",
+    "https://itunes.apple.com/lookup?id=1104878581&country=kr",
+    "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=1104878581/sortby=mostrecent/json",
+    "https://service.moncat.co.kr/customer/askFee.do",
+    "https://www.mods.go.kr/boardDownload.es?bid=233&list_no=438719&seq=7#page=21"
+  ],
+  "unavailable": [
+    "자체 결제·해지 화면을 관리하는 쇼핑몰 수 미확인.",
+    "월간 절대 검색량과 클릭당비용은 네이버 검색광고 계정이 필요하다. 검색어에는 구매 목적 이외의 검색도 포함된다.",
+    "App Store 전체 누적 서면 후기 수와 불만 유형별 발생률은 확인하지 못했다."
+  ]
+}

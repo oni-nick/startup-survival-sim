@@ -1,0 +1,257 @@
+{
+  "id": "209",
+  "values": [
+    {
+      "name": "네이버 월간 검색수요 (도면검토, 시방서)",
+      "value": 31.54526,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2024-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (도면검토, 시방서)",
+      "value": 25.60699,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (도면검토, 시방서)",
+      "value": 31.68787,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (도면검토, 시방서)",
+      "value": 34.40105,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (도면검토, 시방서)",
+      "value": 33.2346,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (도면검토, 시방서)",
+      "value": 26.18107,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (도면검토, 시방서)",
+      "value": 26.5906,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (도면검토, 시방서)",
+      "value": 29.50124,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (도면검토, 시방서)",
+      "value": 25.12798,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (도면검토, 시방서)",
+      "value": 26.33099,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (도면검토, 시방서)",
+      "value": 22.18078,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (도면검토, 시방서)",
+      "value": 23.42401,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-11",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (도면검토, 시방서)",
+      "value": 23.68728,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (도면검토, 시방서)",
+      "value": 22.14787,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2026-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (도면검토, 시방서)",
+      "value": 17.02135,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2026-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (도면검토, 시방서)",
+      "value": 21.91385,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2026-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (도면검토, 시방서)",
+      "value": 21.29589,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2026-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (도면검토, 시방서)",
+      "value": 17.39798,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2026-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (도면검토, 시방서)",
+      "value": 17.94281,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2026-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (도면검토, 시방서)",
+      "value": 17.9684,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2026-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (도면검토, 시방서)",
+      "value": 15.94266,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2026-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (도면검토, 시방서)",
+      "value": 15.94997,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2026-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (도면검토, 시방서)",
+      "value": 16.05236,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2026-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (도면검토, 시방서)",
+      "value": 15.86587,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2026-11",
+      "is_estimate": false
+    },
+    {
+      "name": "카스웍스 한국 App Store 별점 평가 수",
+      "value": 6,
+      "unit": "건",
+      "source_url": "https://itunes.apple.com/lookup?id=1615681754&country=kr",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "카스웍스 한국 App Store 최근순 첫 페이지 서면 후기 수",
+      "value": 1,
+      "unit": "건 (공개 표본)",
+      "source_url": "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=1615681754/sortby=mostrecent/json",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "카스웍스 공개 후기의 사용 경험",
+      "value": "가입이 되지 않아 사용을 시작하지 못했다는 후기",
+      "unit": "후기 사례",
+      "source_url": "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=1615681754/sortby=mostrecent/json",
+      "date": "2023-03-20",
+      "is_estimate": false
+    },
+    {
+      "name": "코너스톤 도면관리 Standard 월간 계약",
+      "value": 20000,
+      "unit": "원/인·월",
+      "source_url": "https://csttec.com/dms/price",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "코너스톤 도면관리 Viewer 월간 계약",
+      "value": 4000,
+      "unit": "원/인·월",
+      "source_url": "https://csttec.com/dms/price",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "대한건설협회 전국 회원사 합계 (시공사 모집단 참고)",
+      "value": 12313,
+      "unit": "회원사",
+      "source_url": "https://www.cak.or.kr/lay1/program/S1T149C158/stat/statisticsMemberProgram.do",
+      "date": "2026-12-09",
+      "is_estimate": false
+    }
+  ],
+  "sources": [
+    "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+    "https://itunes.apple.com/lookup?id=1615681754&country=kr",
+    "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=1615681754/sortby=mostrecent/json",
+    "https://csttec.com/dms/price",
+    "https://www.cak.or.kr/lay1/program/S1T149C158/stat/statisticsMemberProgram.do"
+  ],
+  "unavailable": [
+    "설계사무소와 시공사 중 설계도서를 직접 대조하는 업체 수 미확인.",
+    "월간 절대 검색량과 클릭당비용은 네이버 검색광고 계정이 필요하다. 검색어에는 구매 목적 이외의 검색도 포함된다.",
+    "App Store 전체 누적 서면 후기 수와 불만 유형별 발생률은 확인하지 못했다."
+  ]
+}

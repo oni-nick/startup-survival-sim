@@ -1,0 +1,257 @@
+{
+  "id": "66-k1",
+  "values": [
+    {
+      "name": "네이버 월간 검색수요 (클라우드 비용, 클라우드 비용 최적화)",
+      "value": 0.17185,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2024-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (클라우드 비용, 클라우드 비용 최적화)",
+      "value": 0.20476,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (클라우드 비용, 클라우드 비용 최적화)",
+      "value": 0.36931,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (클라우드 비용, 클라우드 비용 최적화)",
+      "value": 0.32177,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (클라우드 비용, 클라우드 비용 최적화)",
+      "value": 0.23767,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (클라우드 비용, 클라우드 비용 최적화)",
+      "value": 0.01828,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (클라우드 비용, 클라우드 비용 최적화)",
+      "value": 0.17185,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (클라우드 비용, 클라우드 비용 최적화)",
+      "value": 0.09141,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (클라우드 비용, 클라우드 비용 최적화)",
+      "value": 0.13163,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (클라우드 비용, 클라우드 비용 최적화)",
+      "value": 0.20476,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (클라우드 비용, 클라우드 비용 최적화)",
+      "value": 0.26692,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (클라우드 비용, 클라우드 비용 최적화)",
+      "value": 0.75691,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-11",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (클라우드 비용, 클라우드 비용 최적화)",
+      "value": 0.36931,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (클라우드 비용, 클라우드 비용 최적화)",
+      "value": 0.19379,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2026-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (클라우드 비용, 클라우드 비용 최적화)",
+      "value": 0.35468,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2026-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (클라우드 비용, 클라우드 비용 최적화)",
+      "value": 0.36565,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2026-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (클라우드 비용, 클라우드 비용 최적화)",
+      "value": 0.27424,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2026-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (클라우드 비용, 클라우드 비용 최적화)",
+      "value": 0.19379,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2026-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (클라우드 비용, 클라우드 비용 최적화)",
+      "value": 0.15723,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2026-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (클라우드 비용, 클라우드 비용 최적화)",
+      "value": 0.26327,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2026-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (클라우드 비용, 클라우드 비용 최적화)",
+      "value": 0.35468,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2026-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (클라우드 비용, 클라우드 비용 최적화)",
+      "value": 0.22305,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2026-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (클라우드 비용, 클라우드 비용 최적화)",
+      "value": 0.08775,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2026-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (클라우드 비용, 클라우드 비용 최적화)",
+      "value": 0.21939,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2026-11",
+      "is_estimate": false
+    },
+    {
+      "name": "AWS Console 한국 App Store 별점 평가 수",
+      "value": 616,
+      "unit": "건",
+      "source_url": "https://itunes.apple.com/lookup?id=580990573&country=kr",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "AWS Console 한국 App Store 최근순 첫 페이지 서면 후기 수",
+      "value": 5,
+      "unit": "건 (공개 표본)",
+      "source_url": "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=580990573/sortby=mostrecent/json",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "AWS Console 공개 후기의 사용 경험",
+      "value": "모바일 DNS 관리 기능과 모니터링 화면 가시성에 대한 불만",
+      "unit": "후기 사례",
+      "source_url": "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=580990573/sortby=mostrecent/json",
+      "date": "2026-04-21",
+      "is_estimate": false
+    },
+    {
+      "name": "SpaceCloudOps 엔터프라이즈 최소 금액 (별도 견적)",
+      "value": 1000000,
+      "unit": "원",
+      "source_url": "https://www.spaceone.megazone.io/pricing",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "SpaceCloudOps 엔터프라이즈 MRR 기준 시작 요율",
+      "value": 2,
+      "unit": "%",
+      "source_url": "https://www.spaceone.megazone.io/pricing",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "기업활동조사 대상 중 4차 산업혁명 관련 기술 개발·활용 기업 (시장 배경)",
+      "value": 3398,
+      "unit": "기업",
+      "source_url": "https://mods.go.kr/board.es?act=view&bid=234&list_no=442417&mid=a10301010000",
+      "date": "2024",
+      "is_estimate": false
+    }
+  ],
+  "sources": [
+    "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+    "https://itunes.apple.com/lookup?id=580990573&country=kr",
+    "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=580990573/sortby=mostrecent/json",
+    "https://www.spaceone.megazone.io/pricing",
+    "https://mods.go.kr/board.es?act=view&bid=234&list_no=442417&mid=a10301010000"
+  ],
+  "unavailable": [
+    "모델 API와 클라우드를 함께 구매하고 할인 약정을 보유한 개발사 수 미확인.",
+    "월간 절대 검색량과 클릭당비용은 네이버 검색광고 계정이 필요하다. 검색어에는 구매 목적 이외의 검색도 포함된다.",
+    "App Store 전체 누적 서면 후기 수와 불만 유형별 발생률은 확인하지 못했다."
+  ]
+}

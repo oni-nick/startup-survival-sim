@@ -1,0 +1,257 @@
+{
+  "id": "220",
+  "values": [
+    {
+      "name": "네이버 월간 검색수요 (냉장고 파먹기, 냉장고 정리)",
+      "value": 21.84437,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2024-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (냉장고 파먹기, 냉장고 정리)",
+      "value": 29.92174,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (냉장고 파먹기, 냉장고 정리)",
+      "value": 28.32748,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (냉장고 파먹기, 냉장고 정리)",
+      "value": 24.40397,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (냉장고 파먹기, 냉장고 정리)",
+      "value": 20.42562,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (냉장고 파먹기, 냉장고 정리)",
+      "value": 20.40002,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (냉장고 파먹기, 냉장고 정리)",
+      "value": 23.63975,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (냉장고 파먹기, 냉장고 정리)",
+      "value": 26.14085,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (냉장고 파먹기, 냉장고 정리)",
+      "value": 28.58709,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (냉장고 파먹기, 냉장고 정리)",
+      "value": 22.16981,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (냉장고 파먹기, 냉장고 정리)",
+      "value": 18.04885,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (냉장고 파먹기, 냉장고 정리)",
+      "value": 15.64282,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-11",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (냉장고 파먹기, 냉장고 정리)",
+      "value": 14.86031,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2025-12",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (냉장고 파먹기, 냉장고 정리)",
+      "value": 19.21164,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2026-01",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (냉장고 파먹기, 냉장고 정리)",
+      "value": 15.39052,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2026-02",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (냉장고 파먹기, 냉장고 정리)",
+      "value": 16.73979,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2026-03",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (냉장고 파먹기, 냉장고 정리)",
+      "value": 13.86207,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2026-04",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (냉장고 파먹기, 냉장고 정리)",
+      "value": 15.24791,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2026-05",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (냉장고 파먹기, 냉장고 정리)",
+      "value": 17.57349,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2026-06",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (냉장고 파먹기, 냉장고 정리)",
+      "value": 26.75515,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2026-07",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (냉장고 파먹기, 냉장고 정리)",
+      "value": 19.89176,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2026-08",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (냉장고 파먹기, 냉장고 정리)",
+      "value": 15.11627,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2026-09",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (냉장고 파먹기, 냉장고 정리)",
+      "value": 14.35936,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2026-10",
+      "is_estimate": false
+    },
+    {
+      "name": "네이버 월간 검색수요 (냉장고 파먹기, 냉장고 정리)",
+      "value": 13.00277,
+      "unit": "상대지수 (다섯 묶음 공통 최고점=100, 전체 기기·성별·연령)",
+      "source_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+      "date": "2026-11",
+      "is_estimate": false
+    },
+    {
+      "name": "만개의 레시피 한국 App Store 별점 평가 수",
+      "value": 7035,
+      "unit": "건",
+      "source_url": "https://itunes.apple.com/lookup?id=494190282&country=kr",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "만개의 레시피 한국 App Store 최근순 첫 페이지 서면 후기 수",
+      "value": 50,
+      "unit": "건 (공개 표본)",
+      "source_url": "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=494190282/sortby=mostrecent/json",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "만개의 레시피 공개 후기의 사용 경험",
+      "value": "소셜 로그인 실패 후 저장한 레시피에 접근하지 못했다는 후기",
+      "unit": "후기 사례",
+      "source_url": "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=494190282/sortby=mostrecent/json",
+      "date": "2026-11-18",
+      "is_estimate": false
+    },
+    {
+      "name": "냉집사 앱 다운로드",
+      "value": 0,
+      "unit": "원",
+      "source_url": "https://apps.apple.com/kr/app/id6768685652",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "냉집사 평생 이용권",
+      "value": 3900,
+      "unit": "원/일회",
+      "source_url": "https://apps.apple.com/kr/app/id6768685652",
+      "date": "2026-12-09",
+      "is_estimate": false
+    },
+    {
+      "name": "인구주택총조사 전국 총가구 (시장 상한)",
+      "value": 2325,
+      "unit": "만 가구 (공표 단위)",
+      "source_url": "https://www.mods.go.kr/board.es?act=view&bid=203&list_no=446219&mid=a10301020200",
+      "date": "2025",
+      "is_estimate": false
+    }
+  ],
+  "sources": [
+    "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_bf82f12c556c78e058c8022a494f5c68",
+    "https://itunes.apple.com/lookup?id=494190282&country=kr",
+    "https://itunes.apple.com/kr/rss/customerreviews/page=1/id=494190282/sortby=mostrecent/json",
+    "https://apps.apple.com/kr/app/id6768685652",
+    "https://www.mods.go.kr/board.es?act=view&bid=203&list_no=446219&mid=a10301020200"
+  ],
+  "unavailable": [
+    "온라인으로 장을 보고 재고를 함께 기록할 의향이 있는 가구 수 미확인.",
+    "월간 절대 검색량과 클릭당비용은 네이버 검색광고 계정이 필요하다. 검색어에는 구매 목적 이외의 검색도 포함된다.",
+    "App Store 전체 누적 서면 후기 수와 불만 유형별 발생률은 확인하지 못했다."
+  ]
+}
