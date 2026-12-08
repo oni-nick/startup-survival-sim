@@ -1681,11 +1681,11 @@
       "web_search": false,
       "checkpoint": null,
       "instructions": "Extend sim/: shocks (recession: conversion -30%, CAC +40%; platform free-feature entry; main channel cost x2 or blocked) applied to all ideas at the same time; baseline policies simple-rule / expert-playbook / oracle (knows true demand); hidden true demand (team sees only observed funnel; unserved demand recorded as missed and removed); pivot action (quarterly, costs 4-8 dev weeks + some churn; option value = survival(pivot allowed) - survival(forbidden)); failure autopsy classifier (plan C-4 categories) from the event log. Optionally fold data/public/<id>.json values into card defaults only where a card value is 추정 (record which). Add tests. Run a quick check across the 30 cards and write stage3/policy_check.md (Korean) showing oracle >= playbook >= simple mostly holds, with exceptions explained. Keep the round-1 CLI working.",
-      "status": "todo",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "last_error": null,
-      "started_at": null,
-      "finished_at": null
+      "started_at": "2026-12-09 03:04:32 KST",
+      "finished_at": "2026-12-09 03:14:38 KST"
     },
     {
       "id": "W49",

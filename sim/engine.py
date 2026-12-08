@@ -10,6 +10,7 @@ from pathlib import Path
 
 import numpy as np
 
+from sim.extensions import Shock, classify_failure, oracle_action, shock_effects
 from sim.schema import Action, Allocation, Persona, read_yaml
 
 
@@ -77,10 +78,10 @@ def matches(condition, dashboard):
     return True
 
 
-def decide(card, playbook, dashboard, env):
+def decide(card, playbook, dashboard, env, pivot_available=True):
     if playbook:
         for index, rule in enumerate(playbook.rules, 1):
-            if matches(rule.condition, dashboard):
+            if (pivot_available or not rule.action.pivot) and matches(rule.condition, dashboard):
                 return rule.action, index
     return Action(apply_grant=(card.grant_eligible and
                               dashboard['month'] == env['rule_grant_application_month'])), None
@@ -136,6 +137,7 @@ def prepare_audience(card, personas, env, rng):
             audience.append(dict(
                 size=size,
                 id=f'{segment.name}/{person.id}', b2b=segment.kind == 'b2b', wtp=wtp,
+                segment=segment.name,
                 trial=min(1, trial * literacy), purchase=person.purchase_probability,
                 churn=person.churn_multiplier / literacy, reasons=person.churn_reasons,
                 support=env['support_hours_per_customer'] if support is None else support,
@@ -151,7 +153,7 @@ def integer_draw(values, uniforms):
     return np.floor(values + uniforms).astype(np.int64)
 
 
-def channel_plan(card, action, cash, capital, allocation, env):
+def channel_plan(card, action, cash, capital, allocation, env, focus_channel=None):
     raw = action.ad_budget_krw
     if raw is None:
         raw = card.monthly_ad_budget_krw
@@ -162,6 +164,10 @@ def channel_plan(card, action, cash, capital, allocation, env):
     budgets = raw * shares / shares.sum() if shares.sum() else shares
     if action.channel_budgets_krw is not None:
         budgets = np.array([action.channel_budgets_krw.get(channel.name, 0) for channel in card.channels])
+    if focus_channel is not None:
+        total = budgets.sum()
+        budgets.fill(0)
+        budgets[focus_channel] = total
     return budgets * min(1, max(0, cash) * env['monthly_ad_cash_cap'] / budgets.sum()) if budgets.sum() else budgets
 
 
@@ -216,14 +222,25 @@ def quantile(value, uniform):
 
 
 def simulate(card, scenario, seed, *, common_seed=None, months=18, personas=(), playbook=None,
-             grants_enabled=True, env=None, investments=None):
+             grants_enabled=True, env=None, investments=None, policy=None, shocks=(), pivot_allowed=None):
+    """정책을 명시하면 확장 규칙을 적용한다. 기존 호출은 1라운드 규칙을 따른다."""
     if months < 1:
         raise ValueError('시뮬레이션 기간은 한 달 이상이어야 합니다')
     investments = investments or {}
+    shocks = tuple(shocks)
+    extended = policy is not None or bool(shocks) or pivot_allowed is not None
+    if policy is None:
+        policy = 'playbook' if playbook else 'rule'
+    if policy not in {'rule', 'playbook', 'oracle'} or (policy == 'playbook' and playbook is None):
+        raise ValueError('정책은 rule, playbook, oracle 중 하나이며 playbook 정책에는 규칙이 필요합니다')
+    pivot_allowed = pivot_allowed is not False
     if any(month < 1 or amount < 0 or not math.isfinite(amount) for month, amount in investments.items()):
         raise ValueError('투자 유입은 1개월 이후의 음수가 아닌 금액이어야 합니다')
     common_seed = seed if common_seed is None else common_seed
     env = sample_environment(env, np.random.default_rng([common_seed, 0]))
+    demand_share = env.get('monthly_hidden_demand_share', 0.02)  # 추정. 계획 B-3의 월별 만료율.
+    if not 0 <= demand_share <= 1:
+        raise ValueError('월별 숨은 수요 비율은 0~1이어야 합니다')
     rng = np.random.default_rng([seed, 1])
     audience = prepare_audience(card, personas, env, rng)
     size = np.array([person['size'] for person in audience])
@@ -239,6 +256,7 @@ def simulate(card, scenario, seed, *, common_seed=None, months=18, personas=(), 
     earned = np.zeros(groups, dtype=np.int64)
     customers = earned.copy()
     waitlist = earned.copy()
+    expired = earned.copy()
     expansion_balance = np.zeros(groups)
     pending = defaultdict(lambda: np.zeros(groups, dtype=np.int64))
     receivable, grants, scheduled = defaultdict(float), defaultdict(float), defaultdict(list)
@@ -253,13 +271,20 @@ def simulate(card, scenario, seed, *, common_seed=None, months=18, personas=(), 
     margin, churn, expand = (draw(rng, value) for value in (card.gross_margin, card.monthly_churn, card.monthly_expansion))
     calibration = env['conversion_calibration'] if card.conversion_calibration is None else card.conversion_calibration
     cac = [draw(rng, channel.cac_krw) for channel in card.channels]
+    main_channel = max(range(len(cac)), key=lambda i: card.channels[i].budget_share, default=None)
+    channel_names = [channel.name for channel in card.channels]
+    segments = vector('segment')
+    segment_names = [segment.name for segment in card.segments]
+    target_segment = focus_channel = None
+    pivot_hours = 0.0
     macro = np.random.default_rng([common_seed, 2]).random((months, 2))
     log, regulation_effects = [], []
     development = vat_balance = 0.0
     launched = applied = pivoted = False
     downturn_until = channel_shock_until = entrants = 0
     dashboard = dict(cash=cash, customers=0, mrr=0, pipeline=0, churn=0, churn_reason='',
-                     runway=math.inf, launched=False, team_size=team_size, capacity_pressure=False)
+                     runway=math.inf, launched=False, team_size=team_size, capacity_pressure=False,
+                     reach=0, interest=0, trials=0, meetings=0, purchases=0)
     for month, (economy_roll, cost_roll) in enumerate(macro, 1):
         events = []
         event_rng = np.random.default_rng([seed, 3, month])
@@ -270,12 +295,16 @@ def simulate(card, scenario, seed, *, common_seed=None, months=18, personas=(), 
         if month > channel_shock_until and cost_roll < monthly_hazard(env['annual_channel_shock_probability']):
             channel_shock_until = month + env['market_shock_months'] - 1
             events.append({'type': 'channel_cost_shock'})
+            if extended:
+                events[-1]['duration'] = env['market_shock_months']
         regulation_cost = 0
         for rule in card.regulation.events:
             if event_rng.random() < rule.probability and (rule.month is None or rule.month == month):
                 regulation_effects.append((month + rule.duration_months - 1, rule))
                 regulation_cost += rule.cost_krw
                 events.append({'type': 'regulation', 'name': rule.name})
+                if extended:
+                    events[-1]['duration'] = rule.duration_months
         regulation_effects = [(end, rule) for end, rule in regulation_effects if end >= month]
         blocked = card.regulation.gate in {'blocked', 'prohibited', '불가'} or any(rule.block_sales for _, rule in regulation_effects)
         market_customers = customers.sum() if card.pricing.recurring else earned.sum()
@@ -289,7 +318,15 @@ def simulate(card, scenario, seed, *, common_seed=None, months=18, personas=(), 
         if month <= downturn_until:
             demand *= env['downturn_conversion_multiplier']
 
-        action, matched = decide(card, playbook, dashboard | {'month': month}, env)
+        forced_conversion, cost_factors, closed_channel, recession = shock_effects(
+            shocks, month, main_channel, len(cac), env, events)
+        demand *= forced_conversion
+        # 기존 자발 충격은 확장 일정과 별도로 적용한다.
+        if month <= channel_shock_until:
+            cost_factors *= env['channel_shock_cost_multiplier']
+        can_pivot = not extended or (pivot_allowed and launched and not pivot_hours and month % 3 == 0)
+        action, matched = decide(card, playbook if policy == 'playbook' else None,
+                                 dashboard | {'month': month}, env, can_pivot)
         if matched is not None:
             events.append({'type': 'policy_rule', 'rule': matched})
         team_size += action.hire
@@ -298,53 +335,118 @@ def simulate(card, scenario, seed, *, common_seed=None, months=18, personas=(), 
         if action.price_krw_month is not None:
             price = action.price_krw_month
         price *= action.price_multiplier or 1
-        if action.pivot and not pivoted:
+        if not extended and action.pivot and not pivoted:
             launched, pivoted, development = False, True, 0
             pending.clear()
             waitlist.fill(0)
             events.append({'type': 'pivot'})
+        pivot_started = extended and action.pivot
+        pivot_lost = np.zeros(groups, dtype=np.int64)
+        if pivot_started:
+            pivot_rng = np.random.default_rng([seed, 6, month])
+            weeks = int(pivot_rng.integers(4, 9))
+            pivot_hours = weeks * base_hours / 4  # 추정. 한 달을 개발 4주로 환산한다.
+            pivot_lost = integer_draw(customers * 0.15, pivot_rng.random(groups))  # 추정. 기존 고객 15%.
+            if action.pivot_segment is not None:
+                if action.pivot_segment not in segment_names:
+                    raise ValueError('피벗 타깃이 카드에 없습니다')
+                target_segment = action.pivot_segment
+            if action.pivot_channel is not None:
+                if action.pivot_channel not in channel_names:
+                    raise ValueError('피벗 채널이 카드에 없습니다')
+                focus_channel = channel_names.index(action.pivot_channel)
+            if all(value is None for value in (action.pivot_segment, action.pivot_channel,
+                                               action.price_krw_month, action.price_multiplier)):
+                if len(segment_names) > 1:
+                    target_segment = segment_names[(segment_names.index(target_segment) + 1) % len(segment_names)
+                                                   if target_segment is not None else 1]
+                elif len(cac) > 1:
+                    focus_channel = ((main_channel if focus_channel is None else focus_channel) + 1) % len(cac)
+                else:
+                    price *= 0.85  # 추정. 대체 타깃과 채널이 없을 때의 가격 변경.
+            events.append({'type': 'pivot', 'development_weeks': weeks,
+                           'customers_lost': int(pivot_lost.sum()), 'target': target_segment,
+                           'channel': None if focus_channel is None else channel_names[focus_channel],
+                           'price_krw_month': price})
         if action.apply_grant and card.grant_eligible and grants_enabled and not applied:
             applied = True
             win_roll, lag_roll = np.random.default_rng([common_seed, 5, month]).random(2)
             won = win_roll < env['grant_win_rate_estimate']
+            due = month + max(1, whole_months(env['grant_first_cash_lag_months'], lag_roll))
             if won:
-                due = month + max(1, whole_months(env['grant_first_cash_lag_months'], lag_roll))
                 grants[due] += env['chp_avg_grant_2026']
             events.append({'type': 'grant_application', 'selected': bool(won)})
+            if extended:
+                events[-1]['possible_cash_month'] = due
         allocation = action.allocation or get_allocation(launched, env)
         hours = team_size * env['person_hours_month']
-        development += allocation.development * hours
+        if pivot_hours and action.allocation is None:
+            allocation = get_allocation(False, env)
+        development_work = allocation.development * hours
+        pivot_hours = max(0, pivot_hours - development_work)
+        development += development_work
         if not launched and not blocked and development >= required_hours and month > card.regulation.launch_delay_months:
             launched = True
             events.append({'type': 'launch'})
 
-        budgets = channel_plan(card, action, cash, scenario.capital, allocation, env)
+        budgets = channel_plan(card, action, cash, scenario.capital, allocation, env, focus_channel)
         reached = interested = meetings = 0
-        available = size - earned
+        available = size - earned - expired
         reserved = sum(pending.values(), np.zeros(groups, dtype=np.int64))
         prospects = np.maximum(0, available - reserved)
         support_needed = customers @ support
         support_overload = max(0, 1 - allocation.support * hours / support_needed) if support_needed else 0
-        churned = np.minimum(customers, integer_draw(customers * np.clip(
+        churned = pivot_lost + np.minimum(customers - pivot_lost, integer_draw((customers - pivot_lost) * np.clip(
             churn * churn_multiplier + env['support_churn_penalty'] * support_overload, 0, 1), funnel_rng.random(groups)))
         expansion_balance *= np.divide(customers - churned, customers, out=np.zeros(groups), where=customers > 0)
         customers -= churned
         expansion_balance += (customers * price + expansion_balance) * expand
         season = env['season_holiday_b2b_mult'] if (month - 1) % 12 + 1 in (2, 9) else 1
+        season = np.where(b2b, season, 1)
+        cap = math.floor(team_size * allocation.sales * env['sales_meetings_per_fte'])
+        ref_cvr = env['landing_cvr_lead'] * env['default_trial_probability'] * env['meeting_to_purchase_rate']
+        # 전환율 변화까지 반영한 획득 비용이 1.4배가 되도록 노출 단가를 환산한다.
+        reach_cost_factors = cost_factors * (0.7 if recession else 1)
+        unit_costs = np.maximum(np.array(cac) * ref_cvr * env['conversion_calibration'] * reach_cost_factors, 1e-9)
+        channel_weights = [
+            prospects * np.where(preference, 1, env['nonpreferred_channel_weight'])
+            * (True if target_segment is None else segments == target_segment)
+            if index != closed_channel and month > card.channels[index].lag_months else np.zeros(groups)
+            for index, preference in enumerate(preferred)
+        ]
+        selling = launched and not blocked and not pivot_hours and not pivot_started
+        if policy == 'oracle':
+            if selling:
+                horizon = months - month + 1
+                customer_months = np.maximum(0, horizon - sale_lag - collection_lag)
+                survival = 1 - np.clip(churn * churn_multiplier, 0, 1)
+                collection_horizon = np.ones(groups)
+                if card.pricing.recurring:
+                    collection_horizon = sum(np.where(customer_months > n, survival ** n, 0)
+                                             for n in range(horizon))
+                setup_horizon = customer_months > 0
+                action = oracle_action(
+                    card, action, budgets, (price, card.pricing.price_krw_month * .75,
+                                            card.pricing.price_krw_month, card.pricing.price_krw_month * 1.25),
+                    channel_weights, unit_costs, env['landing_cvr_lead'] * min(1, demand), season,
+                    prospects, b2b, cap, trial, purchase * calibration * max(1, demand), wtp, margin,
+                    collection_horizon * setup_horizon, customers * (collection_lag < horizon) * margin,
+                    setup_horizon)
+                if action.price_krw_month is not None:
+                    price = action.price_krw_month
+                budgets = channel_plan(card, action, cash, scenario.capital, allocation, env)
+            else:
+                budgets.fill(0)
         candidates = np.zeros(groups)
         used_reach = np.zeros(groups)
         for index, budget in enumerate(budgets):
             channel = card.channels[index]
-            if month <= channel.lag_months or not budget:
+            if month <= channel.lag_months or index == closed_channel or not budget:
                 budgets[index] = 0
                 continue
-            ref_cvr = env['landing_cvr_lead'] * env['default_trial_probability'] * env['meeting_to_purchase_rate']
-            unit_cost = cac[index] * ref_cvr * env['conversion_calibration']
-            if month <= channel_shock_until:
-                unit_cost *= env['channel_shock_cost_multiplier']
-            weights = prospects * np.where(preferred[index], 1, env['nonpreferred_channel_weight'])
-            reach = budget / max(unit_cost, 1e-9) * weights / (weights.sum() or 1)
-            reach = np.minimum(reach * np.where(b2b, season, 1), prospects - used_reach)
+            weights = channel_weights[index]
+            reach = budget / unit_costs[index] * weights / (weights.sum() or 1)
+            reach = np.minimum(reach * season, prospects - used_reach)
             used_reach += reach
             interest = reach * env['landing_cvr_lead'] * min(1, demand)
             trials = interest * trial
@@ -353,18 +455,28 @@ def simulate(card, scenario, seed, *, common_seed=None, months=18, personas=(), 
             interested += round(interest.sum())
             events.append({'type': 'channel_funnel', 'channel': channel.name, 'reach': round(reach.sum()),
                            'interest': round(interest.sum()), 'trials': round(trials.sum()), 'ad_spend': float(budget)})
+            if extended:
+                events[-1].update(cost_multiplier=float(cost_factors[index]),
+                    reach_cost_multiplier=float(reach_cost_factors[index]),
+                    conversion_multiplier=forced_conversion)
         paying = np.zeros(groups, dtype=np.int64)
+        orders = paying.copy()
+        unmet = np.zeros(groups)
         sales_limited = False
         backlog_roll, order_roll = funnel_rng.random((2, groups))
-        if launched and not blocked:
+        observed_trials = integer_draw(candidates, 1 - backlog_roll)
+        trials_observed = int(observed_trials.sum()) if extended else round(candidates.sum())
+        if selling:
             candidates = np.minimum(prospects, candidates + waitlist)
             waitlist.fill(0)
-            cap = math.floor(team_size * allocation.sales * env['sales_meetings_per_fte'])
             meeting_demand = candidates[b2b].sum()
             sales_limited = bool(meeting_demand > cap)
             if sales_limited:
                 unserved = np.where(b2b, candidates * (1 - cap / meeting_demand), 0)
-                waitlist += integer_draw(unserved, backlog_roll)
+                if extended:
+                    unmet = unserved
+                else:
+                    waitlist += integer_draw(unserved, backlog_roll)
                 candidates[b2b] *= cap / meeting_demand
             meetings = round(candidates[b2b].sum())
             price_response = np.divide(wtp, wtp + price, out=np.ones(groups), where=(wtp + price) > 0)
@@ -377,9 +489,20 @@ def simulate(card, scenario, seed, *, common_seed=None, months=18, personas=(), 
             if card.pricing.recurring:
                 customers += paying
         else:
-            waitlist = np.minimum(prospects, waitlist + integer_draw(candidates, backlog_roll))
+            if extended:
+                unmet = candidates
+            else:
+                waitlist = np.minimum(prospects, waitlist + integer_draw(candidates, backlog_roll))
             if month in pending:
                 pending[month + 1] += pending.pop(month)
+        if extended:
+            unreachable = np.maximum(0, prospects - np.ceil(used_reach))
+            latent = integer_draw(unreachable * demand_share * min(1, demand), backlog_roll)
+            unserved_trials = np.minimum(observed_trials, integer_draw(unmet, 1 - backlog_roll))
+            missed = np.minimum(prospects - orders, latent + unserved_trials)
+            expired += missed
+            if missed.any():
+                events.append({'type': 'missed_demand', 'count': int(missed.sum())})
 
         mrr_by_group = customers * price + expansion_balance
         one_time_by_group = paying * (card.pricing.setup_fee_krw + (0 if card.pricing.recurring else price))
@@ -408,7 +531,7 @@ def simulate(card, scenario, seed, *, common_seed=None, months=18, personas=(), 
                 if count and weight:
                     reasons[reason] += count * value / weight
         failure_cause = ''
-        if cash < 0:
+        if cash < 0 and not extended:
             failure_cause = ('regulation' if blocked or regulation_effects or regulation_cost else
                              'collection_delay' if sum(receivable.values()) >= -cash else
                              'competition' if competition_factor < env['failure_competition_threshold'] else
@@ -433,9 +556,37 @@ def simulate(card, scenario, seed, *, common_seed=None, months=18, personas=(), 
                    pipeline=pipeline, churn=int(churned.sum()), churn_reason=max(reasons, key=reasons.get, default=''),
                    price_krw_month=price, events=json.dumps(events, ensure_ascii=False),
                    persona_purchases=json.dumps({p['id']: int(n) for p, n in zip(audience, paying) if n}, ensure_ascii=False))
+        if extended:
+            if blocked or regulation_effects or (not launched and month <= card.regulation.launch_delay_months):
+                events.append({'type': 'regulation', 'active': True, 'duration': 1})
+            row.update(trials=trials_observed, true_demand=trials_observed + int(latent.sum()),
+                       missed_demand=int(missed.sum()),
+                       pivot_development_hours_remaining=pivot_hours,
+                       remaining_market=int((size - earned - expired).sum()), failure_contributors='[]')
+            if row['failed']:
+                autopsy = classify_failure([*log, row | {'events': events}])
+                row['failure_cause'] = autopsy['primary']
+                row['failure_contributors'] = json.dumps(autopsy['contributors'])
+                events.append({'type': 'failure', 'cause': autopsy['primary'],
+                               'contributors': autopsy['contributors']})
+            row['events'] = json.dumps(events, ensure_ascii=False)
         log.append(row)
         if row['failed']:
             break
         burn = -sum(entry['net_cash_flow'] for entry in log[-3:]) / min(3, len(log))
-        dashboard = row | {'runway': cash / burn if burn > 0 else math.inf}
+        dashboard = {key: row[key] for key in dashboard.keys() & row.keys()} | {
+            'runway': cash / burn if burn > 0 else math.inf, 'trials': trials_observed}
     return log
+
+
+def pivot_option_value(card, scenario, seeds, *, months=18, **options):
+    """같은 시드에서 피벗 허용·금지 간 생존률 차이를 계산한다."""
+    seeds = tuple(seeds)
+    if not seeds:
+        raise ValueError('피벗 선택권 가치에는 하나 이상의 시드가 필요합니다')
+
+    def survives(seed, allowed):
+        end = simulate(card, scenario, seed, months=months, pivot_allowed=allowed, **options)[-1]
+        return end['month'] == months and end['cash'] > 0
+
+    return sum(int(survives(seed, True)) - int(survives(seed, False)) for seed in seeds) / len(seeds)

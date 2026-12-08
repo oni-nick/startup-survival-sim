@@ -149,7 +149,8 @@ class StrictDocument(BaseModel):
 
 
 Metric = Literal['month', 'cash', 'customers', 'mrr', 'pipeline', 'churn', 'churn_reason',
-                 'runway', 'launched', 'team_size', 'capacity_pressure']
+                 'runway', 'launched', 'team_size', 'capacity_pressure',
+                 'reach', 'interest', 'trials', 'meetings', 'purchases']
 Operator = Literal['lt', 'lte', 'eq', 'ne', 'gte', 'gt']
 ConditionValue = bool | float | str
 
@@ -176,6 +177,14 @@ class Action(StrictDocument):
     hire: int = Field(default=0, ge=0, le=4)
     apply_grant: bool = False
     pivot: bool = False
+    pivot_segment: str | None = None
+    pivot_channel: str | None = None
+
+    @model_validator(mode='after')
+    def valid_pivot(self):
+        if not self.pivot and (self.pivot_segment is not None or self.pivot_channel is not None):
+            raise ValueError('타깃과 주 채널 변경에는 피벗 행동이 필요합니다')
+        return self
 
 
 class Rule(Document):
