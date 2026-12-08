@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.parquet
+stage3/runs/
+ops/logs/
+ops/prompts/
+ops/runner.pid
+ops/dry/
+plan/state.json.tmp

@@ -1,0 +1,83 @@
+﻿id,category,name_ko,value,low,high,unit,is_estimate,confidence,source_url,source_date,retrieved,note
+min_wage_hourly_2026,cost.labor,최저임금 시급 2026,10320,,,KRW/h,False,high,https://www.news1.kr/amp/economy/employment-labor/6249119,2026-08-05,2026-12-08,2027 결정 기사 내 전년값(3.7% 인상 기준)
+min_wage_hourly_2027,cost.labor,최저임금 시급 2027 (확정),10700,,,KRW/h,False,high,https://www.news1.kr/amp/economy/employment-labor/6249119,2026-08-05,2026-12-08,
+min_wage_monthly_2027,cost.labor,"최저임금 월 환산 2027 (주40h, 209h)",2236300,,,KRW/month,False,high,https://www.news1.kr/amp/economy/employment-labor/6249119,2026-08-05,2026-12-08,
+emp_pension_rate_2027,cost.labor,국민연금 사업주 부담률 2027,0.05,,,ratio of wage,False,high,https://www.yugacrew.com/crewletter/national-pension-premium-rate-2027,2026,2026-12-08,"총 10.0%(2026 9.5%), 노사 각 절반. 2033년 13%까지 매년 +0.5%p"
+emp_pension_rate_2026,cost.labor,국민연금 사업주 부담률 2026,0.0475,,,ratio of wage,False,high,https://www.shoplworks.com/blog-insight/2026-four-major-insurance-rate-changes-company-must-know,2026,2026-12-08,
+emp_health_rate_2027,cost.labor,건강보험 사업주 부담률 2027 (동결),0.03595,,,ratio of wage,False,high,https://www.ddaily.co.kr/page/view/2026090814390305108,2026-09-08,2026-12-08,총 7.19% 동결
+emp_ltc_rate_2027,cost.labor,장기요양보험 사업주 부담률 (2026 값 유지 가정),0.004724,,,ratio of wage,True,medium,https://patross0303.com/2027%EB%85%84-4%EB%8C%80%EB%B3%B4%ED%97%98-%EC%9A%94%EC%9C%A8-%EC%B4%9D%EC%A0%95%EB%A6%AC-%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88%EA%B3%BC-%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98-%EC%96%BC%EB%A7%88/,2026-09-13,2026-12-08,"2026: 보수월액의 0.9448%(건보료의 13.14%), 노사 절반. 2027 미발표"
+emp_ei_unemp_rate_2027,cost.labor,고용보험(실업급여) 사업주 부담률 2027,0.01,0.009,0.01,ratio of wage,True,medium,https://www.etnews.com/20260901000131,2026-09-01,2026-12-08,정부안 총 1.8%→2.0%. 최종 고시 확인 필요
+emp_ei_stability_rate,cost.labor,고용안정·직업능력개발 사업주 부담률 (150인 미만),0.0025,,,ratio of wage,False,medium,https://www.shoplworks.com/blog-insight/2026-four-major-insurance-rate-changes-company-must-know,2026,2026-12-08,
+emp_iaci_rate,cost.labor,산재보험 사업주 부담률 (정보통신·서비스업 평균 가정),0.007,0.006,0.009,ratio of wage,True,low,https://patross0303.com/2027%EB%85%84-4%EB%8C%80%EB%B3%B4%ED%97%98-%EC%9A%94%EC%9C%A8-%EC%B4%9D%EC%A0%95%EB%A6%AC-%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88%EA%B3%BC-%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98-%EC%96%BC%EB%A7%88/,2026-09-13,2026-12-08,업종별 고시값. 출퇴근재해 0.06%포함 대략치
+emp_total_social_rate_2027,cost.labor,4대보험 사업주 부담 합계 2027 (추정),0.1006,0.098,0.106,ratio of wage,True,medium,https://patross0303.com/2027%EB%85%84-4%EB%8C%80%EB%B3%B4%ED%97%98-%EC%9A%94%EC%9C%A8-%EC%B4%9D%EC%A0%95%EB%A6%AC-%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88%EA%B3%BC-%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98-%EC%96%BC%EB%A7%88/,2026-09-13,2026-12-08,위 항목 합. 시뮬레이션에서 급여×(1+이 값)
+retirement_accrual_rate,cost.labor,퇴직금 적립(1/12),0.0833,,,ratio of wage,False,high,,,2026-12-08,근로자퇴직급여보장법: 1년 이상 근무 시 30일분 평균임금/년. 법정 상수
+founder_salary_assumption,cost.labor,대표/공동창업자 급여 (시뮬 기본값),0,0,2236300,KRW/month,True,low,,,2026-12-08,창업 초기 무급~최저임금 범위. 팀 결정사항
+corp_tax_rate_le_200m,cost.tax,법인세 과세표준 2억 이하 (지방세 포함 실효),0.11,,,ratio of taxable income,False,high,https://taxguide.im/blog/corptax-rate,2026,2026-12-08,2026 사업연도부터 국세 10%+지방소득세 1%
+corp_tax_rate_200m_20b,cost.tax,법인세 2억~200억 (지방세 포함),0.22,,,ratio of taxable income,False,high,https://taxguide.im/blog/corptax-rate,2026,2026-12-08,
+startup_tax_reduction_youth_outside,cost.tax,창업중소기업 세액감면: 청년(15~34) 과밀억제권역 밖,1.0,,,ratio of corp tax reduced,False,high,https://taxguide.im/blog/startups-taxreduction,2026,2026-12-08,5년간. 과밀억제권역(서울 등) 안이면 50%. 정보통신업·통신판매업 대상
+startup_tax_reduction_youth_inside,cost.tax,창업중소기업 세액감면: 청년 과밀억제권역 안(서울 등),0.5,,,ratio of corp tax reduced,False,high,https://taxguide.im/blog/startups-taxreduction,2026,2026-12-08,
+startup_tax_reduction_general_outside,cost.tax,창업중소기업 세액감면: 일반(35+) 과밀억제권역 밖,0.5,,,ratio of corp tax reduced,False,high,https://taxguide.im/blog/startups-taxreduction,2026,2026-12-08,과밀억제권역 안은 0%. 연매출 8천만 이하면 청년 수준 적용
+vat_rate,cost.tax,부가가치세,0.1,,,ratio of supply price,False,high,,,2026-12-08,부가가치세법 제30조 법정세율. 법인은 일반과세자. 매출세액-매입세액 분기별 신고. 해외 B2B SaaS 수출은 영세율 가능
+pg_card_fee,cost.payment,PG 카드결제 수수료 (토스페이먼츠 일반),0.034,0.025,0.034,ratio of GMV,False,high,https://www.tosspayments.com/about/fee,2026-12-08,2026-12-08,VAT 별도. 영세·중소 가맹점은 우대 수수료 환급(semo-135 참조). 협상 시 하향
+pg_bank_transfer_fee,cost.payment,PG 계좌이체 수수료,0.02,,,ratio of GMV,False,high,https://www.tosspayments.com/about/fee,2026-12-08,2026-12-08,건당 최저 200원
+pg_virtual_account_fee,cost.payment,PG 가상계좌 수수료,400,,,KRW/txn,False,high,https://www.tosspayments.com/about/fee,2026-12-08,2026-12-08,
+pg_mobile_fee_digital,cost.payment,휴대폰결제 수수료 (디지털 콘텐츠),0.07,,,ratio of GMV,False,high,https://www.tosspayments.com/about/fee,2026-12-08,2026-12-08,"실물 3.5%, 앱 전용 디지털 8%"
+pg_setup_fee,cost.payment,PG 가입비 (1회),220000,,,KRW,False,high,https://www.tosspayments.com/about/fee,2026-12-08,2026-12-08,
+pg_annual_fee,cost.payment,PG 연관리비,110000,,,KRW/year,False,high,https://www.tosspayments.com/about/fee,2026-12-08,2026-12-08,
+pg_settlement_days,cost.payment,PG 정산주기,5,,,days,False,high,https://www.tosspayments.com/about/fee,2026-12-08,2026-12-08,업계 평균 15일
+gplay_fee_first_1m,cost.payment,"구글플레이 서비스 수수료 (연 첫 $1M, 구독 포함)",0.1,,,ratio,False,medium,https://blog.google/intl/ko-kr/products/android-play-hardware/play-developer-update-2026-kr/,2026,2026-12-08,구글플레이 결제 사용 시 한국 +5% 결제수수료 → 15%. 외부결제/링크는 10%. 한국 적용 2026-12월부터(기사)
+gplay_fee_with_gpb,cost.payment,구글플레이 결제 이용 시 합계,0.15,,,ratio,False,medium,https://v.daum.net/v/20260629170503806,2026-06-29,2026-12-08,
+appstore_fee_small_business,cost.payment,애플 앱스토어 소규모 사업자 수수료,0.15,,,ratio,False,high,https://www.mt.co.kr/tech/2026/08/06/2026080511110296720,2026-08-06,2026-12-08,연 다운로드 100만·매출 15억 이하
+appstore_fee_standard,cost.payment,애플 앱스토어 표준 수수료,0.3,,,ratio,False,high,https://www.mt.co.kr/tech/2026/08/06/2026080511110296720,2026-08-06,2026-12-08,
+appstore_fee_third_party_kr,cost.payment,애플 한국 제3자 결제 수수료,0.26,,,ratio,False,medium,https://www.cnbc.com/2022/06/30/apple-opens-up-third-party-app-payments-in-korea-will-take-26percent-cut-.html,2022-06-30,2026-12-08,2022 도입. 최신 변경 여부 확인 필요
+bookkeeping_monthly,cost.fixed,법인 세무기장료 (월),150000,120000,165000,KRW/month,False,high,https://www.findsemusa.com/hub/fee/corporate-bookkeeping,2026,2026-12-08,"세무사 1,324명 중앙값/중간 50%"
+tax_adjustment_annual,cost.fixed,법인세 결산조정료 (연 1회),600000,300000,1500000,KRW/year,True,low,https://www.findsemusa.com/hub/fee/corporate-bookkeeping,2026,2026-12-08,"출처는 별도 청구만 언급. 매출 규모 비례, 추정"
+virtual_office_monthly,cost.fixed,비상주 사무실(주소지) 월비용,50000,25000,100000,KRW/month,False,medium,https://k-incorp.org/blog/virtual-office-vs-coworking-space-comparison-2026,2026,2026-12-08,"강남 5~10만, 강북·외곽 2~5만. 과밀억제권역 밖 주소는 세액감면 유리"
+coworking_hotdesk_monthly,cost.fixed,공유오피스 자유석 1인 월비용,250000,150000,300000,KRW/person/month,False,medium,https://k-incorp.org/blog/virtual-office-vs-coworking-space-comparison-2026,2026,2026-12-08,
+coworking_private_room_monthly,cost.fixed,공유오피스 개인실 월비용,700000,400000,1000000,KRW/month,False,medium,https://k-incorp.org/blog/virtual-office-vs-coworking-space-comparison-2026,2026,2026-12-08,4인실은 더 비쌈(추정 120~250만)
+saas_tools_monthly,cost.fixed,업무툴·클라우드·도메인 등 (4인),400000,200000,1000000,KRW/month,True,low,,,2026-12-08,"Workspace, 클라우드, AI API 등. 아이디어별로 조정"
+naver_sa_cpc_avg,acq.ads,네이버 파워링크 평균 CPC,530,,,KRW/click,False,medium,https://inside.ampm.co.kr/insight/10257,2025-04-16,2026-12-08,2024 네이버 비즈니스 플랫폼 리포트 인용. 상위3위 평균 약 850원
+naver_sa_cpc_top3,acq.ads,네이버 파워링크 상위 3위 평균 CPC,850,,,KRW/click,False,medium,https://inside.ampm.co.kr/insight/10257,2025-04-16,2026-12-08,
+naver_sa_min_bid,acq.ads,네이버 파워링크 최소 입찰가,70,,,KRW/click,False,high,https://inside.ampm.co.kr/insight/10257,2025-04-16,2026-12-08,
+naver_sa_ctr,acq.ads,네이버 파워링크 CTR,0.015,0.008,0.024,ratio,False,medium,https://inside.ampm.co.kr/insight/10257,2025-04-16,2026-12-08,"모바일 2.3%, PC 1.1%"
+naver_sa_cpc_competitive,acq.ads,네이버 경쟁 업종 CPC (교육/인테리어 등),1600,700,3800,KRW/click,False,medium,https://www.omago.ai/ko/blog/ad-cost-per-inquiry-by-industry-korea,2026-10-31,2026-12-08,"대행사 벤치마크 2026 상반기. 학원 1,600 / 인테리어 2,200 / 법무·세무 3,800 / 요식 700"
+meta_cpm_kr,acq.ads,메타(인스타) CPM 한국,9500,4000,16000,KRW/1000imp,True,low,https://money.luvpp.com/instagram-ads-ctr-cpm-conversion-2026/,2026-11-27,2026-12-08,"실무자 캠페인 6건 기반. 피드 11,500/스토리 9,500/릴스 6,900"
+meta_cpc_kr,acq.ads,메타(인스타) CPC 한국,1200,500,2400,KRW/click,True,low,https://money.luvpp.com/instagram-ads-ctr-cpm-conversion-2026/,2026-11-27,2026-12-08,
+meta_ctr_kr,acq.ads,메타(인스타) CTR 한국,0.016,0.009,0.021,ratio,True,low,https://money.luvpp.com/instagram-ads-ctr-cpm-conversion-2026/,2026-11-27,2026-12-08,
+google_search_cpc_global,acq.ads,"구글 검색광고 CPC (글로벌 평균, 한국 미확보)",5.42,,,USD/click,True,low,https://wordstream.com/blog/2026-google-ads-benchmarks,2026,2026-12-08,미국 중심 2026 벤치마크. 한국은 네이버 CPC 대비 0.7~1.5배로 가정 권장
+google_search_cvr_global,acq.ads,구글 검색광고 전환율 (글로벌),0.0818,,,ratio,False,low,https://wordstream.com/blog/2026-google-ads-benchmarks,2026,2026-12-08,Business Services 4.85%
+kakao_bizboard_cpm,acq.ads,카카오 비즈보드 CPM (추정),4000,2000,8000,KRW/1000imp,True,very_low,https://inside.ampm.co.kr/insight/60481,2026,2026-12-08,공개 수치 미확보. 출처는 과금방식(CPC/CPM/CPA)만 확인. 실제 집행 데이터로 대체 필요
+kakao_bizboard_cpc,acq.ads,카카오 비즈보드 CPC (추정),400,200,1000,KRW/click,True,very_low,https://inside.ampm.co.kr/insight/60481,2026,2026-12-08,
+landing_cvr_lead,acq.funnel,랜딩 → 문의/가입 전환율,0.03,0.02,0.05,ratio,True,medium,https://www.omago.ai/ko/blog/ad-cost-per-inquiry-by-industry-korea,2026-10-31,2026-12-08,실무 가정치 2~5%. 메타 DTC 랜딩 1.8~4.5%
+ecom_purchase_cvr,acq.funnel,쇼핑몰 방문 → 구매 전환율,0.02,0.01,0.034,ratio,True,low,https://money.luvpp.com/instagram-ads-ctr-cpm-conversion-2026/,2026-11-27,2026-12-08,
+cpc_formula,acq.funnel,허용 최대 CPC 공식,,,,formula,False,high,https://inside.ampm.co.kr/insight/60037,2026-06-30,2026-12-08,max_CPC = target_CPA × CVR
+b2b_saas_churn_monthly_lowarpa,acq.retention,B2B SaaS 월 고객이탈률 (ARPA<$25),0.061,0.04,0.08,ratio/month,False,medium,https://chartmogul.com/blog/good-customer-churn-rate/,2022-02-23,2026-12-08,"글로벌, 2021-22 데이터. 한국 전용 공개 통계 없음"
+b2b_saas_churn_monthly_higharpa,acq.retention,B2B SaaS 월 고객이탈률 (ARPA>$500),0.022,,,ratio/month,False,medium,https://chartmogul.com/blog/good-customer-churn-rate/,2022-02-23,2026-12-08,
+b2c_trial_to_paid_hard_paywall,acq.retention,"B2C 앱 체험→유료 전환 (하드페이월, D35 중앙값)",0.107,,,ratio,False,high,https://revenuecat.com/blog/growth/subscription-app-trends-benchmarks-2026,2026,2026-12-08,RevenueCat 2026 글로벌. 체험기간 17~32일이면 42.5%
+b2c_trial_to_paid_freemium,acq.retention,B2C 앱 체험→유료 전환 (프리미엄),0.021,,,ratio,False,high,https://revenuecat.com/blog/growth/subscription-app-trends-benchmarks-2026,2026,2026-12-08,
+b2c_annual_sub_cancel_y1,acq.retention,연간구독 1년 내 해지율,0.72,,,ratio/year,False,high,https://revenuecat.com/blog/growth/subscription-app-trends-benchmarks-2026,2026,2026-12-08,
+b2c_yearly_retention_12m,acq.retention,연간구독자 1년 후 유지율,0.275,0.27,0.28,ratio,False,high,https://revenuecat.com/blog/growth/subscription-app-trends-benchmarks-2026,2026,2026-12-08,
+b2c_monthly_churn_estimate,acq.retention,B2C 월구독 월 이탈률 (추정),0.12,0.08,0.2,ratio/month,True,low,https://revenuecat.com/blog/growth/subscription-app-trends-benchmarks-2026,2026,2026-12-08,AI앱 12개월 유지 9~12% 등에서 역산한 대략치. 한국 원자료는 오픈서베이 구독경제 리포트(유료 다운로드)
+tips_rnd_max,funding.tips,TIPS R&D 지원 최대 (2026 일반트랙),800000000,,,KRW,False,high,https://www.unicornfactory.co.kr/article/2026012511000214016,2026-01-25,2026-12-08,"일반·딥테크 트랙 통합. 2026 800개사 선정, 650개사 사업화 연계"
+tips_operator_invest_min_capital,funding.tips,TIPS 운영사 선투자 최소 (수도권),200000000,,,KRW,False,high,https://www.unicornfactory.co.kr/article/2026012511000214016,2026-01-25,2026-12-08,"비수도권 1억 유지. 지분 투자 필수 → 'VC 없이' 선호와 충돌, 시뮬에선 옵션으로"
+tips_operator_invest_min_regional,funding.tips,TIPS 운영사 선투자 최소 (비수도권),100000000,,,KRW,False,high,https://www.unicornfactory.co.kr/article/2026012511000214016,2026-01-25,2026-12-08,
+tips_lead_time_months,funding.tips,TIPS 투자유치→선정→첫 집행 소요,6,4,9,months,True,low,https://www.venturesquare.net/announcement/1035119,2026,2026-12-08,3개월 내 매출 목표 기간에는 현금 유입 불가로 가정
+ychp_avg_grant_2026,funding.package,예비창업패키지 평균 사업화자금 2026,40000000,,,KRW,False,high,https://www.venturesquare.net/announcement/1041449,2026,2026-12-08,사업자등록·법인 대표권 없는 자만. 이미 법인이면 대상 아님(대표 외 팀원 명의 신청 가능성은 공고 확인)
+ychp_apply_window_2026,funding.package,예비창업패키지 접수 2026,,,,date,False,high,https://www.venturesquare.net/announcement/1041449,2026,2026-12-08,2026-03-06 ~ 2026-03-24
+chp_avg_grant_2026,funding.package,초기창업패키지 평균 사업화자금 2026,50000000,,100000000,KRW,False,high,https://www.venturesquare.net/announcement/1035127,2026,2026-12-08,업력 3년 이내. 서류→심층인터뷰→발표 3단계
+chp_apply_window_2026,funding.package,초기창업패키지 접수 2026,,,,date,False,high,https://www.venturesquare.net/announcement/1035127,2026,2026-12-08,2026-01-23 ~ 2026-02-13. 2027도 1~2월 공고 예상(추정)
+chp_selfpay_ratio,funding.package,초기창업패키지 자부담 비율 (추정),0.3,,,ratio of total budget,True,low,https://www.venturesquare.net/announcement/1035127,2026,2026-12-08,통상 총사업비 30%(현금10%+현물20%) 관행. 2027 공고문 확인 필요
+grant_first_cash_lag_months,funding.package,공고~첫 자금 집행 소요 (추정),3,2,4,months,True,low,https://www.venturesquare.net/announcement/1035127,2026,2026-12-08,"접수→선정(약 2개월)→협약. 정부지원금은 후불/카드 집행형, 인건비 일부만"
+mo_du_startup_budget_2027,funding.package,2027 '모두의 창업' 예산,441100000000,,,KRW,False,high,https://tilnote.io/pages/6b124a289ce5bbb950623e70,2026,2026-12-08,"예창패·도전K스타트업 통합, 연 2회 약 2만명. 1인당 금액은 공고 대기"
+grant_win_rate_estimate,funding.package,창업패키지 선정률 (추정),0.1,0.05,0.2,ratio,True,low,https://www.venturesquare.net/announcement/1035127,2026,2026-12-08,경쟁률 통상 10:1 내외 보도 기반 추정
+kr_online_shopping_2025,market.size,국내 온라인쇼핑 거래액 2025,272039800000000,,,KRW/year,False,high,https://biz.newdaily.co.kr/site/data/html/2026/02/02/2026020200320.amp.html,2026-02-02,2026-12-08,"+4.9% YoY. 음식서비스 41.5조, 직구 8.5조, 역직구 3.0조"
+kr_online_shopping_growth_2025,market.size,온라인쇼핑 성장률 2025,0.049,,,ratio/year,False,high,https://biz.newdaily.co.kr/site/data/html/2026/02/02/2026020200320.amp.html,2026-02-02,2026-12-08,
+hol_seollal_2027,season.calendar,설 연휴 2027,,,,date,False,high,https://kbthink.com/life/daily/2027-calendar-holidays.html,2026,2026-12-08,2027-02-06 ~ 02-09 (설날 02-07)
+hol_chuseok_2027,season.calendar,추석 연휴 2027,,,,date,False,high,https://kbthink.com/life/daily/2027-calendar-holidays.html,2026,2026-12-08,2027-09-14 ~ 09-16 (추석 09-15)
+season_holiday_b2b_mult,season.multiplier,명절 주간 B2B 수요 배수,0.6,0.4,0.8,x baseline,True,low,,,2026-12-08,
+season_holiday_b2c_gift_mult,season.multiplier,명절 직전 2주 B2C 선물/커머스 배수,1.4,1.1,2.0,x baseline,True,low,,,2026-12-08,
+season_dec_b2b_budget_mult,season.multiplier,11~12월 기업·공공 연말 예산집행 B2B 배수,1.3,1.1,1.6,x baseline,True,low,,,2026-12-08,
+season_jan_feb_b2b_mult,season.multiplier,1~2월 B2B 신규예산 확정 전 배수,0.8,0.6,1.0,x baseline,True,low,,,2026-12-08,
+season_march_edu_mult,season.multiplier,3월·9월 신학기 교육/학생 배수,1.5,1.2,2.0,x baseline,True,low,,,2026-12-08,
+season_nov_sale_b2c_mult,season.multiplier,11월 코리아세일페스타·블프 B2C 배수,1.3,1.1,1.6,x baseline,True,low,,,2026-12-08,
+season_summer_b2b_mult,season.multiplier,7월 말~8월 초 휴가철 B2B 배수,0.85,0.7,1.0,x baseline,True,low,,,2026-12-08,

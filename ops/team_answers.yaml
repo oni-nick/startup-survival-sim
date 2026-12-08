@@ -1,0 +1,21 @@
+# Team answers for W40 (stage 4) only. Time and money facts only; never careers, domain or skills.
+# Source: Nick, 2026-12-09 00:08-00:10 KST. Anything not given is 미확인 and uses a default.
+capital_krw: 5000000            # 법인 자본금 (확정)
+extra_capital_krw: 0            # 추가 투입 가능액 없음; "투자 받아야함"
+extra_capital_note: "외부 투자 유치 필요. 계획 4-0대로 TIPS·운영사 투자는 선택 시나리오로만 (VC 중심 아님)"
+months_without_revenue_runway: 3  # 매출 0으로 3개월 버팀 (그 기간 무급·최소 급여)
+salary_scenario_note: "3개월 무급(C) 후 매출에 따라; 이후 기준은 미확인 → 기본 A(최저임금)"
+funding_preference: revenue_first
+grants_and_investment: welcome_as_upside
+funding_note: "매출로 일어나는 게 가장 이상적. 정부과제·투자는 거절하지 않지만 의존하지 않음"
+scenarios:
+  primary: "revenue-led: 지원금·투자 유입 없음 (자본금 500만 원 + 3개월 무매출 런웨이 + 매출). 순위는 이것으로"
+  secondary: "계획 기본값의 지원금·TIPS 선정 확률과 지급 지연 포함. 별도 보고"
+members:                         # 시간 사실만
+  N: {full_time: true, weekends: true, hours_per_week: 40, hours_note: "풀타임 기본 40h (시간 수치 미확인)"}
+  P: {full_time: true, weekends: true, hours_per_week: 40, hours_note: "풀타임 기본 40h (시간 수치 미확인)"}
+  A: {full_time: false, weekends: false, days: "월-금", hours_per_week: 15, hours_note: "미확인 - 파트타임 기본값 15h"}
+  K: {full_time: false, hours_per_week: 8, hours_note: "대략", offline_meetings: false}
+full_time_headcount: 2           # N, P (주말도 가능)
+part_time_hours_per_week: {A: "미확인 (기본 15)", K: "8 (대략)"}
+motivation_scores: 미확인          # 숏리스트별 1-5점은 아침에 받음; 없으면 기본 3 + 미확인 표시
