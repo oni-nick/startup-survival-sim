@@ -2148,11 +2148,11 @@
       "web_search": false,
       "checkpoint": null,
       "instructions": "Take rank 3 from stage3/top10_v1.csv. Run `.venv\\Scripts\\python.exe -m sim.deep.run --idea <id> --seed 1 --out runs/deep/<id>_s1` to completion (18 months, resumable). If it crashes, fix the bug minimally in sim/deep/ (keep tests green) and resume; do not restart finished months. Board reports go to runs/deep/<id>_s1/board/month_XX.md (18 files).",
-      "status": "todo",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "last_error": null,
-      "started_at": null,
-      "finished_at": null
+      "started_at": "2026-12-09 04:02:44 KST",
+      "finished_at": "2026-12-09 04:09:17 KST"
     },
     {
       "id": "W60",
