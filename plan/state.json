@@ -6,7 +6,8 @@
     "Plan text names the report build 'W41' in the report section and 'W68' in the 3+ table; they are the same work, run once as W68.",
     "W66 writes stage4/final_ranking_v0.csv (pre-team) so that W40 alone owns stage4/final_ranking.csv.",
     "Checkpoints CP1-CP4 do not stop this run (Nick, 2026-12-09); the runner only logs them.",
-    "Grok cross-validation (B-5) cannot run unattended; W65 queues a 20% sample in runs/crosscheck_queue.jsonl."
+    "Grok cross-validation (B-5) cannot run unattended; W65 queues a 20% sample in runs/crosscheck_queue.jsonl.",
+    "W69 is the final README item added live at Nick's request (2026-12-09 00:36 KST): depends on W68, runs even if W68 failed/skipped."
   ],
   "items": [
     {
@@ -255,11 +256,11 @@
       "web_search": true,
       "checkpoint": null,
       "instructions": "Score exactly the companies with id 120..143 (inclusive) from data/yc_fall2026_239.jsonl. One CSV row per company, UTF-8 (with BOM is fine), columns exactly:\nid,name,kr_customer,kr_version,H1,H2,H3,condition,verdict,S1,S2,S3,S4,objective_score,competitors,rationale,source_urls\n- H1/H2/H3 values: 통과 / 조건부 / 탈락 per plan 1-1. verdict per the 1-1 rule. condition = one line for 조건부, else empty.\n- S1..S4 integers 1-5 per plan 1-2. objective_score = (S1*0.30+S2*0.20+S3*0.25+S4*0.25)*20 rounded to 1 decimal.\n- kr_customer: one-line Korean customer definition. kr_version: one line if a Korean adaptation was used for scoring, else empty.\n- competitors: at least 2 domestic competitors or substitutes, separated by ' | '.\n- rationale: Korean, 1-2 sentences per score group; mark remembered (unsourced) numbers with 추정.\n- source_urls: ' | '-separated URLs for any web-checked facts (empty allowed if all 추정).\n- Do NOT apply team filters T1-T4 here (that is W12). Use web search sparingly for regulation/market facts; prefer speed: 24 companies must finish in this session.",
-      "status": "todo",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "last_error": null,
-      "started_at": null,
-      "finished_at": null
+      "started_at": "2026-12-09 00:38:02 KST",
+      "finished_at": "2026-12-09 00:41:06 KST"
     },
     {
       "id": "W07",
@@ -3111,6 +3112,52 @@
       "web_search": false,
       "checkpoint": null,
       "instructions": "Implement report/ (~600 lines) and run `.venv\\Scripts\\python.exe -m report.build` to produce report/index.html: single file, all CSS/JS/plotly inlined (include_plotlyjs='inline' once), opens offline and on mobile. Sections and rules exactly per the plan's report section (10 sections + appendix + advanced sections where data exists; conclusion-sentence chart titles; 만 원/억 원; fixed 3 colors; red only for cash risk; story sentences from event logs for P10/median/P90 runs; honesty line at top and appendix). Missing upstream data -> show a clear '데이터 없음 (작업 Wxx 실패)' note instead of NaN. Verify: >=10 plotly charts, no 'NaN' text. Do not start a web server (never port 8710); if you check rendering, open the file directly.",
+      "status": "todo",
+      "attempts": 0,
+      "last_error": null,
+      "started_at": null,
+      "finished_at": null
+    },
+    {
+      "id": "W69",
+      "title": "Team README: polished Korean README.md with key charts as PNG (docs/img)",
+      "section": "결과 리포트 섹션 + Nick request 2026-12-09 00:36",
+      "stage": 4,
+      "inputs": [
+        "report/index.html",
+        "final_report.md",
+        "stage4/final_ranking.csv",
+        "stage3/summary.csv",
+        "stage1/shortlist.md"
+      ],
+      "outputs": [
+        "README.md",
+        "docs/img/"
+      ],
+      "done_check": "README.md exists, every embedded image path exists, >=3 images",
+      "checks": [
+        {
+          "type": "exists",
+          "paths": [
+            "README.md"
+          ],
+          "min_bytes": 3000
+        },
+        {
+          "type": "md_images",
+          "path": "README.md",
+          "min": 3
+        }
+      ],
+      "depends_on": [
+        "W68"
+      ],
+      "run_if_dep_failed": true,
+      "model": "gpt-6.2-sol",
+      "timeout_min": 60,
+      "web_search": false,
+      "checkpoint": null,
+      "instructions": "Write a polished, skimmable Korean README.md at the repo root so Nick can explain the results to his 4-person team from the README alone.\n\nCharts: export the best charts from the report's underlying data (same data report/index.html uses: stage1/, stage3/, stage4/, runs/) as static PNG with plotly + kaleido. kaleido 1.5.2 is already installed in .venv and PNG export was verified on this machine. Use `.venv\\Scripts\\python.exe`, font 'Malgun Gothic' for Korean text, scale=2, ~1200px wide. Put PNGs in docs/img/ with descriptive names (e.g. funnel.png, top10_mrr.png, survival.png, tornado.png). Put the chart code in report/readme_charts.py so it can be rerun. Do NOT start a web server.\n\nStructure, top to bottom:\n1. Cover, one line: '239개 아이디어가 한국 시장에서 18개월을 겨뤘다. 끝까지 남은 3개' plus the honesty line '이 결과는 가정에 따른 비교이며 매출 예측이 아니다. 고객 인터뷰로 확인이 필요하다'.\n2. Final top-3 comparison table: Sim_team, Fit, first-revenue month, 18-month MRR P10/P50/P90, survival probability, biggest uncertain assumption, revenue-first (primary) vs grant (secondary) scenario.\n3. 3-6 key charts embedded with relative paths (docs/img/...), each with a one-sentence caption that states the conclusion (e.g. funnel 239 -> 30 -> 3, MRR distribution of top 10, survival curves, sensitivity tornado).\n4. How the method works, in 5 short lines.\n5. What is 추정 / 미확인 and what to verify in customer interviews (include the 미확인 team defaults from stage4/team_profile.yaml if present; never include careers/domain/skills).\n6. Links: report/index.html, final_report.md, stage outputs (stage1/shortlist.md, stage1/screening.xlsx, stage3/report.md, stage4/final_ranking.csv, stage4/interview_guide.md), and how to rerun with one command (the sim/report CLI that exists, e.g. `.venv\\Scripts\\python.exe -m sim.run --ideas shortlist --reps 50 --scenarios all` then `python -m report.build`).\n\nStyle: plain Korean a non-developer can read (MRR -> '매달 들어오는 구독 매출'), money in 만 원 / 억 원, probabilities as '10번 중 7번(70%)'. Same fixed colors for the top 3 as the report.\n\nIf W68 failed or some upstream outputs are missing, still build the README from whatever stage outputs exist and say plainly, in a '빠진 부분' box near the top, which parts are missing (name the work item ids). The done condition (>=3 embedded images that exist) still applies: if fewer than 3 report charts are possible, make simple charts from available CSVs.",
       "status": "todo",
       "attempts": 0,
       "last_error": null,

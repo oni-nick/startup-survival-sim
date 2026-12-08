@@ -1,15 +1,39 @@
 """State helper for ops/runner.ps1. The runner is the only writer of plan/state.json.
 Usage: python ops/state.py [--state PATH] <cmd> ...
   reset-doing | next | get <id> <field> | set <id> <status> [--attempts N] [--error MSG]
-  prompt <id> <outfile> | check <id> | summary | dryexec <id>
+  prompt <id> <outfile> | check <id> | summary | dryexec <id> | add-item <json> | add-note <txt>
 """
-import argparse, glob, json, os, re, subprocess, sys, datetime, csv
+import argparse, glob, json, os, re, subprocess, sys, datetime, csv, time, msvcrt, urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TERMINAL = {"done", "failed", "skipped"}
 PY = os.path.join(ROOT, ".venv", "Scripts", "python.exe")
 if not os.path.exists(PY):
     PY = sys.executable
+
+
+class StateLock:
+    """Cross-process lock (byte-range lock on a side file) so the runner and an
+    outside state edit never overwrite each other."""
+    def __init__(self, state_path):
+        self.fh = open(state_path + ".lock", "a+b")
+        deadline = time.time() + 120
+        while True:
+            try:
+                self.fh.seek(0)
+                msvcrt.locking(self.fh.fileno(), msvcrt.LK_NBLCK, 1)
+                return
+            except OSError:
+                if time.time() > deadline:
+                    raise RuntimeError("could not lock state within 120s")
+                time.sleep(0.2)
+
+    def close(self):
+        try:
+            self.fh.seek(0)
+            msvcrt.locking(self.fh.fileno(), msvcrt.LK_UNLCK, 1)
+        finally:
+            self.fh.close()
 
 def now():
     return datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S") + " KST"
@@ -132,9 +156,64 @@ def run_check(c):
                 r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=300)
                 if r.returncode != 0:
                     return f"validate_card {id} failed: " + (r.stdout + r.stderr).strip()[-200:]
+    elif t == "md_images":
+        f = p(c["path"])
+        if not os.path.exists(f):
+            return f"missing {c['path']}"
+        refs = md_image_refs(open(f, encoding="utf-8", errors="replace").read())
+        base = os.path.dirname(f)
+        miss = [r for r in refs if not os.path.exists(os.path.join(base, r.replace("/", os.sep)))]
+        if miss:
+            return f"{c['path']} embeds missing images: {', '.join(miss[:5])}"
+        if len(refs) < c["min"]:
+            return f"{c['path']} embeds {len(refs)} local images < {c['min']}"
     else:
         return f"unknown check type {t}"
     return None
+
+def md_image_refs(txt):
+    """Local image paths embedded in markdown or in <img src=...>."""
+    raw = []
+    low = txt.lower()
+    i = 0
+    while True:
+        j = low.find("<img", i)
+        if j < 0:
+            break
+        e = txt.find(">", j)
+        seg = txt[j:e + 1] if e >= 0 else txt[j:]
+        k = seg.lower().find("src")
+        if k >= 0:
+            v = seg[k + 3:].lstrip().lstrip("=").lstrip()
+            if v[:1] in ('"', "'"):
+                raw.append(v[1:v.find(v[0], 1)])
+            else:
+                raw.append(v.split()[0].rstrip(">"))
+        i = j + 4
+    i = 0
+    while True:
+        j = txt.find("![", i)
+        if j < 0:
+            break
+        k = txt.find("](", j)
+        if k < 0:
+            break
+        e = txt.find(")", k + 2)
+        if e < 0:
+            break
+        url = txt[k + 2:e].strip()
+        if url.startswith("<"):
+            url = url[1:].split(">")[0]
+        else:
+            url = url.split(" ")[0]
+        raw.append(url)
+        i = e + 1
+    out = []
+    for r in raw:
+        r = urllib.parse.unquote(r.split("#")[0].split("?")[0]).strip()
+        if r and not r.lower().startswith(("http:", "https:", "data:")) and r not in out:
+            out.append(r)
+    return out
 
 def outputs_present(it):
     """True if any output of item `it` exists on disk (partial output counts)."""
@@ -158,8 +237,26 @@ def main():
     ap.add_argument("--attempts", type=int)
     ap.add_argument("--error")
     a = ap.parse_args()
+    writes = a.cmd in ("reset-doing", "set", "add-item", "add-note")
+    lock = StateLock(a.state) if writes else None
+    try:
+        return dispatch(a)
+    finally:
+        if lock:
+            lock.close()
+
+def dispatch(a):
     s = load(a.state)
-    if a.cmd == "reset-doing":
+    if a.cmd == "add-item":
+        new_it = json.load(open(a.args[0], encoding="utf-8"))
+        if any(it["id"] == new_it["id"] for it in s["items"]):
+            print(f"{new_it['id']} already present; nothing changed"); return
+        s["items"].append(new_it)
+        save(a.state, s); print(f"added {new_it['id']}; items={len(s['items'])}")
+    elif a.cmd == "add-note":
+        s.setdefault("notes", []).append(open(a.args[0], encoding="utf-8").read().strip())
+        save(a.state, s); print(f"note added; notes={len(s['notes'])}")
+    elif a.cmd == "reset-doing":
         n = 0
         for it in s["items"]:
             if it["status"] == "doing":
@@ -174,6 +271,9 @@ def main():
             if any(st.get(d) not in TERMINAL for d in deps):
                 continue
             bad = [d for d in deps if st.get(d) != "done"]
+            if bad and it.get("run_if_dep_failed"):
+                print(f"{it['id']}\trun\tdependency {','.join(bad)} not done; item is allowed to run on partial outputs")
+                return
             if bad:
                 miss = missing_dep_outputs(s, bad)
                 if miss:
