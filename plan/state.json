@@ -848,11 +848,11 @@
       "web_search": false,
       "checkpoint": "CP1",
       "instructions": "Apply verification memos (revised scores, T1-T4 failures replaced by next reserve). Write stage1/shortlist.csv (exactly 30 rows: rank,id,name,sector,objective_score_verified,is_variant,kr_version,one_line_ko) and stage1/shortlist.md (30 + 10 reserves, 3-5 Korean lines each, mark variants as 변형). If some verify files are missing, use pre-verification scores for those and say so in shortlist.md.",
-      "status": "todo",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "last_error": null,
-      "started_at": null,
-      "finished_at": null
+      "started_at": "2026-12-09 01:38:43 KST",
+      "finished_at": "2026-12-09 01:41:00 KST"
     },
     {
       "id": "W20",
