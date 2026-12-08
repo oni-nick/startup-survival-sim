@@ -1,0 +1,116 @@
+id: '233'
+name: Vouch
+korea_version: 목표 금액과 직접 입력한 납입 내역으로 월별 부족액을 계산하고 상품 추천과 거래 실행은 제외한다.
+segments:
+- name: 장기 저축 목표를 직접 기록하는 직장인
+  kind: b2c
+  population: 500000
+  reachable_share: 0.035
+  wtp_krw_month:
+  - 2205
+  - 4655
+  - 7840
+  support_hours_per_customer: 0.05
+market_basis: 임금근로자 통계는 모집단의 상한이며 수기 관리 의향자는 심사표의 50만 명 추정.
+pricing:
+  model: one_time
+  price_krw_month: 4900
+  setup_fee_krw: 0
+  is_recurring: false
+  payment_method: card
+  unit: 개인용 목표 저축 계획표
+  measurement: 첫 묶음 결제만 집계한다. 월별 지불의사 필드는 해당 월 단건 구매 한도이며 구독 이탈률은 0이다.
+channels:
+- name: 목표 저축 계산 검색
+  cac_krw:
+  - 2500
+  - 8000
+  - 22000
+  lag_months: 0
+  budget_share: 0.6
+- name: 직장인 가계부 커뮤니티
+  cac_krw:
+  - 900
+  - 3500
+  - 10000
+  lag_months: 0
+  budget_share: 0.4
+sales_cycle_months:
+- 0
+- 0.1
+- 0.5
+mvp_months:
+- 0.5
+- 1
+- 2
+gross_margin:
+- 0.83
+- 0.91
+- 0.96
+monthly_churn:
+- 0
+- 0
+- 0
+conversion_calibration: 0.4
+calibration_sensitivity:
+- 0.3
+- 0.5
+- 0.7
+competition_entry: 추정. 공통 환경의 연 1~2곳 진입률을 사용하며 엔진이 시장 규모로 조정한다.
+competitors:
+- name: 리얼바이트 편한가계부
+  price_krw: 9900
+  source_url: https://apps.apple.com/kr/app/id564730202
+  price_basis: 검증 자료의 광고 제거판 일회 구입가
+  strength: 0.68
+  share_trigger: 0.05
+  response_probability: 0.31
+  response_type: either
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+- name: 위플 가계부
+  price_krw: 0
+  source_url: https://apps.apple.com/kr/app/id467936485
+  price_basis: 검증 자료의 기본 다운로드 가격. 앱 내 구입 별도
+  strength: 0.77
+  share_trigger: 0.05
+  response_probability: 0.32
+  response_type: feature_copy
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+regulation:
+  gate: none
+  events: []
+  scope: 계좌 연동 없이 직접 입력한 납입액과 목표로 부족액만 계산한다.
+sources:
+  한국화:
+  - https://www.ycombinator.com/companies/vouchwealth
+  - https://www.law.go.kr/lsInfoP.do?lsId=001540
+  - https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1033304671
+  경쟁제품:
+  - https://apps.apple.com/kr/app/id564730202
+  - https://apps.apple.com/kr/app/id467936485
+  모형입력: 추정. 출처에 명시한 공개 가격 외의 금액·기간·확률·시간·수량·도달률·경쟁 반응·정책 임계값은 가상 입력이다.
+  검증자료:
+  - https://www.ycombinator.com/companies/vouchwealth
+  - https://apps.apple.com/kr/app/id564730202
+  - https://apps.apple.com/kr/app/id467936485
+  - https://apps.apple.com/kr/app/id6460690098
+  - https://law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1030950437
+  - https://mods.go.kr/board.es?act=view&bid=210&list_no=447508&mid=a10301030200
+  이탈_참고: https://revenuecat.com/blog/growth/subscription-app-trends-benchmarks-2026
+annual_platform_free_probability: 0.1

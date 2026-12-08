@@ -1,0 +1,118 @@
+id: '185'
+name: Rystic
+korea_version: 결제 API의 실패와 재시도 상황을 모의 환경에서 반복 시험한다.
+segments:
+- name: 국내 결제 API를 연동하는 개발팀
+  kind: b2b
+  population: 10000
+  reachable_share: 0.13
+  wtp_krw_month:
+  - 44550
+  - 94050
+  - 158400
+  support_hours_per_customer: 1
+market_basis: SW 종사자 통계를 팀 수로 환산하지 않고 심사표의 개발팀 약 1만 곳 추정을 쓴다.
+pricing:
+  model: one_time
+  price_krw_month: 99000
+  setup_fee_krw: 0
+  is_recurring: false
+  payment_method: card
+  unit: 단일 API 모의 응답 시나리오 팩
+  measurement: 첫 묶음 결제만 집계한다. 월별 지불의사 필드는 해당 월 단건 구매 한도이며 구독 이탈률은 0이다.
+channels:
+- name: 결제 연동 예제 검색
+  cac_krw:
+  - 35000
+  - 85000
+  - 175000
+  lag_months: 0
+  budget_share: 0.6
+- name: 개발자 커뮤니티 CI 시연
+  cac_krw:
+  - 22000
+  - 60000
+  - 150000
+  lag_months: 0
+  budget_share: 0.4
+sales_cycle_months:
+- 0.25
+- 1
+- 2
+mvp_months:
+- 1
+- 2
+- 3
+gross_margin:
+- 0.71
+- 0.83
+- 0.9
+monthly_churn:
+- 0
+- 0
+- 0
+conversion_calibration: 0.4
+calibration_sensitivity:
+- 0.3
+- 0.5
+- 0.7
+competition_entry: 추정. 공통 환경의 연 1~2곳 진입률을 사용하며 엔진이 시장 규모로 조정한다.
+competitors:
+- name: 토스페이먼츠
+  price_krw: 0
+  source_url: https://developers.tosspayments.com/
+  price_basis: 기본 테스트 경로의 추가료 추정. 샌드박스 독립 단가 미게시
+  strength: 0.84
+  share_trigger: 0.05
+  response_probability: 0.33
+  response_type: feature_copy
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: true
+  annual_free_probability: 0.18
+- name: 포트원
+  price_krw: 0
+  source_url: https://www.portone.io/pricing
+  price_basis: 검증 자료의 Free 적용 구간 기준
+  strength: 0.74
+  share_trigger: 0.05
+  response_probability: 0.32
+  response_type: feature_copy
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+regulation:
+  gate: none
+  events: []
+  scope: 합성 주문과 모의 응답을 고객 CI에서 실행한다. 실거래·지급지시·정산은 수행하지 않는다.
+sources:
+  한국화:
+  - https://www.ycombinator.com/companies/rystic
+  - https://www.mods.go.kr/boardDownload.es?bid=233&list_no=438719&seq=7
+  경쟁제품:
+  - https://developers.tosspayments.com/
+  - https://www.portone.io/pricing
+  모형입력: 추정. 출처에 명시한 공개 가격 외의 금액·기간·확률·시간·수량·도달률·경쟁 반응·정책 임계값은 가상 입력이다.
+  검증자료:
+  - https://www.ycombinator.com/companies/rystic
+  - https://developers.tosspayments.com/
+  - https://docs.tosspayments.com/guides/v2/payment-widget/pro
+  - https://www.portone.io/pricing
+  - https://help.portone.io/content/test-integration
+  - https://developers.kakao.com/docs/ko/getting-started/quota
+  - https://stat.spri.kr/uportal/main/indexPage.do
+  - https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032977983
+  이탈_참고: https://chartmogul.com/blog/good-customer-churn-rate/
+annual_platform_free_probability: 0
