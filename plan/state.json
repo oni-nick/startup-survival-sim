@@ -1018,11 +1018,11 @@
       "web_search": false,
       "checkpoint": null,
       "instructions": "For ranks 6..10 of stage1/shortlist.csv write: the idea card sim/ideas/<id>.yaml (plan 2-2 format, every value with a source URL in sources or marked 추정; reuse verify facts), 30-50 personas sim/personas/<id>.jsonl (plan 2-3 attributes + derived probability params; you play each persona once and convert answers to params; apply the 0.3-0.5 calibration factor rule), 2-4 competitors with rule params (2-4), and the LLM playbook sim/playbooks/<id>.yaml (monthly condition->action rules for the team agent, 2-5; no team info, assume the plan's default 4-person team).\nRun `.venv\\Scripts\\python.exe -m sim.validate_card sim/ideas/<id>.yaml` for each and fix until it exits 0. Do not change sim/schema.py; if the schema is truly wrong, record it in ops/decisions.md and conform anyway.",
-      "status": "todo",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "last_error": null,
-      "started_at": null,
-      "finished_at": null
+      "started_at": "2026-12-09 01:57:19 KST",
+      "finished_at": "2026-12-09 02:00:50 KST"
     },
     {
       "id": "W23",
