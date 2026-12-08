@@ -1,0 +1,46 @@
+id: hist-flex
+name: 플렉스
+korea_version: 근태·전자계약·급여 업무를 통합하는 기업용 HR SaaS
+segments:
+  - name: 인사 운영을 전산화하는 기업
+    kind: b2b
+    population: 200000
+    reachable_share: 0.30
+    wtp_krw_month: [100000, 300000, 700000]
+    support_hours_per_customer: 0.8
+pricing:
+  model: subscription
+  price_krw_month: 210000
+  payment_method: invoice
+channels:
+  - name: 인사 실무 콘텐츠와 도입 문의
+    cac_krw: [200000, 500000, 1000000]
+sales_cycle_months: [1, 2, 3]
+mvp_months: [0, 0, 0]
+gross_margin: [0.65, 0.78, 0.88]
+monthly_churn: [0.005, 0.015, 0.03]
+monthly_ad_budget_krw: 5000000
+competitors: []
+regulation:
+  gate: pass
+grant_eligible: false
+history:
+  launch_month: '2020-02'
+  observation_month: '2025-06'
+  observed_arr_krw: 30000000000
+  observed_arr_is_lower_bound: true
+  starting_cash_krw: 300000000
+  salary: B
+  investments:
+    10: 10000000000
+    24: 38000000000
+    65: 10000000000
+sources:
+  product_and_launch_year: https://flex.team/about
+  beta_launch_month: https://dbr.donga.com/article/view/1201/article_no/10120/ac/magazine
+  series_a: https://flex.team/blog/2020/11/11/flex-series-a-investment
+  series_b_and_growth: https://flex.team/blog/2022/01/18/flex-series-b-investment
+  series_b1_and_arr: https://flex.team/blog/2025/06/11/b-1
+  historical_pricing: https://termsofservice.flex.team/ko/articles/10627700-flex-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%9D%B4%EC%9A%A9%EC%95%BD%EA%B4%80-2023-03-01
+  estimates: '추정. 모집단·도달률·지불의사·지원 시간·CAC·영업 지연·마진·이탈·광고비·베타 출시 시점 현금은 비교용 가정이다. 월 210,000원은 당시 코어 월간 요금에 30석(추정)을 대입했다.'
+  model_scope: '베타 출시월부터 모의하므로 MVP 기간은 0이다. 투자 유치 월을 현금 유입 월로 간주했다. 개별 경쟁 반응과 정부지원은 입력에서 생략했다.'

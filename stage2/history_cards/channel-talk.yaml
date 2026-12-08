@@ -1,0 +1,44 @@
+id: hist-channel-talk
+name: 채널톡
+korea_version: 온라인 판매사와 중소기업의 고객 상담·고객관계관리 SaaS
+segments:
+  - name: 온라인 판매사와 중소기업
+    kind: b2b
+    population: 600000
+    reachable_share: 0.30
+    wtp_krw_month: [36000, 86000, 160000]
+    support_hours_per_customer: 0.35
+pricing:
+  model: subscription
+  price_krw_month: 59000
+  payment_method: card
+channels:
+  - name: 검색과 온라인 판매사 커뮤니티
+    cac_krw: [60000, 140000, 280000]
+sales_cycle_months: [0, 0, 1]
+mvp_months: [0, 0, 0]
+gross_margin: [0.70, 0.80, 0.90]
+monthly_churn: [0.01, 0.02, 0.04]
+monthly_ad_budget_krw: 3000000
+competitors: []
+regulation:
+  gate: pass
+grant_eligible: false
+history:
+  launch_month: '2017-01'
+  observation_month: '2023-12'
+  observed_arr_krw: 36000000000
+  starting_cash_krw: 300000000
+  salary: B
+  investments:
+    9: 2500000000
+    39: 5000000000
+    57: 28000000000
+sources:
+  product_and_arr: https://channel.io/kr/blog/articles/arr360-60b601c5
+  launch_and_early_funding: https://www.hankyung.com/data/service/geeks/invest_introduce/4c91211868113d461bee846503f91d5d.pdf#page=6
+  series_c: https://channel.io/kr/blog/articles/series-c-funding-press-44118a72
+  historical_pricing: https://channel.io/kr/blog/articles/smb-channeltalk-plan-dedbb028
+  growth: https://channel.io/kr/blog/articles/growth-2022-2633bd4c
+  estimates: '추정. 모집단·도달률·지불의사·지원 시간·CAC·영업 지연·마진·이탈·광고비·출시 시점 현금은 비교용 가정이다. 월 59,000원은 당시 공개 요금 사례를 참고한 대표 계정 단가 추정이다.'
+  model_scope: '출시월부터 모의하므로 MVP 기간은 0이다. 투자 유치 월을 현금 유입 월로 간주했다. 개별 경쟁 반응과 정부지원은 입력에서 생략했다.'

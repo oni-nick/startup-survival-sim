@@ -1314,11 +1314,11 @@
       "web_search": true,
       "checkpoint": "CP2",
       "instructions": "Run the sanity checks (0 customers -> fixed-cost burn; 2x price -> lower conversion) on real cards, and a historical check: pick 2 domestic successful companies (1 SMB SaaS, 1 B2B SaaS) with public growth figures (web search, cite URLs), build cards for them under stage2/history_cards/, run the engine and compare order of magnitude. Write stage2/env_validation.md in Korean with tables and a one-line verdict. Fix engine bugs you find (sim/ code is shared; keep tests green).",
-      "status": "todo",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "last_error": null,
-      "started_at": null,
-      "finished_at": null
+      "started_at": "2026-12-09 02:15:20 KST",
+      "finished_at": "2026-12-09 02:20:43 KST"
     },
     {
       "id": "W28",
