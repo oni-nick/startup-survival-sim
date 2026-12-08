@@ -1,0 +1,137 @@
+id: 11
+name: Ample Computer
+korea_version: 지원하는 저장소를 기존 호스팅에 연결해 웹앱 배포 환경을 구성한다.
+segments:
+- name: 기존 호스팅에 웹앱을 공개하는 소규모 제작사
+  kind: b2b
+  population: 10000
+  reachable_share: 0.2
+  wtp_krw_month:
+  - 4000
+  - 16000
+  - 45000
+  support_hours_per_customer: 0.8
+market_basis: 국내 PaaS 매출 자료에 소규모 제작사 수가 없어 심사표의 제작자 약 1만 명을 독립 구매 계정 수로 추정했다.
+pricing:
+  model: subscription
+  price_krw_month: 15000
+  setup_fee_krw: 0
+  payment_method: card
+channels:
+- name: 개발자 커뮤니티 배포 예제
+  cac_krw:
+  - 12000
+  - 32000
+  - 65000
+  budget_share: 0.6
+  lag_months: 1
+- name: 배포 오류 검색광고
+  cac_krw:
+  - 35000
+  - 75000
+  - 150000
+  budget_share: 0.4
+  lag_months: 0
+sales_cycle_months:
+- 0
+- 0.4
+- 1.5
+mvp_months:
+- 1
+- 2
+- 3
+gross_margin:
+- 0.65
+- 0.79
+- 0.9
+monthly_churn:
+- 0.04
+- 0.075
+- 0.13
+conversion_calibration: 0.4
+annual_platform_free_probability: 0
+competitors:
+- name: 클라우드타입
+  price_krw: 6600
+  price_basis: 유료 월 시작가. 무료 티어는 매일 중지
+  source_url: https://www.cloudtype.dev/ko/pricing
+  strength: 0.78
+  share_trigger: 0.05
+  response_probability: 0.25
+  response_type: either
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+- name: 가비아
+  price_krw: 4950
+  price_basis: 컨테이너호스팅 베이직 월 요금
+  source_url: https://webhosting.gabia.com/container/service/detail
+  strength: 0.66
+  share_trigger: 0.05
+  response_probability: 0.2
+  response_type: price_cut
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: false
+- name: 카페24
+  price_krw: 500
+  price_basis: Node.js 호스팅 월 시작가
+  source_url: https://hosting.cafe24.com/?controller=new_product_page&page=find-develop
+  strength: 0.7
+  share_trigger: 0.05
+  response_probability: 0.18
+  response_type: either
+  price_cut:
+  - 0.1
+  - 0.2
+  - 0.3
+  delay_months:
+  - 3
+  - 4.5
+  - 6
+  platform: true
+  annual_free_probability: 0.17
+regulation:
+  gate: none
+  scope: 제작자 계정과 고객 앱의 접근권한을 분리하고 배포 로그의 접근을 제한한다.
+  events:
+  - name: 로그 접근권한 검토
+    probability: 0.025
+    duration_months: 1
+    cost_krw: 200000
+    conversion_multiplier: 0.85
+sources:
+  id, name, korea_version:
+  - https://www.ycombinator.com/companies/ample-computer
+  - 국내 적용 범위는 숏리스트·검증 메모의 추정
+  market_basis, segments.population:
+  - https://www.nabo.go.kr/board/file/bulkDown.do?bid=19&idx=9582#page=61
+  - 국내 PaaS 매출 자료에 소규모 제작사 수가 없어 심사표의 제작자 약 1만 명을 독립 구매 계정 수로 추정했다.
+  regulation.scope:
+  - https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1035328875
+  competitors.name, price_krw, price_basis:
+  - https://www.cloudtype.dev/ko/pricing
+  - https://webhosting.gabia.com/container/service/detail
+  - https://hosting.cafe24.com/?controller=new_product_page&page=find-develop
+  monthly_churn:
+  - https://chartmogul.com/blog/good-customer-churn-rate/
+  - 해외 SaaS 자료를 참고한 국내 월 범위 추정
+  channels.cac_krw:
+  - https://inside.ampm.co.kr/insight/10257
+  - 국내 검색 클릭 비용 참고. 유료 구매까지의 채널별 비용은 추정
+  그 밖의 입력값: 추정. 세그먼트 비중·지원시간·지불의사, 자사 가격, 영업·개발 기간, 매출총이익률, 채널 배분·지연, 경쟁사 반응·강도, 규제 대응 사건의 빈도·비용은 국내 실측치가 없는 시나리오
+    값이다.
+  conversion_calibration: 추정. 계획 2-3의 기본 범위에서 0.4를 선택했다. 엔진이 체험 후 구매 원확률에 곱한다.
+  경쟁사 진입: 추정. 계획 2-4와 공통 환경의 연간 신규 진입 삼각분포 [1, 1.5, 2]를 따른다.
