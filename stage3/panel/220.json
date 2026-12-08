@@ -1,0 +1,314 @@
+{
+  "id": "220",
+  "responses": [
+    {
+      "persona_id": "220-01",
+      "month": 3,
+      "answer_ko": "공유 메모에 적던 달걀하고 두부부터 이번 장보기에 넣어 볼게요. 빠진 것만 골라 주면 월 3,900원도 생각해 보겠어요. 다 먹을 때마다 메모와 앱을 둘 다 고쳐야 하면 금방 손을 놓을 것 같아요.",
+      "trial_intent": "즉시",
+      "payment_intent": "조건부",
+      "churn_risk": "높음",
+      "trial_p": 0.85,
+      "convert_p": 0.16,
+      "churn_p": 0.23,
+      "churn_reason": "입력 부담"
+    },
+    {
+      "persona_id": "220-01",
+      "month": 9,
+      "answer_ko": "이번 주에도 두부를 두 번 샀어요. 이번 장보기부터 메모를 옮기고 월 3,900원에 쓰겠습니다. 그래도 이미 있는 재료를 자꾸 사라고 하면 해지할래요.",
+      "trial_intent": "즉시",
+      "payment_intent": "수락",
+      "churn_risk": "중간",
+      "trial_p": 0.85,
+      "convert_p": 0.3,
+      "churn_p": 0.13,
+      "churn_reason": "중복 구매"
+    },
+    {
+      "persona_id": "220-04",
+      "month": 3,
+      "answer_ko": "혼자 먹는 건 냉장고 문에 붙인 메모로 돼요. 이번 달엔 시험도 미룰게요. 월 1,300원 정도가 한계라 구독료가 이대로면 유지하기 어려워요.",
+      "trial_intent": "보류",
+      "payment_intent": "거절",
+      "churn_risk": "높음",
+      "trial_p": 0.1,
+      "convert_p": 0.02,
+      "churn_p": 0.23,
+      "churn_reason": "가격 부담"
+    },
+    {
+      "persona_id": "220-04",
+      "month": 9,
+      "answer_ko": "남은 반찬은 눈으로 보면 아는데 먹을 때마다 폰을 꺼낼 자신이 없어요. 이번에도 메모를 쓰겠습니다. 입력을 계속해야 한다면 공짜로 시작해도 접을 거예요.",
+      "trial_intent": "보류",
+      "payment_intent": "거절",
+      "churn_risk": "높음",
+      "trial_p": 0.1,
+      "convert_p": 0.02,
+      "churn_p": 0.23,
+      "churn_reason": "입력 부담"
+    },
+    {
+      "persona_id": "220-08",
+      "month": 3,
+      "answer_ko": "배우자가 먼저 저녁을 차리는 날이 많아요. 둘 다 입력할 수 있는 저녁에 냉장고 앱이랑 비교해 보죠. 목록이 실제 재고랑 맞으면 월 3,900원은 같이 상의할 만해요.",
+      "trial_intent": "조건부",
+      "payment_intent": "조건부",
+      "churn_risk": "중간",
+      "trial_p": 0.45,
+      "convert_p": 0.16,
+      "churn_p": 0.13,
+      "churn_reason": "재고 불일치"
+    },
+    {
+      "persona_id": "220-08",
+      "month": 9,
+      "answer_ko": "오늘 둘이 장을 보니 우유부터 같이 적어 볼게요. 월 3,900원이면 이번 달은 결제해서 써 보자는 쪽이에요. 한 사람이 먹은 게 계속 남아 있다고 뜨면 냉장고 앱으로 돌아가겠죠.",
+      "trial_intent": "즉시",
+      "payment_intent": "수락",
+      "churn_risk": "중간",
+      "trial_p": 0.85,
+      "convert_p": 0.3,
+      "churn_p": 0.13,
+      "churn_reason": "재고 불일치"
+    },
+    {
+      "persona_id": "220-10",
+      "month": 3,
+      "answer_ko": "퇴근길엔 늘 사던 걸 몰에서 다시 눌러요. 오늘은 새 목록 만드는 것도 미룰래요. 한 달 1,300원까지라 지금 가격으로 계속 쓰긴 힘들어요.",
+      "trial_intent": "보류",
+      "payment_intent": "거절",
+      "churn_risk": "높음",
+      "trial_p": 0.1,
+      "convert_p": 0.02,
+      "churn_p": 0.23,
+      "churn_reason": "가격 부담"
+    },
+    {
+      "persona_id": "220-10",
+      "month": 9,
+      "answer_ko": "주말에 같이 장 볼 시간이 맞으면 무료로만 비교해 보죠. 몰 재구매 목록도 쓰고 있어서 월 3,900원 구독까지 할 생각은 없어요.",
+      "trial_intent": "조건부",
+      "payment_intent": "거절",
+      "churn_risk": "높음",
+      "trial_p": 0.45,
+      "convert_p": 0.02,
+      "churn_p": 0.23,
+      "churn_reason": "가격 부담"
+    },
+    {
+      "persona_id": "220-13",
+      "month": 3,
+      "answer_ko": "아이 아침에 쓸 우유를 빠뜨려서 또 나갔어요. 오늘 냉장고 앱에 적어 둔 품목으로 시작하고 월 3,900원에 써 볼게요. 꼭 필요한 게 자꾸 빠지면 다음 달 결제는 끊겠어요.",
+      "trial_intent": "즉시",
+      "payment_intent": "수락",
+      "churn_risk": "중간",
+      "trial_p": 0.85,
+      "convert_p": 0.3,
+      "churn_p": 0.13,
+      "churn_reason": "누락된 품목"
+    },
+    {
+      "persona_id": "220-13",
+      "month": 9,
+      "answer_ko": "이번 주 식단 재료로 바로 시험할게요. 아이 간식까지 평소 쓰는 몰에서 주문하기 편하면 구독료는 낼 만해요. 링크를 눌러도 매번 처음부터 찾아야 하면 오래 쓰긴 어렵죠.",
+      "trial_intent": "즉시",
+      "payment_intent": "조건부",
+      "churn_risk": "중간",
+      "trial_p": 0.85,
+      "convert_p": 0.16,
+      "churn_p": 0.13,
+      "churn_reason": "판매처 이동 불편"
+    },
+    {
+      "persona_id": "220-15",
+      "month": 3,
+      "answer_ko": "아이 재우고 나면 무료 체험은 오늘 해 볼 수 있어요. 그래도 제가 정한 한도는 월 2,500원이라 결제할 생각은 없어요. 유료가 되면 몰 재구매 목록으로 돌아갈게요.",
+      "trial_intent": "즉시",
+      "payment_intent": "거절",
+      "churn_risk": "높음",
+      "trial_p": 0.85,
+      "convert_p": 0.02,
+      "churn_p": 0.23,
+      "churn_reason": "가격 부담"
+    },
+    {
+      "persona_id": "220-15",
+      "month": 9,
+      "answer_ko": "주말에 간식 주문할 때 시간이 나면 부족한 품목을 잘 고르는지 볼게요. 아이 간식값에서 월 3,900원을 떼긴 어려워요. 유료로 넘어갈 때 그만둘래요.",
+      "trial_intent": "조건부",
+      "payment_intent": "거절",
+      "churn_risk": "높음",
+      "trial_p": 0.45,
+      "convert_p": 0.02,
+      "churn_p": 0.23,
+      "churn_reason": "가격 부담"
+    },
+    {
+      "persona_id": "220-19",
+      "month": 3,
+      "answer_ko": "오늘 공용 쌀하고 식용유로 시험할게요. 같이 요리하는 사람들이 다 적어 주면 월 3,900원은 나눠 낼 만하죠. 결국 저 혼자 입력하게 되면 공유 메모로 돌아가겠어요.",
+      "trial_intent": "즉시",
+      "payment_intent": "조건부",
+      "churn_risk": "높음",
+      "trial_p": 0.85,
+      "convert_p": 0.16,
+      "churn_p": 0.23,
+      "churn_reason": "공동 입력 누락"
+    },
+    {
+      "persona_id": "220-19",
+      "month": 9,
+      "answer_ko": "이번 장보기 당번은 저예요. 공용 재료를 넣고 이번 달 구독료는 제가 내겠습니다. 다음 당번이 쓴 걸 빼지 않아 목록이 계속 틀어지면 연장은 어려워요.",
+      "trial_intent": "즉시",
+      "payment_intent": "수락",
+      "churn_risk": "중간",
+      "trial_p": 0.85,
+      "convert_p": 0.3,
+      "churn_p": 0.13,
+      "churn_reason": "공동 입력 누락"
+    },
+    {
+      "persona_id": "220-22",
+      "month": 3,
+      "answer_ko": "공유 메모는 누가 돈 낼지 정할 필요가 없잖아요. 이번 달은 시험도 미루죠. 제 몫으로 월 1,400원 넘게 부담해야 하면 빠지겠어요.",
+      "trial_intent": "보류",
+      "payment_intent": "거절",
+      "churn_risk": "높음",
+      "trial_p": 0.1,
+      "convert_p": 0.02,
+      "churn_p": 0.23,
+      "churn_reason": "비용 분담"
+    },
+    {
+      "persona_id": "220-22",
+      "month": 9,
+      "answer_ko": "공용 양념 세는 날에 당번이 같이 해 주면 잠깐 볼게요. 회비에서 구독료를 낼 합의가 없어서 결제는 못 해요. 혼자 내야 하면 바로 접겠어요.",
+      "trial_intent": "조건부",
+      "payment_intent": "거절",
+      "churn_risk": "높음",
+      "trial_p": 0.45,
+      "convert_p": 0.02,
+      "churn_p": 0.23,
+      "churn_reason": "비용 분담"
+    },
+    {
+      "persona_id": "220-26",
+      "month": 3,
+      "answer_ko": "주말에 둘이 냉장고를 정리하면 그때 지금 앱과 비교하죠. 부족한 것만 골라 몰로 넘어가는 게 편해야 월 3,900원을 낼 이유가 있어요. 두 앱에 같은 걸 적게 되면 하나는 지울 겁니다.",
+      "trial_intent": "조건부",
+      "payment_intent": "조건부",
+      "churn_risk": "중간",
+      "trial_p": 0.45,
+      "convert_p": 0.16,
+      "churn_p": 0.13,
+      "churn_reason": "대체재 중복"
+    },
+    {
+      "persona_id": "220-26",
+      "month": 9,
+      "answer_ko": "오늘은 배우자가 목록을 읽고 제가 입력해서 바로 장을 볼래요. 우리 단골 몰까지 주문이 수월하면 다음에도 돈을 내겠어요. 넘어가서 품목을 다시 찾는다면 지금 앱으로 충분해요.",
+      "trial_intent": "즉시",
+      "payment_intent": "조건부",
+      "churn_risk": "중간",
+      "trial_p": 0.85,
+      "convert_p": 0.16,
+      "churn_p": 0.13,
+      "churn_reason": "판매처 이동 불편"
+    },
+    {
+      "persona_id": "220-30",
+      "month": 3,
+      "answer_ko": "배우자가 냉장고 앱 입력을 도와줄 때라면 무료로 한 번 볼게요. 둘이 정한 한도가 월 3,500원이라 지금 가격으론 가입하지 않겠습니다.",
+      "trial_intent": "조건부",
+      "payment_intent": "거절",
+      "churn_risk": "높음",
+      "trial_p": 0.45,
+      "convert_p": 0.02,
+      "churn_p": 0.23,
+      "churn_reason": "가격 부담"
+    },
+    {
+      "persona_id": "220-30",
+      "month": 9,
+      "answer_ko": "이번 달엔 냉장고 앱도 제대로 못 적었어요. 새 목록을 시험하는 건 미룰래요. 가격도 한도를 넘고 매번 직접 적어야 한다면 결제를 이어 갈 수 없어요.",
+      "trial_intent": "보류",
+      "payment_intent": "거절",
+      "churn_risk": "높음",
+      "trial_p": 0.1,
+      "convert_p": 0.02,
+      "churn_p": 0.23,
+      "churn_reason": "입력 부담"
+    }
+  ],
+  "panel_conversion": 0.14762812102590595,
+  "model_conversion": 0.10907288051561725,
+  "ratio": 1.3534814550420557,
+  "adjustment": {
+    "required": false,
+    "parameter": null,
+    "reason_ko": "비율이 0.5 초과 2 미만이므로 보정 대상이 없다."
+  },
+  "median_run": {
+    "scenario": "100000000_A",
+    "policy": "rule",
+    "rep": 39,
+    "selection_ko": "기준 시나리오의 요약표 종료 현금 P50에 가장 가까운 실제 반복을 선택했다. 동률이면 낮은 반복 번호를 쓴다.",
+    "source": "file:///C:/Users/nicho/Dev/startup-survival-sim/stage3/runs/220/100000000_A/run_39.parquet",
+    "monthly_states": [
+      {
+        "month": 3,
+        "launched": true,
+        "price_krw_month": 3900,
+        "customers": 453,
+        "failed_at_month_end": false,
+        "trials": 1639,
+        "new_orders": 179,
+        "model_conversion": 0.10921293471629043,
+        "panel_conversion": 0.13920792079207922
+      },
+      {
+        "month": 9,
+        "launched": true,
+        "price_krw_month": 3900,
+        "customers": 921,
+        "failed_at_month_end": true,
+        "trials": 378,
+        "new_orders": 41,
+        "model_conversion": 0.10846560846560846,
+        "panel_conversion": 0.18413793103448278
+      }
+    ]
+  },
+  "method_ko": "각 가구 유형에서 제안가 이상과 미만의 지불의사 가구를 한 명씩 뽑고 디지털 숙련도를 분산했다. 동일 가구가 두 시점에 신규 고객이라 가정하고 각각 답했다. 두 시점 모두 직접 재고 입력 후 부족 품목을 골라 판매처에서 주문하는 출시 제품이다. 9개월차 응답은 월말 자금 소진 전 구매 시점 기준이다.",
+  "scoring": {
+    "trial_p": {
+      "즉시": 0.85,
+      "조건부": 0.45,
+      "보류": 0.1
+    },
+    "raw_convert_p": {
+      "수락": 0.75,
+      "조건부": 0.4,
+      "거절": 0.05
+    },
+    "conversion_calibration": 0.4,
+    "churn_p": {
+      "중간": 0.13,
+      "높음": 0.23
+    },
+    "rules_ko": "추정. 이번 달 바로 시도하면 즉시, 일정이나 동행 조건이 있으면 조건부, 미루면 보류다. 제시 가격 결제 의사는 수락, 사용 결과나 합의에 달렸으면 조건부, 현재 가격을 거절하면 거절이다. 체험 후 전환 확률에는 카드 보정계수를 한 번 곱한다. 유료 이용 중 한 달 내 이탈 위험은 반복되는 불편을 지켜보겠다면 중간, 현재 예산·분담 장벽 또는 지속적인 기록 부담이 크면 높음이다. 이탈 확률은 카드의 월 이탈 중앙값과 상한으로 추정했다."
+  },
+  "aggregation_ko": "월별 패널 전환율은 시도 확률로 가중한 체험 후 전환 확률이다. 모델은 당월 신규 주문(결제 건수 + 월말 파이프라인 − 전월말 파이프라인)을 채널별 체험 수 합계로 나눴다. 두 달 모두 전월에 이미 출시한 소비자 서비스여서 이월 파이프라인은 결제 대기 주문이다. 최종 전환율은 양쪽 모두 모델 체험 수로 월별 가중했다. 비율은 패널 전환율을 모델 전환율로 나눈 값이다.",
+  "sources": {
+    "rank": "file:///C:/Users/nicho/Dev/startup-survival-sim/stage3/top10_v1.csv",
+    "scenario_median": "file:///C:/Users/nicho/Dev/startup-survival-sim/stage3/summary_v1.csv",
+    "profiles": "file:///C:/Users/nicho/Dev/startup-survival-sim/sim/personas/220.jsonl",
+    "price_and_calibration": "file:///C:/Users/nicho/Dev/startup-survival-sim/sim/ideas/220.yaml",
+    "simulation": "file:///C:/Users/nicho/Dev/startup-survival-sim/stage3/runs/220/100000000_A/run_39.parquet",
+    "funnel": "file:///C:/Users/nicho/Dev/startup-survival-sim/sim/engine.py",
+    "panel_rules": "file:///C:/Users/nicho/Dev/startup-survival-sim/plan/execution_plan.md",
+    "assumptions_ko": "합성 응답, 의향 점수 및 가구별 확률은 추정이다. 월별 고객·주문·체험 수는 시뮬레이션 산출값이다."
+  }
+}
