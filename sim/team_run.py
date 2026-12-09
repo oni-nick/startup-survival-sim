@@ -25,7 +25,7 @@ def read_csv(path):
     return pd.read_csv(path, dtype={'id': str})
 
 
-def run():
+def run(output=OUT, engine=simulate):
     team = yaml.safe_load((OUT / 'team_profile.yaml').read_text(encoding='utf8'))['parameters']
     hours = sum(team['weekly_hours']) * team['weeks_per_month']
     assert hours == team['monthly_team_hours']
@@ -43,7 +43,7 @@ def run():
             card, people, book = load_inputs(SNAP / 'ideas_calibrated' / f'{key}.yaml', SNAP)
             metrics = []
             for rep in range(REPS):
-                log = simulate(card, scenario, 1000 * idea_index(key) + rep, common_seed=rep,
+                log = engine(card, scenario, 1000 * idea_index(key) + rep, common_seed=rep,
                                months=MONTHS, personas=people, playbook=book, policy='rule', shocks=SHOCKS,
                                team_hours=hours, unpaid_months=team['unpaid_months'],
                                zero_revenue_runway=team['zero_revenue_runway'],
@@ -98,7 +98,7 @@ def run():
             row[label] = row['primary_' + label]
         row['tie_with'] = '|'.join(r['id'] for r in ranked if r is not row and abs(r['primary_Final']-row['Final']) < 5)
         row['tie_flag'] = bool(row['tie_with'])
-    pd.DataFrame(ranked).to_csv(OUT / 'final_ranking.csv', index=False, encoding='utf-8-sig')
+    pd.DataFrame(ranked).to_csv(Path(output) / 'final_ranking.csv', index=False, encoding='utf-8-sig')
 
 
 if __name__ == '__main__':

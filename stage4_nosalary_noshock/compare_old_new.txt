@@ -1,0 +1,60 @@
+﻿OLD
+ rank  id      name  Final  Sim_team   Fit  primary_survival_prob  primary_mrr_18_p10  primary_mrr_18_p50  primary_mrr_18_p90  primary_paid_by_month3
+    1 233     Vouch 37.921    42.529 0.783                    0.0                 0.0                 0.0                 0.0                    1.00
+    2 185    Rystic 33.158    37.500 0.768                    0.0                 0.0                 0.0                 0.0                    0.02
+    3 178     River 25.202    27.523 0.831                    0.0                 0.0                 0.0                 0.0                    0.57
+    4 235      Vyra 25.140    27.566 0.824                    0.0                 0.0                 0.0                 0.0                    0.78
+    5 220     Trepo 24.852    27.518 0.806                    0.0                 0.0                 0.0                 0.0                    0.78
+    6 214      Theo 24.587    27.522 0.787                    0.0                 0.0                 0.0                 0.0                    0.27
+    7 175 Rezora IO 24.359    27.517 0.770                    0.0                 0.0                 0.0                 0.0                    0.15
+    8 166    Quippy 25.290    27.528 0.837                    0.0                 0.0                 0.0                 0.0                    1.00
+    9 207   Taan.ai 24.500    27.552 0.778                    0.0                 0.0                 0.0                 0.0                    0.26
+   10  23    Aucert 24.165    27.536 0.755                    0.0                 0.0                 0.0                 0.0                    0.03
+NEW
+ rank  id      name  Final  Sim_team   Fit  primary_survival_prob  primary_mrr_18_p10  primary_mrr_18_p50  primary_mrr_18_p90  primary_paid_by_month3
+    1 235      Vyra 41.327    45.000 0.837                   0.00                 0.0                 0.0                 0.0                    0.78
+    2 178     River 39.973    43.549 0.836                   0.00                 0.0                 0.0                 0.0                    0.57
+    3 233     Vouch 41.507    46.550 0.783                   0.00                 0.0                 0.0                 0.0                    1.00
+    4 220     Trepo 34.795    38.528 0.806                   0.00                 0.0                 0.0                 0.0                    0.78
+    5   3 Adside.ai 30.803    34.802 0.770                   0.00                 0.0                 0.0                 0.0                    0.12
+    6 175 Rezora IO 30.296    34.225 0.770                   0.01                 0.0                 0.0                 0.0                    0.15
+    7 166    Quippy 33.159    36.093 0.837                   0.00                 0.0                 0.0                 0.0                    1.00
+    8 214      Theo 28.159    31.520 0.787                   0.00                 0.0                 0.0                 0.0                    0.27
+    9  49   Constor 28.535    32.476 0.757                   0.00                 0.0                 0.0                 0.0                    0.09
+   10  24    Audora 28.219    32.261 0.749                   0.00                 0.0                 0.0                 0.0                    0.23
+   id                 name  rank_old  Final_old  rank_new  Final_new  primary_survival_prob  primary_mrr_18_p50  primary_first_revenue_prob  move
+   49              Constor        22     11.042         9     28.535                   0.00                 0.0                        0.91    13
+    3            Adside.ai        18     11.101         5     30.803                   0.00                 0.0                        0.92    13
+  128               Native        19     11.087        11     22.701                   0.00                 0.0                        0.87     8
+   38              Capveon        20     11.275        13     26.812                   0.01                 0.0                        0.91     7
+32-k1 Blinka 변형 · 외화 매출 대사        28     10.715        21     19.408                   0.00                 0.0                        0.58     7
+   73               Fleety        27     10.715        20     20.021                   0.00                 0.0                        0.78     7
+   id                       name  rank_old  Final_old  rank_new  Final_new  primary_survival_prob  primary_mrr_18_p50  primary_first_revenue_prob  move
+  185                     Rystic         2     33.158        29     11.544                   0.00                 0.0                        0.63   -27
+   23                     Aucert        10     24.165        24     18.962                   0.01                 0.0                        0.53   -14
+89-k1 Hesper AI 변형 · 사고서류 불일치 표시        21     11.088        27     13.030                   0.00                 0.0                        0.66    -6
+  152              Particularity        23     11.032        28     12.422                   0.00                 0.0                        0.52    -5
+  198                      Spine        13     23.412        17     25.791                   0.00                 0.0                        0.99    -4
+   20                    Asakana        15     11.545        19     20.004                   0.03                 0.0                        0.85    -4
+secondary NEW
+ id  name  secondary_Final  secondary_Sim_team  secondary_survival_prob  secondary_mrr_18_p50
+235  Vyra           44.420              48.300                     0.09                   0.0
+178 River           43.332              47.140                     0.09                   0.0
+233 Vouch           43.067              48.299                     0.09                   0.0
+secondary OLD
+ id   name  secondary_Final  secondary_survival_prob
+185 Rystic           43.107                      0.0
+233  Vouch           37.922                      0.0
+166 Quippy           35.626                      0.0
+tips_conditional NEW
+ id  name  tips_conditional_Final  tips_conditional_Sim_team  tips_conditional_survival_prob  tips_conditional_mrr_18_p50
+235  Vyra                  43.044                     46.833                            0.05                          0.0
+233 Vouch                  42.532                     47.699                            0.06                          0.0
+178 River                  41.946                     45.655                            0.06                          0.0
+tips_conditional OLD
+ id   name  tips_conditional_Final  tips_conditional_survival_prob
+233  Vouch                  37.921                             0.0
+185 Rystic                  33.158                             0.0
+166 Quippy                  25.290                             0.0
+survival>0 count new 7 max 0.06 mrr p50>0 0 first_rev mean 0.8069999999999999 old 0.31299999999999994
+tie_flag new 30 Final top3 gap -0.1800734609062431

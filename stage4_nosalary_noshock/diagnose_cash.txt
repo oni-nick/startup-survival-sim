@@ -1,0 +1,8 @@
+﻿235 Vyra fixed/mo 706469 median end_month 7.0 launched 1.0
+{'coll': 655500.0, 'fixed': 5192424.0, 'ads': 580617.0, 'cogs': 203304.0, 'fees': 17756.0, 'vat': 50350.0} {'collection_delay': 81, 'weak_demand': 10, 'regulation': 6, 'churn': 3} first med 3.0
+233 Vouch fixed/mo 716667 median end_month 7.0 launched 1.0
+{'coll': 240100.0, 'fixed': 4923908.0, 'ads': 630767.0, 'cogs': 22536.0, 'fees': 7517.0, 'vat': 21070.0} {'weak_demand': 100} first med 2.0
+178 River fixed/mo 704509 median end_month 7.0 launched 1.0
+{'coll': 503100.0, 'fixed': 5165571.0, 'ads': 594231.0, 'cogs': 170523.0, 'fees': 15319.0, 'vat': 34830.0} {'weak_demand': 93, 'regulation': 5, 'churn': 2} first med 3.0
+185 Rystic fixed/mo 714049 median end_month 7.0 launched 1.0
+{'coll': 148500.0, 'fixed': 4916728.0, 'ads': 606825.0, 'cogs': 60526.0, 'fees': 0.0, 'vat': 19800.0} {'collection_delay': 82, 'weak_demand': 18} first med 6.0
