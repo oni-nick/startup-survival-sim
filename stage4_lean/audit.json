@@ -1,0 +1,20 @@
+{
+ "runs": 9000,
+ "months": 160412,
+ "events": {
+  "channel_funnel": 313324,
+  "missed_demand": 153344,
+  "launch": 9000,
+  "new_entrant": 8100,
+  "regulation": 5742,
+  "failure": 2143,
+  "grant_application": 6000,
+  "grant_received": 480
+ },
+ "wage": 0,
+ "social_insurance": 0.0,
+ "retirement_reserve": 0.0,
+ "fixed_cost": 40557948334.83788,
+ "ad_spend": 7501501680.835734,
+ "collections": 14864588800.0
+}
